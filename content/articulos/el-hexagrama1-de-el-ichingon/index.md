@@ -106,7 +106,7 @@ Y ahi seguía el antiguo I Ching, ofreciendo consejo a las personas durante sigl
 
 ![Con una amiga de la universidad. 1999](dailingna27.webp "Con una amiga de la universidad. 1999")
 
-## Llegando a la esfera de los celestiales
+## Llegando a la esfera de los celestiales{#confucio}
 
 > **Nueve en el quinto puesto significa:**
 >

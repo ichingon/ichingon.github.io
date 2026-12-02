@@ -10,7 +10,7 @@ summary: "¿Es el azar una herramienta de conocimiento? Este artículo conecta e
 ---
 
 {{< math >}}
-## Introducción: el azar como método de conocimiento, no como renuncia a la explicación
+## Introducción: el azar como método de conocimiento, no como renuncia a la explicación{#falsabilidad}
 
 El I Ching, o Libro de los Cambios, es quizás el oráculo más antiguo y sofisticado de la humanidad. Su procedimiento -lanzar varillas o monedas para generar un hexagrama- se le antoja a muchas personas como un simple juego de azar, una práctica supersticiosa cuyas respuestas serían pertinentes solo por casualidad. Quienes lo consultan, sin embargo, suelen maravillarse ante la pertinencia pasmosa de sus respuestas: ¿cómo es posible que un mecanismo aparentemente aleatorio arroje consejos tan ajustados a la situación presente?
 
@@ -57,7 +57,7 @@ $$Y = \beta_{0} + \beta_{1}X_{1} + \cdots + \beta_{k}X_{k} + \epsilon$$
 
 Aquí, las variables independientes \(\beta_{0} + \beta_{1}X_{1} + \cdots\) representan el orden ideal (la "verdadera" relación entre variables), mientras que el término de error $\epsilon$ recoge todo lo que se desvía de ese orden: imperfecciones de medición, variables omitidas, aleatoriedad pura. El objetivo clásico es reducir el ruido para aproximarse lo más posible a la estructura verdadera -un eco directo del proyecto platónico de ascender desde las copias sensibles hasta la contemplación de las Ideas.
 
-## Tyche y la paradoja griega: el azar como herramienta práctica
+## Tyche y la paradoja griega: el azar como herramienta práctica{#kleroterion}
 
 Sin embargo, la relación de los griegos con el azar no fue unívoca. Junto al desdén filosófico por la *doxa* y lo probable, existía un reconocimiento práctico de que el azar -*tyche*- gobernaba aspectos ineludibles de la vida. Tyche era la diosa de la fortuna, representada con cornucopia, timón y rueda, simbolizando la inestabilidad de los bienes humanos. Su culto se extendió especialmente en el período helenístico, y las ciudades la adoptaron como patrona para intentar "domesticar" sus caprichos.
 

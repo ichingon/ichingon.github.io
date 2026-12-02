@@ -14,7 +14,7 @@ aliases:
 ---
 
 {{< math >}}
-## Introduction: chance as a method of knowledge, not as a renunciation of explanation
+## Introduction: chance as a method of knowledge, not as a renunciation of explanation{#falsifiability}
 
 The I Ching, or Book of Changes, is perhaps the oldest and most sophisticated oracle of humanity. Its procedure - casting stalks or coins to generate a hexagram - strikes many people as a simple game of chance, a superstitious practice whose answers would be relevant only by chance. Those who consult it, however, usually marvel at the uncanny pertinence of its answers: how does an apparently random mechanism offer advice so well-adjusted to the present situation?
 
@@ -61,7 +61,7 @@ $$Y = \beta_{0} + \beta_{1}X_{1} + \cdots + \beta_{k}X_{k} + \epsilon$$
 
 Here, the independent variables \(\beta_{0} + \beta_{1}X_{1} + \cdots\) represent the ideal order (the "true" relationship between variables), while the error term $\epsilon$ collects everything that deviates from that order: imperfections of measurement, omitted variables, pure randomness. The classical objective is to reduce noise to approach as close as possible to the true structure -a direct echo of the Platonic project of ascending from sensible copies to the contemplation of Ideas.
 
-## Tyche and the Greek paradox: chance as a practical tool
+## Tyche and the Greek paradox: chance as a practical tool{#kleroterion}
 
 However, the relationship of the Greeks with chance was highly ambivalent. Along with the philosophical disdain for *doxa* and the probable, a practical recognition existed that chance -*tyche*- governed inescapable aspects of life. Tyche was the goddess of fortune, represented with a cornucopia, rudder, and wheel, symbolizing the instability of human assets. Her cult spread especially in the Hellenistic period, and cities adopted her as patroness to try to "domesticate" her whims.
 

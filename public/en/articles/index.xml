@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Dài Líng Nà (黛灵娜)</copyright>
-    <lastBuildDate>Wed, 18 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/en/articles/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/en/articles/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>The I Ching for Skeptics: Structured Chance Against AI Mediocrity</title>
+      <link>http://localhost:1313/en/articles/the-i-ching-for-skeptics-structured-chance-against-ai-mediocrity/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/en/articles/the-i-ching-for-skeptics-structured-chance-against-ai-mediocrity/</guid>
+      <description>No magic and no fortune-telling: why judging the I Ching as superstition is a category error, and how its channeled chance outperforms the statistical mediocrity of conventional chatbots.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/articulos/i-ching-para-escepticos/featured.jpg" />
+    </item>
     
     <item>
       <title>Your AI Advisor is Bullshitting You (But Mine Doesn&#39;t): The Crisis of Sycophancy in Modern Artificial Intelligence</title>

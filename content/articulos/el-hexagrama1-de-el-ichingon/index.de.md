@@ -109,7 +109,7 @@ Und dort war immer noch das alte I Ging, das den Menschen seit Jahrhunderten Rat
 
 ![Mit einer Freundin von der Universität. 1999](dailingna27.webp "Mit einer Freundin von der Universität. 1999")
 
-## Ankunft in der Sphäre des Himmlischen
+## Ankunft in der Sphäre des Himmlischen{#konfuzius}
 
 > **Neun an fünfter Stelle bedeutet:**
 >

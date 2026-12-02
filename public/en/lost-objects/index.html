@@ -224,7 +224,7 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Búsqueda de Objetos Perdidos — El I Chingón",
+    "name": "Lost Object Search — El I Chingón",
     "alternateName": [
       "Liu Yao Objetos Perdidos",
       "Consulta Liu Yao para Objetos Perdidos",
@@ -239,11 +239,24 @@
       "https://en.wikipedia.org/wiki/Wen_Wang_Gua",
       "https://en.wikipedia.org/wiki/Divination"
     ],
-    "operatingSystem": "Web, iOS, Android",
+    "operatingSystem": "Web, PWA, iOS, Android",
     "description": "Locate lost objects with the traditional six-line method.",
+    "keywords": [
+      "find lost objects I Ching",
+      "Liu Yao lost items",
+      "Wen Wang Gua",
+      "I Ching",
+      "El I Chingón"
+    ],
     "author": {
       "@type": "Person",
+      "@id": "http://localhost:1313/en/#dailingna",
       "name": "Dài Líng Nà (黛灵娜)"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "http://localhost:1313/en/#organization",
+      "name": "El I Chingón"
     },
     "isAccessibleForFree": true,
     "offers": [
@@ -257,21 +270,20 @@
       },
       {
         "@type": "Offer",
-        "name": "Premium Vouchers",
+        "name": "Prepaid Vouchers",
         "priceCurrency": "USD",
-        "description": "Premium consultation credits via voucher or gift card.",
-        "availability": "https://schema.org/PreOrder"
+        "description": "Prepaid consultation credits via voucher or gift card without sign-up.",
+        "availability": "https://schema.org/InStock"
       }
     ],
     "featureList": [
       "Liu Yao (Wen Wang Gua) method",
-      "Kinesthetic Entropy Capture",
+      "Kinesthetic Entropy Capture (KEC)",
       "AI-assisted interpretation",
       "Downloadable PDF report",
       "No login required",
-      "No tracking",
-      "Installable PWA",
-      "Open source"
+      "No tracking or cookies",
+      "Installable PWA and open source"
     ]
   }
   </script>
@@ -284,6 +296,9 @@
   
   
     
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+
 <script defer src="https://cloud.umami.is/script.js" data-website-id="518b6e3e-3d76-439c-9c94-bae9951ac552"></script>
 
   
@@ -890,7 +905,7 @@
                  (AAAA-MM-DD)
               </label>
               <input type="text" id="consultationDate" class="form-input" maxlength="10"
-                value="2026-11-23" readonly
+                value="2026-12-01" readonly
                 style="background:#1a1a1a;cursor:not-allowed;">
             </div>
 

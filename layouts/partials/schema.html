@@ -502,6 +502,10 @@
     "articleSection": "{{ with (site.GetPage .Section) }}{{ .Title | safeJS }}{{ end }}",
     "name": "{{ .Title | safeJS }}",
     "headline": "{{ .Title | safeJS }}",
+    {{- $featured := .Resources.GetMatch "*feature*" -}}
+    {{- if $featured }}
+    "image": {{ $featured.Permalink }},
+    {{- end }}
     {{ with .Description }}"description": "{{ . | safeJS }}",{{ end }}
     "inLanguage": "{{ .Site.Language.Locale }}",
     "url": {{ .Permalink }},

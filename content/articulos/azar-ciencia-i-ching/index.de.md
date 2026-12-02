@@ -11,7 +11,7 @@ slug: "zufall-wissenschaft-und-i-ging"
 ---
 
 {{< math >}}
-## Einleitung: der Zufall als Erkenntnismethode, nicht als Verzicht auf Erklärung
+## Einleitung: der Zufall als Erkenntnismethode, nicht als Verzicht auf Erklärung{#falsifizierbarkeit}
 
 Das I Ging, oder Buch der Wandlungen, ist vielleicht das älteste und raffinierteste Orakel der Menschheit. Sein Verfahren – das Werfen von Stäbchen oder Münzen, um ein Hexagramm zu erzeugen – erscheint vielen Menschen als bloßes Glücksspiel, als abergläubische Praxis, deren Antworten nur zufällig zutreffen könnten. Diejenigen, die es befragen, wundern sich jedoch oft über die verblüffende Relevanz der Antworten: Wie ist es möglich, dass ein scheinbar zufälliger Mechanismus so treffende Ratschläge für die gegenwärtige Situation liefert?
 
@@ -58,7 +58,7 @@ $$Y = \beta_{0} + \beta_{1}X_{1} + \cdots + \beta_{k}X_{k} + \epsilon$$
 
 Hier repräsentieren die unabhängigen Variablen \(\beta_{0} + \beta_{1}X_{1} + \cdots\) die ideale Ordnung (die „wahre“ Beziehung zwischen den Variablen), während der Fehlerterm $\epsilon$ alles erfasst, was von dieser Ordnung abweicht: Messungenauigkeiten, ausgelassene Variablen, reine Zufälligkeit. Das klassische Ziel ist es, das Rauschen zu reduzieren, um sich so weit wie möglich der wahren Struktur anzunähern – ein direktes Echo des platonischen Projekts, von den sinnlichen Kopien zur Betrachtung der Ideen aufzusteigen.
 
-## Tyche und das griechische Paradox: der Zufall als praktisches Werkzeug
+## Tyche und das griechische Paradox: der Zufall als praktisches Werkzeug{#kleroterion}
 
 Das Verhältnis der Griechen zum Zufall war jedoch nicht eindeutig. Neben der philosophischen Geringschätzung der *Doxa* und des Wahrscheinlichen gab es eine praktische Anerkennung, dass der Zufall – *Tyche* – unvermeidliche Aspekte des Lebens beherrschte. Tyche war die Göttin des Glücks, dargestellt mit Füllhorn, Steuerruder und Rad, was die Instabilität der menschlichen Güter symbolisierte. Ihr Kult verbreitete sich besonders in der hellenistischen Zeit, und Städte nahmen sie als Schutzpatronin an, um ihre Launen zu „zähmen“.
 

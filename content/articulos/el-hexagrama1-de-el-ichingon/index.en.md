@@ -107,7 +107,7 @@ And there was the ancient I Ching, still offering advice to people for centuries
 
 ![With a friend from university. 1999](dailingna27.webp "With a friend from university. 1999")
 
-## Arriving at the Celestial Sphere
+## Arriving at the Celestial Sphere{#confucius}
 
 > **Nine in the fifth place means:**
 >
