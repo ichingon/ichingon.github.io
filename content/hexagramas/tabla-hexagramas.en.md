@@ -1,8 +1,8 @@
 ---
-title: "I Ching Hexagram Lookup Matrix"
+title: "I Ching Hexagram Chart & Lookup Table (All 64 Hexagrams)"
 translationKey: "tabla-basica"
 weight: 1
-description: "Interactive I Ching hexagram lookup matrix. Quickly find and identify any hexagram by its upper and lower trigrams using King Wen's sequence."
+description: "Quick-reference chart and lookup table of all 64 I Ching hexagrams by upper and lower trigrams (King Wen sequence), with links to each hexagram's text."
 date: 2026-05-27
 layout: "page"
 showDate: false
@@ -12,21 +12,21 @@ showAuthor: false
 slug: "i-ching-lookup-chart"
 ---
 
-## How to Use the I Ching Hexagram Finder
+## How to Use the I Ching Hexagram Lookup Chart
 
-This matrix allows you to quickly identify the number of any of the 64 I Ching hexagrams by crossing its two component trigrams.
+This quick-reference chart allows you to identify any of the **64 I Ching hexagrams** by crossing its two component trigrams.
 
 * Look for the **Upper Trigram** (Trigram Above) in the horizontal columns at the top.
 * Look for the **Lower Trigram** (Trigram Below) in the vertical rows on the left.
-* The point of intersection will yield the hexagram number according to King Wen's traditional arrangement (後天八卦 - Hòutiān Bāguà; Later Heaven, or the Manifested World of Senses).
+* The point of intersection yields the hexagram number according to King Wen's traditional arrangement (**後天八卦 - Hòutiān Bāguà**; Later Heaven, or the Manifested World of Senses).
 
-> 📌 **Navigation Note:** The links on each hexagram number will direct you to my Spanish translation of **Richard Wilhelm's** traditional text. Within each individual article, you will also find the link to the original German source text for academic reference.
+> 📌 **Navigation Note:** The links on each hexagram number will direct you to my English translation of **Richard Wilhelm's** traditional text. The original German source text for each hexagram is also available for academic reference (by using the language selector and setting to DE).
 
 > 💡 **Looking for deeper structural analysis?** If you are researching the inner dynamics of the system, explore our **[Advanced I Ching Hexagram Correspondence Table](/en/hexagrams/advanced-i-ching-correspondence-table/)** to access internal nuclear hexagrams (*Hu Gua*) and the precise geometric mapping to the Earlier Heaven sequence (*Xian Tian*).
 
 ---
 
-<div class=\"tabla-iching\">
+<div class="tabla-iching">
 
 | Upper<br>/ Lower | ☰ <br>Heaven | ☳ <br>Thunder | ☵ <br>Water | ☶ <br>Mountain | ☷ <br>Earth | ☴ <br>Wind | ☲ <br>Fire | ☱ <br>Lake |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

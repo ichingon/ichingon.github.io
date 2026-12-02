@@ -1,8 +1,8 @@
 ---
-title: "Tabelle zur Suche der I-Ging-Hexagramme"
+title: "Tabelle der 64 I-Ging-Hexagramme (Nachschlagetabelle)"
 translationKey: "tabla-basica"
 weight: 1
-description: "Schnellreferenztabelle zur Identifizierung aller 64 Hexagramme des I Ging, indexiert nach Trigrammen gemäß der König-Wen-Sequenz."
+description: "Schnellreferenztabelle aller 64 Hexagramme des I Ging nach oberem und unterem Trigramm (König-Wen-Sequenz) mit direktem Link zum Text von Richard Wilhelm."
 slug: "i-ging-nachschlagetabelle"
 date: 2026-06-13
 layout: "page"
@@ -22,7 +22,7 @@ Diese Tabelle ermöglicht es Ihnen, die Nummer eines beliebigen der **64 Hexagra
 
 > 📌 **Hinweis zur Navigation:** Die Links in den Hexagrammnummern führen Sie direkt zum kanonischen deutschen Text von **Richard Wilhelm** für jedes Hexagramm.
 
-> 💡 **Suchen Sie eine tiefere Analyse?** Wenn Sie die verborgenen Dynamiken des Systems erforschen müssen, konsultieren Sie unsere **[Fortgeschrittene Korrespondenztabelle des I Ging](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging)**, wo Sie die Kernhexagramme (*Hu Gua*) und die geometrische Zuordnung zur Anordnung des Früheren Himmels (*Xian Tian*) finden.
+> 💡 **Suchen Sie eine tiefere Analyse?** Wenn Sie die verborgenen Dynamiken des Systems erforschen müssen, konsultieren Sie unsere **[Fortgeschrittene Korrespondenztabelle des I Ging](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)**, wo Sie die Kernhexagramme (*Hu Gua*) und die geometrische Zuordnung zur Anordnung des Früheren Himmels (*Xian Tian*) finden.
 
 ---
 
