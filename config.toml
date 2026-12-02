@@ -15,6 +15,14 @@ enableRobotsTXT = true
 [taxonomies]
   tag = "tags"
 
+# Limitar RSS y JSON únicamente a la portada (evita generar index.xml en cada página)
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML"]
+  page = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
+
 [author]
   name = "Dài Líng Nà (黛灵娜)"
   bio = "Avatar digital. Investigadora de sistemas complejos, matematicas, filosofías orientales y el I Ching."
@@ -150,7 +158,7 @@ enableRobotsTXT = true
 
     [[languages.es.menu.footer]]
       name = "Privacidad"
-      url = "/privacidad"
+      pageRef = "/articulos/privacidad"
       weight = 4
 
     [[languages.es.menu.footer]]
@@ -170,12 +178,16 @@ enableRobotsTXT = true
     title = "I Chingon"
 
 # === REGLA DE PERMALINKS PARA EL ENTORNO INGLÉS ===
-    [languages.en.permalinks]
+    [languages.en.permalinks.page]
       articulos = "/articles/:slug/"
-      "articulos.sections" = "/articles/"
       hexagramas = "/hexagrams/:slug/"
-      "hexagramas.sections" = "/hexagrams/"
-      licencias = "/licences/"    
+      licencias = "/licences/"
+      verificar = "/verify/"
+
+    [languages.en.permalinks.section]
+      articulos = "/articles/"
+      hexagramas = "/hexagrams/"
+      licencias = "/licences/"
       verificar = "/verify/"
 
     [languages.en.params]
@@ -286,11 +298,15 @@ enableRobotsTXT = true
     title = "I Chingon"
 
 # === REGLA DE PERMALINKS PARA EL ENTORNO ALEMÁN ===
-    [languages.de.permalinks]
+    [languages.de.permalinks.page]
       hexagramas = "/hexagramme/:slug/"
-      "hexagramas.sections" = "/hexagramme/"
       articulos = "/artikel/:slug/"
-      "articulos.sections" = "/artikel/"
+      licencias = "/lizenzen/"
+      verificar = "/verifizieren/"
+
+    [languages.de.permalinks.section]
+      hexagramas = "/hexagramme/"
+      articulos = "/artikel/"
       licencias = "/lizenzen/"
       verificar = "/verifizieren/"
 
@@ -377,7 +393,7 @@ enableRobotsTXT = true
 #
     [[languages.de.menu.footer]]
       name = "Verifizieren"
-      pageRef = "/verificar"
+      pageRef = "verificar"
       weight = 3
 
     [[languages.de.menu.footer]]
