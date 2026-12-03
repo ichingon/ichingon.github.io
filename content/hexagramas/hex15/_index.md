@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 15 謙 - Qiān / La Modestia"
 weight: 17
 draft: false

@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 4 蒙 - Meng / La necedad juvenil"
 weight: 6
 draft: false

@@ -1,0 +1,50 @@
+{{ $seg := path.Base .RelPermalink }}
+{{ $isHex := and (eq .Section "hexagramas") (findRE `^hex(0[1-9]|[1-5][0-9]|6[0-4])$` $seg) }}
+
+{{ if $isHex }}
+  {{ $num := int (replaceRE `^hex0*` "" $seg) }}
+
+  {{ $prevPage := false }}
+  {{ if gt $num 1 }}
+    {{ $prevPage = site.GetPage (printf "/hexagramas/hex%02d" (sub $num 1)) }}
+  {{ end }}
+
+  {{ $nextPage := false }}
+  {{ if lt $num 64 }}
+    {{ $nextPage = site.GetPage (printf "/hexagramas/hex%02d" (add $num 1)) }}
+  {{ end }}
+
+  {{ $tablePage := site.GetPage "/hexagramas/tabla-hexagramas" }}
+
+  {{ $labelPrev := cond (eq .Language.Lang "de") "Vorheriges" (cond (eq .Language.Lang "en") "Previous" "Anterior") }}
+  {{ $labelNext := cond (eq .Language.Lang "de") "Nächstes" (cond (eq .Language.Lang "en") "Next" "Siguiente") }}
+  {{ $labelTable := cond (eq .Language.Lang "de") "Tabelle 8×8" (cond (eq .Language.Lang "en") "8×8 Chart" "Tabla 8×8") }}
+
+  <nav class="mt-8 pt-6 border-t border-neutral-200 dark:border-neutral-700 flex flex-wrap items-center justify-between gap-4 text-sm print:hidden" aria-label="Hexagram navigation">
+    <div class="flex-1 min-w-[140px]">
+      {{ with $prevPage }}
+        <a href="{{ .RelPermalink }}" class="group inline-flex flex-col text-left">
+          <span class="text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400">&larr; {{ $labelPrev }}</span>
+          <span class="font-semibold text-neutral-800 dark:text-neutral-200 group-hover:text-primary-600 dark:group-hover:text-primary-400">{{ .Title }}</span>
+        </a>
+      {{ end }}
+    </div>
+
+    {{ with $tablePage }}
+      <div>
+        <a href="{{ .RelPermalink }}" class="px-3 py-1.5 rounded-md border border-neutral-300 dark:border-neutral-600 text-xs font-medium text-neutral-700 dark:text-neutral-300 hover:border-primary-500 hover:text-primary-600 dark:hover:text-primary-400">
+          {{ $labelTable }}
+        </a>
+      </div>
+    {{ end }}
+
+    <div class="flex-1 min-w-[140px] text-right">
+      {{ with $nextPage }}
+        <a href="{{ .RelPermalink }}" class="group inline-flex flex-col items-end text-right">
+          <span class="text-xs uppercase tracking-wider text-neutral-500 dark:text-neutral-400">{{ $labelNext }} &rarr;</span>
+          <span class="font-semibold text-neutral-800 dark:text-neutral-200 group-hover:text-primary-600 dark:group-hover:text-primary-400">{{ .Title }}</span>
+        </a>
+      {{ end }}
+    </div>
+  </nav>
+{{ end }}

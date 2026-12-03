@@ -3,7 +3,6 @@ title: "Hexagrama 38 睽 - Kui / La Oposición"
 draft: false
 description: "Traducción crítica y análisis del Hexagrama 38 (Kui) del I Ching basado en la versión de Richard Wilhelm, adaptada para una lectura fluida en castellano."
 keywords: ["I Ching", "Hexagrama 38", "Kui", "La Oposición", "Richard Wilhelm", "睽"]
-layout: "simple"
 showDate: false
 showReadingTime: false
 showWordCount: false

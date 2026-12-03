@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 7 師 - Shih / El Ejército"
 weight: 9
 draft: false

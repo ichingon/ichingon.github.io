@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 31 咸 - Xian / La Influencia (El Cortejo)"
 draft: false
 description: "Traducción crítica y análisis del Hexagrama 31 (Xian) del I Ching basado en la versión de Richard Wilhelm, adaptada para una lectura fluida en castellano."

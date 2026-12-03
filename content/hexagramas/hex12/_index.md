@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 12 否 - P'i / El Estancamiento"
 weight: 14
 draft: false

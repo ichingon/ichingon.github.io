@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 20 觀 - Guān / La Contemplación"
 weight: 22
 draft: false

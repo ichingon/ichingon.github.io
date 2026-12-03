@@ -64,6 +64,9 @@ enableRobotsTXT = true
   showThemeAttribution = false
   showMenu = true
 
+[params.article]
+  showPagination = true
+
 # 3. La Estrategia de Idiomas e Internacionalización con Menús
 [languages]
   [languages.es]

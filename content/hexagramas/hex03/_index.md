@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 3 屯 - Chun / La Dificultad Inicial"
 weight: 5
 draft: false

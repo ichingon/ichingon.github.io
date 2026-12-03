@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 18 蠱 - Gǔ / La Labor sobre lo Corrompido"
 weight: 20
 draft: false

@@ -3,7 +3,6 @@ title: "Hexagrama 35 晉 - Jin / El Progreso"
 draft: false
 description: "Traducción crítica y análisis del Hexagrama 35 (Jin) del I Ching basado en la versión de Richard Wilhelm, adaptada para una lectura fluida en castellano."
 keywords: ["I Ching", "Hexagrama 35", "Jin", "El Progreso", "Richard Wilhelm", "晉"]
-layout: "simple"
 showDate: false
 showReadingTime: false
 showWordCount: false

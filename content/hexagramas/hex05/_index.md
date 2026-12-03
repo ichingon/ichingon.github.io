@@ -1,5 +1,4 @@
 ---
-layout: "simple"
 title: "Hexagrama 5 需 - Hsü / La Espera (La Alimentación)"
 weight: 7
 draft: false

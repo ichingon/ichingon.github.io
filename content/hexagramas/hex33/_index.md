@@ -3,7 +3,6 @@ title: "Hexagrama 33 遯 - Dun / El Retiro"
 draft: false
 description: "Traducción crítica y análisis del Hexagrama 33 (Dun) del I Ching basado en la versión de Richard Wilhelm, adaptada para una lectura fluida en castellano."
 keywords: ["I Ching", "Hexagrama 33", "Dun", "El Retiro", "Richard Wilhelm", "遯"]
-layout: "simple"
 showDate: false
 showReadingTime: false
 showWordCount: false
