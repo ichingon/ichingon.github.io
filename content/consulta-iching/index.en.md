@@ -1,8 +1,8 @@
 ---
-title: "I Ching Oracle Consultation"
+title: "Consult the I Ching Online: With or Without Coins & AI"
 slug: "iching-consultation"
-description: "Interactive I Ching oracle. Algorithmic simulation of 3 coins or 50 yarrow stalks using client-side entropy generated in your browser."
-summary: "Interactive I Ching web app simulating traditional coin and yarrow stalk methods. Pure client-side calculations with zero tracking."
+description: "Consult the I Ching free with your own coins or by tracing strokes on the screen. Classic PDF report or optional AI reading, private and no signup."
+summary: "Consult the I Ching online with your own coins or kinesthetic entropy. Free classic PDF report and optional AI reading with zero tracking."
 translationKey: "iching-app-consulta"
 type: "consulta-iching"
 layout: "single"

@@ -1134,6 +1134,26 @@
     />
   </url>
   <url>
+    <loc>http://localhost:1313/en/iching-consultation/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="http://localhost:1313/consulta-iching/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="http://localhost:1313/de/iging-befragung/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="http://localhost:1313/en/iching-consultation/"
+    />
+  </url>
+  <url>
     <loc>http://localhost:1313/en/hexagrams/hex25/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -1931,26 +1951,6 @@
       rel="alternate"
       hreflang="en"
       href="http://localhost:1313/en/hexagrams/hex64/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:1313/en/iching-consultation/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="es"
-      href="http://localhost:1313/consulta-iching/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="de"
-      href="http://localhost:1313/de/iging-befragung/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:1313/en/iching-consultation/"
     />
   </url>
   <url>

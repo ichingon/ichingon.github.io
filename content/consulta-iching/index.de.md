@@ -1,8 +1,8 @@
 ---
-title: "I-Ging-Orakelbefragung"
+title: "I Ging online befragen: mit oder ohne Münzen (KI optional)"
 slug: "iging-befragung"
-description: "Interaktives I Ging Orakel. Algorithmische Simulation von 3 Münzen oder 50 Schafgarbenstängeln mit lokaler Browser-Entropie ohne Tracking."
-summary: "Interaktive I Ging App zur Simulation traditioneller Münz- und Schafgarbenmethoden. Reine browserseitige Berechnung ohne Tracking."
+description: "Befrage das I Ging kostenlos mit eigenen Münzen oder durch Zeichnen am Bildschirm. Klassischer PDF-Bericht oder optionale KI-Deutung ohne Konto."
+summary: "Befrage das I Ging online mit eigenen Münzen oder kinästhetischer Entropie. Kostenloser klassischer PDF-Bericht und optionale KI-Deutung ohne Tracking."
 translationKey: "iching-app-consulta"
 type: "consulta-iching"
 layout: "single"

@@ -224,12 +224,13 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Suche nach verlorenen Gegenständen — El I Chingón",
+    "@id": "http://localhost:1313/de/verlorene-objekte/#app",
+    "name": "Suche nach verlorenen Gegenständen (Liu Yao) - El I Chingón",
     "alternateName": [
       "Liu Yao Objetos Perdidos",
       "Consulta Liu Yao para Objetos Perdidos",
       "Encontrar Objetos Perdidos con I Ching",
-      "El I Chingón — Objetos Perdidos"
+      "El I Chingón - Objetos Perdidos"
     ],
     "url": "http://localhost:1313/de/verlorene-objekte/",
     "inLanguage": "de",
@@ -245,6 +246,7 @@
       "verlorene Gegenstände I Ging",
       "Liu Yao",
       "Wen Wang Gua",
+      "Liu Yao Münzen",
       "I Ging",
       "El I Chingón"
     ],
@@ -259,30 +261,21 @@
       "name": "El I Chingón"
     },
     "isAccessibleForFree": true,
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Kostenloses Tageskontingent",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 kostenlose KI-gestützte Liu-Yao-Konsultationen pro Tag für verlorene Gegenstände.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Gutscheine",
-        "priceCurrency": "USD",
-        "description": "Prepaid-Guthaben über Gutscheine ohne Kontoanmeldung.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Kostenlose Linientabelle und optionale KI-Deutung",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Kostenlose Sechs-Linien-Tabelle als PDF, plus 10 kostenlose KI-gestützte Liu-Yao-Deutungen pro Tag und optionale Gutscheine ohne Konto.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Liu-Yao-Methode (Wen Wang Gua)",
-      "Kinästhetische Entropieerfassung (KEC)",
-      "KI-gestützte Deutung",
-      "Herunterladbarer PDF-Bericht",
-      "Kein Login erforderlich",
-      "Kein Tracking und keine Cookies",
+      "Liu-Yao-Methode (Wen Wang Gua) für verlorene Gegenstände",
+      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC)",
+      "Manuelle Eingabe für eigene Münzen oder frühere Würfe",
+      "Kostenloser PDF-Bericht der sechs Linien",
+      "Optionale KI-gestützte Deutung",
+      "Kein Login, kein Tracking und keine Cookies",
       "Installierbare PWA und Open Source"
     ]
   }
@@ -905,7 +898,7 @@
                  (AAAA-MM-DD)
               </label>
               <input type="text" id="consultationDate" class="form-input" maxlength="10"
-                value="2026-12-02" readonly
+                value="2026-12-03" readonly
                 style="background:#1a1a1a;cursor:not-allowed;">
             </div>
 

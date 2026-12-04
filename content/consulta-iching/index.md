@@ -1,8 +1,8 @@
 ---
-title: "Consulta Oracular del I Ching"
+title: "Consulta el I Ching online: con o sin monedas e IA opcional"
 slug: "consulta-iching"
-description: "Oráculo interactivo del I Ching. Simulación matemática de 3 monedas o 50 varillas con entropía local generada en tu navegador."
-summary: "Aplicación interactiva del I Ching. Simulación algorítmica de monedas y varillas de aquilea con entropía 100% privada y local."
+description: "Consulta el I Ching gratis con tus propias monedas o dibujando trazos en pantalla. Informe clásico en PDF o lectura por IA opcional, sin registro."
+summary: "Consulta el I Ching online usando tus propias monedas o entropía cinestésica. Informe clásico gratuito y lectura por IA opcional sin registro."
 translationKey: "iching-app-consulta"
 type: "consulta-iching"
 layout: "single"

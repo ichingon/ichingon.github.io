@@ -300,6 +300,16 @@
     </item>
     
     <item>
+      <title>Consulta el I Ching online: con o sin monedas e IA opcional</title>
+      <link>http://localhost:1313/consulta-iching/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/consulta-iching/</guid>
+      <description>Consulta el I Ching online usando tus propias monedas o entropía cinestésica. Informe clásico gratuito y lectura por IA opcional sin registro.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/consulta-iching/featured.jpg" />
+    </item>
+    
+    <item>
       <title>Consulta Liu Yao — Objetos Perdidos</title>
       <link>http://localhost:1313/objetos-perdidos/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -317,16 +327,6 @@
       <guid>http://localhost:1313/consulta-oraculo/</guid>
       <description>Selector de métodos de consulta oracular.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/consulta-oraculo/featured.jpg" />
-    </item>
-    
-    <item>
-      <title>Consulta Oracular del I Ching</title>
-      <link>http://localhost:1313/consulta-iching/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/consulta-iching/</guid>
-      <description>Aplicación interactiva del I Ching. Simulación algorítmica de monedas y varillas de aquilea con entropía 100% privada y local.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/consulta-iching/featured.jpg" />
     </item>
     
   </channel>

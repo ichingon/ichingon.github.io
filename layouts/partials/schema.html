@@ -176,12 +176,12 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "El I Chingón",
+    "@id": {{ printf "%s#app" .Permalink | safeURL }},
+    "name": {{ if eq $lang "es" }}"Consulta de I Ching Online - El I Chingón"{{ else if eq $lang "de" }}"I Ging Online-Befragung - El I Chingón"{{ else }}"I Ching Online Consultation - El I Chingón"{{ end }},
     "alternateName": [
+      "El I Chingón",
       "El I Chingon",
       "I Chingón",
-      "I Chingon",
-      "elichingon",
       "Consulta Oracular del I Ching"
     ],
     "url": {{ .Permalink }},
@@ -197,24 +197,33 @@
     {{- if eq $lang "es" }}
     "keywords": [
       "consultar I Ching online",
-      "tirada I Ching",
-      "hexagramas I Ching",
+      "tirar monedas I Ching",
+      "I Ching sin monedas",
+      "tallos de milenrama I Ching",
+      "entropía cinestésica",
+      "interpretación I Ching IA",
       "protocolo CSHC",
       "El I Chingón"
     ],
     {{- else if eq $lang "de" }}
     "keywords": [
       "I Ging online befragen",
-      "I Ging Ziehung",
-      "Hexagramme I Ging",
+      "I Ging Münzen werfen",
+      "I Ging ohne Münzen",
+      "Schafgarbenstängel I Ging",
+      "kinästhetische Entropie",
+      "I Ging KI Deutung",
       "CSHC-Protokoll",
       "El I Chingón"
     ],
     {{- else }}
     "keywords": [
       "I Ching consultation online",
-      "cast I Ching hexagram",
-      "I Ching readings",
+      "I Ching coin toss",
+      "cast I Ching without coins",
+      "yarrow stalks I Ching",
+      "kinesthetic entropy",
+      "AI I Ching reading",
       "CSHC protocol",
       "El I Chingón"
     ],
@@ -231,81 +240,54 @@
     },
     "isAccessibleForFree": true,
     {{- if eq $lang "es" }}
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Acceso gratuito diario",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 consultas gratuitas de I Ching asistidas por IA al día.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Vales de consulta",
-        "priceCurrency": "USD",
-        "description": "Créditos prepagos mediante vale o tarjeta de regalo sin registro.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Consulta clásica gratuita y lectura IA opcional",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Generación de hexagrama e informe clásico en PDF gratuitos, más 10 lecturas diarias gratuitas por IA y opción de vales prepagos sin registro.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Captura de Entropía Cinestésica (KEC)",
-      "Interpretación asistida por IA bajo protocolo CSHC",
-      "Textos canónicos de Richard Wilhelm",
-      "Sin registro de cuenta",
-      "Sin rastreo ni cookies",
+      "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC)",
+      "Entrada manual para tiradas con monedas físicas o tallos de milenrama",
+      "Informe clásico gratuito en PDF con textos canónicos de Richard Wilhelm",
+      "Interpretación profunda opcional asistida por IA bajo protocolo CSHC",
+      "Sin registro de cuenta, sin rastreo ni cookies",
       "PWA instalable y código abierto"
     ]
     {{- else if eq $lang "de" }}
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Kostenloses Tageskontingent",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 kostenlose KI-gestützte I-Ging-Konsultationen pro Tag.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Gutscheine",
-        "priceCurrency": "USD",
-        "description": "Prepaid-Guthaben über Gutscheine ohne Kontoanmeldung.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Kostenlose klassische Ziehung und optionale KI-Deutung",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Kostenlose Hexagramm-Erstellung und klassischer PDF-Bericht, plus 10 kostenlose KI-Deutungen pro Tag sowie optionale Gutscheine ohne Konto.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Kinästhetische Entropieerfassung (KEC)",
-      "KI-gestützte Deutung nach dem CSHC-Protokoll",
-      "Kanonische Übersetzung von Richard Wilhelm",
-      "Kein Login erforderlich",
-      "Kein Tracking und keine Cookies",
+      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC)",
+      "Manuelle Eingabe für eigene Münzen oder Schafgarbenstängel",
+      "Kostenloser klassischer PDF-Bericht mit kanonischen Texten von Richard Wilhelm",
+      "Optionale KI-gestützte Deutung nach dem CSHC-Protokoll",
+      "Kein Login, kein Tracking und keine Cookies",
       "Installierbare PWA und Open Source"
     ]
     {{- else }}
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Free Tier",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 free AI-assisted I Ching consultations per day.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Prepaid Vouchers",
-        "priceCurrency": "USD",
-        "description": "Prepaid consultation credits via voucher or gift card without sign-up.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Free Classic Consultation and Optional AI Reading",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free hexagram casting and classic PDF report, plus 10 free AI-assisted readings per day and optional prepaid vouchers without sign-up.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Kinesthetic Entropy Capture (KEC)",
-      "AI-assisted interpretation under the CSHC protocol",
-      "Richard Wilhelm canonical translations",
-      "No login required",
-      "No tracking or cookies",
+      "Coinless casting via Kinesthetic Entropy Capture (KEC)",
+      "Manual input for physical coins or yarrow stalks",
+      "Free classic PDF report with Richard Wilhelm canonical translations",
+      "Optional AI-assisted interpretation under the CSHC protocol",
+      "No login required, no tracking or cookies",
       "Installable PWA and open source"
     ]
     {{- end }}
@@ -317,12 +299,13 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": {{ if eq $lang "es" }}"Búsqueda de Objetos Perdidos — El I Chingón"{{ else if eq $lang "de" }}"Suche nach verlorenen Gegenständen — El I Chingón"{{ else }}"Lost Object Search — El I Chingón"{{ end }},
+    "@id": {{ printf "%s#app" .Permalink | safeURL }},
+    "name": {{ if eq $lang "es" }}"Búsqueda de Objetos Perdidos (Liu Yao) - El I Chingón"{{ else if eq $lang "de" }}"Suche nach verlorenen Gegenständen (Liu Yao) - El I Chingón"{{ else }}"Lost Object Search (Liu Yao) - El I Chingón"{{ end }},
     "alternateName": [
       "Liu Yao Objetos Perdidos",
       "Consulta Liu Yao para Objetos Perdidos",
       "Encontrar Objetos Perdidos con I Ching",
-      "El I Chingón — Objetos Perdidos"
+      "El I Chingón - Objetos Perdidos"
     ],
     "url": {{ .Permalink }},
     "inLanguage": "{{ .Site.Language.Locale }}",
@@ -339,6 +322,7 @@
       "buscar objetos perdidos I Ching",
       "Liu Yao objetos perdidos",
       "Wen Wang Gua",
+      "tirar monedas Liu Yao",
       "I Ching",
       "El I Chingón"
     ],
@@ -347,6 +331,7 @@
       "verlorene Gegenstände I Ging",
       "Liu Yao",
       "Wen Wang Gua",
+      "Liu Yao Münzen",
       "I Ging",
       "El I Chingón"
     ],
@@ -355,6 +340,7 @@
       "find lost objects I Ching",
       "Liu Yao lost items",
       "Wen Wang Gua",
+      "Liu Yao coin cast",
       "I Ching",
       "El I Chingón"
     ],
@@ -371,84 +357,57 @@
     },
     "isAccessibleForFree": true,
     {{- if eq $lang "es" }}
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Acceso gratuito diario",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 consultas gratuitas diarias de Liu Yao asistidas por IA para búsqueda de objetos perdidos.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Vales de consulta",
-        "priceCurrency": "USD",
-        "description": "Créditos prepagos mediante vale o tarjeta de regalo sin registro.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Tabla técnica gratuita y lectura IA opcional",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Tabla de seis líneas e informe base gratuitos en PDF, más 10 lecturas diarias gratuitas de Liu Yao por IA y vales prepagos opcionales sin registro.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Método Liu Yao (Wen Wang Gua)",
-      "Captura de Entropía Cinestésica (KEC)",
-      "Interpretación asistida por IA",
-      "Informe descargable en PDF",
-      "Sin registro de cuenta",
-      "Sin rastreo ni cookies",
+      "Método Liu Yao (Wen Wang Gua) para objetos perdidos",
+      "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC)",
+      "Entrada manual para monedas propias o tiradas previas",
+      "Tabla de seis líneas descargable en PDF gratuita",
+      "Interpretación opcional asistida por IA",
+      "Sin registro de cuenta, sin rastreo ni cookies",
       "PWA instalable y código abierto"
     ]
     {{- else if eq $lang "de" }}
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Kostenloses Tageskontingent",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 kostenlose KI-gestützte Liu-Yao-Konsultationen pro Tag für verlorene Gegenstände.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Gutscheine",
-        "priceCurrency": "USD",
-        "description": "Prepaid-Guthaben über Gutscheine ohne Kontoanmeldung.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Kostenlose Linientabelle und optionale KI-Deutung",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Kostenlose Sechs-Linien-Tabelle als PDF, plus 10 kostenlose KI-gestützte Liu-Yao-Deutungen pro Tag und optionale Gutscheine ohne Konto.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Liu-Yao-Methode (Wen Wang Gua)",
-      "Kinästhetische Entropieerfassung (KEC)",
-      "KI-gestützte Deutung",
-      "Herunterladbarer PDF-Bericht",
-      "Kein Login erforderlich",
-      "Kein Tracking und keine Cookies",
+      "Liu-Yao-Methode (Wen Wang Gua) für verlorene Gegenstände",
+      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC)",
+      "Manuelle Eingabe für eigene Münzen oder frühere Würfe",
+      "Kostenloser PDF-Bericht der sechs Linien",
+      "Optionale KI-gestützte Deutung",
+      "Kein Login, kein Tracking und keine Cookies",
       "Installierbare PWA und Open Source"
     ]
     {{- else }}
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Free Tier",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 free AI-assisted Liu Yao consultations per day for lost object searches.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Prepaid Vouchers",
-        "priceCurrency": "USD",
-        "description": "Prepaid consultation credits via voucher or gift card without sign-up.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Free Line Table and Optional AI Reading",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free six-line hexagram table in PDF, plus 10 free AI-assisted Liu Yao readings per day and optional prepaid vouchers without sign-up.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Liu Yao (Wen Wang Gua) method",
-      "Kinesthetic Entropy Capture (KEC)",
-      "AI-assisted interpretation",
-      "Downloadable PDF report",
-      "No login required",
-      "No tracking or cookies",
+      "Liu Yao (Wen Wang Gua) method for lost objects",
+      "Coinless casting via Kinesthetic Entropy Capture (KEC)",
+      "Manual input for physical coins or previous casts",
+      "Free downloadable six-line PDF report",
+      "Optional AI-assisted interpretation",
+      "No login required, no tracking or cookies",
       "Installable PWA and open source"
     ]
     {{- end }}

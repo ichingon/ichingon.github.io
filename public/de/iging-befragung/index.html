@@ -16,8 +16,8 @@
 
   
   
-    <title>I-Ging-Orakelbefragung &middot; I Chingon</title>
-    <meta name="title" content="I-Ging-Orakelbefragung &middot; I Chingon">
+    <title>I Ging online befragen: mit oder ohne Münzen (KI optional) &middot; I Chingon</title>
+    <meta name="title" content="I Ging online befragen: mit oder ohne Münzen (KI optional) &middot; I Chingon">
   
 
   
@@ -32,7 +32,7 @@
     
   
   
-    <meta name="description" content="Interaktive I Ging App zur Simulation traditioneller Münz- und Schafgarbenmethoden. Reine browserseitige Berechnung ohne Tracking.">
+    <meta name="description" content="Befrage das I Ging online mit eigenen Münzen oder kinästhetischer Entropie. Kostenloser klassischer PDF-Bericht und optionale KI-Deutung ohne Tracking.">
   
   
   
@@ -67,8 +67,8 @@
   
   <meta property="og:url" content="http://localhost:1313/de/iging-befragung/">
   <meta property="og:site_name" content="I Chingon">
-  <meta property="og:title" content="I-Ging-Orakelbefragung">
-  <meta property="og:description" content="Interaktives I Ging Orakel. Algorithmische Simulation von 3 Münzen oder 50 Schafgarbenstängeln mit lokaler Browser-Entropie ohne Tracking.">
+  <meta property="og:title" content="I Ging online befragen: mit oder ohne Münzen (KI optional)">
+  <meta property="og:description" content="Befrage das I Ging kostenlos mit eigenen Münzen oder durch Zeichnen am Bildschirm. Klassischer PDF-Bericht oder optionale KI-Deutung ohne Konto.">
   <meta property="og:locale" content="de">
   <meta property="og:type" content="article">
     <meta property="og:image" content="http://localhost:1313/consulta-iching/featured.jpg">
@@ -76,8 +76,8 @@
   
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="http://localhost:1313/consulta-iching/featured.jpg">
-  <meta name="twitter:title" content="I-Ging-Orakelbefragung">
-  <meta name="twitter:description" content="Interaktives I Ging Orakel. Algorithmische Simulation von 3 Münzen oder 50 Schafgarbenstängeln mit lokaler Browser-Entropie ohne Tracking.">
+  <meta name="twitter:title" content="I Ging online befragen: mit oder ohne Münzen (KI optional)">
+  <meta name="twitter:description" content="Befrage das I Ging kostenlos mit eigenen Münzen oder durch Zeichnen am Bildschirm. Klassischer PDF-Bericht oder optionale KI-Deutung ohne Konto.">
 
   
   
@@ -224,12 +224,12 @@
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "El I Chingón",
+    "@id": "http://localhost:1313/de/iging-befragung/#app",
+    "name": "I Ging Online-Befragung - El I Chingón",
     "alternateName": [
+      "El I Chingón",
       "El I Chingon",
       "I Chingón",
-      "I Chingon",
-      "elichingon",
       "Consulta Oracular del I Ching"
     ],
     "url": "http://localhost:1313/de/iging-befragung/",
@@ -241,11 +241,14 @@
       "https://en.wikipedia.org/wiki/Decision-making"
     ],
     "operatingSystem": "Web, PWA, iOS, Android",
-    "description": "Interaktives I Ging Orakel. Algorithmische Simulation von 3 Münzen oder 50 Schafgarbenstängeln mit lokaler Browser-Entropie ohne Tracking.",
+    "description": "Befrage das I Ging kostenlos mit eigenen Münzen oder durch Zeichnen am Bildschirm. Klassischer PDF-Bericht oder optionale KI-Deutung ohne Konto.",
     "keywords": [
       "I Ging online befragen",
-      "I Ging Ziehung",
-      "Hexagramme I Ging",
+      "I Ging Münzen werfen",
+      "I Ging ohne Münzen",
+      "Schafgarbenstängel I Ging",
+      "kinästhetische Entropie",
+      "I Ging KI Deutung",
       "CSHC-Protokoll",
       "El I Chingón"
     ],
@@ -260,29 +263,20 @@
       "name": "El I Chingón"
     },
     "isAccessibleForFree": true,
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Kostenloses Tageskontingent",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "10 kostenlose KI-gestützte I-Ging-Konsultationen pro Tag.",
-        "availability": "https://schema.org/InStock"
-      },
-      {
-        "@type": "Offer",
-        "name": "Gutscheine",
-        "priceCurrency": "USD",
-        "description": "Prepaid-Guthaben über Gutscheine ohne Kontoanmeldung.",
-        "availability": "https://schema.org/InStock"
-      }
-    ],
+    "offers": {
+      "@type": "Offer",
+      "name": "Kostenlose klassische Ziehung und optionale KI-Deutung",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Kostenlose Hexagramm-Erstellung und klassischer PDF-Bericht, plus 10 kostenlose KI-Deutungen pro Tag sowie optionale Gutscheine ohne Konto.",
+      "availability": "https://schema.org/InStock"
+    },
     "featureList": [
-      "Kinästhetische Entropieerfassung (KEC)",
-      "KI-gestützte Deutung nach dem CSHC-Protokoll",
-      "Kanonische Übersetzung von Richard Wilhelm",
-      "Kein Login erforderlich",
-      "Kein Tracking und keine Cookies",
+      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC)",
+      "Manuelle Eingabe für eigene Münzen oder Schafgarbenstängel",
+      "Kostenloser klassischer PDF-Bericht mit kanonischen Texten von Richard Wilhelm",
+      "Optionale KI-gestützte Deutung nach dem CSHC-Protokoll",
+      "Kein Login, kein Tracking und keine Cookies",
       "Installierbare PWA und Open Source"
     ]
   }
@@ -816,13 +810,13 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
 
-<div class="consulta-iching-page" id="ichingAppRoot" data-lang="de" data-default-date="2026-12-02">
+<div class="consulta-iching-page" id="ichingAppRoot" data-lang="de" data-default-date="2026-12-03">
   <div class="iching-consultation-container">
 
     
     <div class="consultation-card" id="formWrap">
-      <h1 class="title">I-Ging-Orakelbefragung</h1>
-      <p class="subtitle" style="display:none;">Interaktives I Ging Orakel. Algorithmische Simulation von 3 Münzen oder 50 Schafgarbenstängeln mit lokaler Browser-Entropie ohne Tracking.</p>
+      <h1 class="title">I Ging online befragen: mit oder ohne Münzen (KI optional)</h1>
+      <p class="subtitle" style="display:none;">Befrage das I Ging kostenlos mit eigenen Münzen oder durch Zeichnen am Bildschirm. Klassischer PDF-Bericht oder optionale KI-Deutung ohne Konto.</p>
       
       
       <div style="display: flex; justify-content: flex-end; margin-bottom: 15px;">
@@ -922,7 +916,7 @@
 
         <div class="privacy-banner" style="display: flex; flex-direction: column; gap: 4px;">
           <span>🔒 Alle Berechnungen finden lokal in deinem Browser statt. Keine Daten werden gespeichert.</span>
-          <span style="font-size: 0.7rem; color: #555;">Simulación matemática de 3 monedas o 50 varillas con entropía local.</span>
+          <span style="font-size: 0.7rem; color: #555;">Mathematische Simulation von 3 Münzen oder 50 Schafgarbenstängeln mit lokaler Entropie.</span>
         </div>
 
         <button type="submit" class="btn-action" id="btnStart" style="background-color: #f59e0b; border-color: #d97706; color: #111827; font-weight: 600;">
@@ -947,7 +941,7 @@
     <div class="consultation-card" id="resultWrap" style="display: none;">
       
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h1 class="title" style="margin: 0; flex-grow: 1;">Orakel abgeschlossen</h1>
+        <h2 class="title" style="margin: 0; flex-grow: 1;">Orakel abgeschlossen</h2>
         
         <button type="button" onclick="window.abrirTutorial(5)" style="background: none; border: none; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0.8; transition: opacity 0.2s; margin-left: 10px;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" aria-label="Ver Tutorial">❓</button>
       </div>
@@ -1000,6 +994,29 @@
       </button>
       
     </div> 
+
+<section class="iching-faq" aria-label="FAQ">
+      
+        <details>
+          <summary>Kann ich eigene Münzen nutzen oder ohne Münzen befragen?</summary>
+          <p>
+            Ja. Du kannst deine eigenen Münzen oder Schafgarbenstängel verwenden und das Ergebnis unter „Erweiterte Optionen“ manuell eingeben, oder ohne Münzen befragen, indem du Striche auf dem Bildschirm zeichnest. Mehr dazu in unserer <a href="/de/artikel/wie-man-das-i-ging-mit-der-munzenmethode-befragt/">Anleitung zur Münzmethode</a> und im <a href="/de/artikel/i-ging-konsultieren-mit-app/">Leitfaden zur App</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Ist die KI-Deutung verpflichtend oder kostenlos?</summary>
+          <p>
+            Das Erstellen des Hexagramms und der klassische PDF-Bericht mit den Texten von Richard Wilhelm sind immer kostenlos. Optional kannst du am Ende eine KI-gestützte Deutung über das kostenlose Tageskontingent oder einen Gutschein anfordern.
+          </p>
+        </details>
+        <details>
+          <summary>Muss ich ein Konto erstellen oder meine E-Mail angeben?</summary>
+          <p>
+            Nein. Alles läuft direkt in deinem Browser ab, ohne Registrierung, ohne E-Mail-Adresse und ohne Speicherung deiner Anfragen.
+          </p>
+        </details>
+      
+    </section>
 
     
     <div id="ritualWarningModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; justify-content: center; align-items: center; padding: 16px; box-sizing: border-box;">
@@ -1057,6 +1074,13 @@
 .summary-row:last-child { border-bottom: none; }
 .summary-label { color: #888; }
 .summary-val { color: #eee; font-weight: 500; }
+.iching-faq { margin-top: 16px; background: rgba(20, 20, 20, 0.75); border: 1px solid #2a2a2a; border-radius: 4px; padding: 6px 14px; box-sizing: border-box; }
+.iching-faq details { border-bottom: 1px solid #222; padding: 8px 0; }
+.iching-faq details:last-child { border-bottom: none; }
+.iching-faq summary { font-size: 0.8rem; color: #999; cursor: pointer; outline: none; }
+.iching-faq summary:hover { color: #ddd; }
+.iching-faq p { font-size: 0.78rem; color: #aaa; line-height: 1.5; margin: 8px 0 4px 0; }
+.iching-faq a { color: #eab308; text-decoration: underline; }
 </style>
 
 <script>
