@@ -16,8 +16,8 @@
 
   
   
-    <title>Consulta Liu Yao — Objetos Perdidos &middot; El I Chingón</title>
-    <meta name="title" content="Consulta Liu Yao — Objetos Perdidos &middot; El I Chingón">
+    <title>Encontrar objetos perdidos con I Ching (Liu Yao) online &middot; El I Chingón</title>
+    <meta name="title" content="Encontrar objetos perdidos con I Ching (Liu Yao) online &middot; El I Chingón">
   
 
   
@@ -32,7 +32,7 @@
     
   
   
-    <meta name="description" content="Consulta oracular para localizar objetos perdidos mediante el método Liu Yao.">
+    <meta name="description" content="Consulta el método Liu Yao del I Ching para orientar la búsqueda de objetos perdidos. Con monedas propias o sin monedas, PDF gratis e IA opcional.">
   
   
   
@@ -67,8 +67,8 @@
   
   <meta property="og:url" content="http://localhost:1313/objetos-perdidos/">
   <meta property="og:site_name" content="El I Chingón">
-  <meta property="og:title" content="Consulta Liu Yao — Objetos Perdidos">
-  <meta property="og:description" content="Localiza objetos perdidos con el método tradicional de las seis líneas.">
+  <meta property="og:title" content="Encontrar objetos perdidos con I Ching (Liu Yao) online">
+  <meta property="og:description" content="Busca objetos perdidos con el método Liu Yao del I Ching. Usa tus monedas o dibuja en pantalla. Informe PDF gratis y lectura por IA opcional, sin registro.">
   <meta property="og:locale" content="es">
   <meta property="og:type" content="article">
     <meta property="og:image" content="http://localhost:1313/objetos-perdidos/featured.jpg">
@@ -76,8 +76,8 @@
   
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="http://localhost:1313/objetos-perdidos/featured.jpg">
-  <meta name="twitter:title" content="Consulta Liu Yao — Objetos Perdidos">
-  <meta name="twitter:description" content="Localiza objetos perdidos con el método tradicional de las seis líneas.">
+  <meta name="twitter:title" content="Encontrar objetos perdidos con I Ching (Liu Yao) online">
+  <meta name="twitter:description" content="Busca objetos perdidos con el método Liu Yao del I Ching. Usa tus monedas o dibuja en pantalla. Informe PDF gratis y lectura por IA opcional, sin registro.">
 
   
   
@@ -241,7 +241,7 @@
       "https://en.wikipedia.org/wiki/Divination"
     ],
     "operatingSystem": "Web, PWA, iOS, Android",
-    "description": "Localiza objetos perdidos con el método tradicional de las seis líneas.",
+    "description": "Busca objetos perdidos con el método Liu Yao del I Ching. Usa tus monedas o dibuja en pantalla. Informe PDF gratis y lectura por IA opcional, sin registro.",
     "keywords": [
       "buscar objetos perdidos I Ching",
       "Liu Yao objetos perdidos",
@@ -428,10 +428,31 @@
       
     
       
-        <a href="/consulta-oraculo/" class="text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400 ">
+        <div class="relative inline-block custom-menu-parent" id="menu-parent-2" style="padding-bottom: 10px; margin-bottom: -10px;">
+          <button class="flex items-center space-x-1 text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400" style="background: none; border: none; cursor: pointer;">
+            <span>☯️ Consulta Oracular</span>
+            <svg class="w-4 h-4 fill-current text-neutral-400" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+          </button>
           
-          ☯️ Consulta Oracular
-        </a>
+          <div id="menu-dropdown-2" class="rounded-md shadow-xl bg-neutral-100 dark:bg-neutral-800 custom-menu-dropdown" 
+               style="display: none; position: absolute; right: 0; top: 100%; z-index: 50; width: 200px; mt-1 border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);">
+            <div style="padding: 4px 0;">
+              
+                <a href="/consulta-oraculo/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Todos los métodos
+                </a>
+              
+                <a href="/consulta-iching/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Consulta I Ching
+                </a>
+              
+                <a href="/objetos-perdidos/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Objetos perdidos (Liu Yao)
+                </a>
+              
+            </div>
+          </div>
+        </div>
       
     
       
@@ -667,10 +688,27 @@
         
       
         
-          <a href="/consulta-oraculo/" class="font-medium py-2 block custom-mobile-link ">
-            
-            ☯️ Consulta Oracular
-          </a>
+          <div class="flex flex-col space-y-1 custom-mobile-parent" id="mob-parent-2">
+            <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
+              <span>☯️ Consulta Oracular</span>
+              <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+            </button>
+            <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
+              
+                <a href="/consulta-oraculo/" class="custom-mobile-sublink">
+                  Todos los métodos
+                </a>
+              
+                <a href="/consulta-iching/" class="custom-mobile-sublink">
+                  Consulta I Ching
+                </a>
+              
+                <a href="/objetos-perdidos/" class="custom-mobile-sublink">
+                  Objetos perdidos (Liu Yao)
+                </a>
+              
+            </div>
+          </div>
         
       
         
@@ -814,8 +852,8 @@
 
     
     <div class="consultation-card" id="formWrap">
-      <h1 class="title">Consulta Liu Yao — Objetos Perdidos</h1>
-      <p class="subtitle">Localiza objetos perdidos con el método tradicional de las seis líneas.</p>
+      <h1 class="title">Encontrar objetos perdidos con I Ching (Liu Yao) online</h1>
+      <p class="subtitle">Busca objetos perdidos con el método Liu Yao del I Ching. Usa tus monedas o dibuja en pantalla. Informe PDF gratis y lectura por IA opcional, sin registro.</p>
 
       <div style="display: flex; justify-content: flex-end; margin-bottom: 15px;">
         <button type="button" onclick="window.abrirTutorialObjetos(1)" style="background: none; border: none; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0.8; transition: opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" aria-label="Ver Tutorial">❓</button>
@@ -884,7 +922,7 @@
                 Fecha de la consulta (AAAA-MM-DD)
               </label>
               <input type="text" id="consultationDate" class="form-input" maxlength="10"
-                value="2026-12-03" readonly
+                value="2026-12-04" readonly
                 style="background:#1a1a1a;cursor:not-allowed;">
             </div>
 
@@ -941,7 +979,7 @@
     <div class="consultation-card" id="resultWrap" style="display:none;">
 
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h1 class="title" style="margin: 0; flex-grow: 1;">Consulta completada</h1>
+        <h2 class="title" style="margin: 0; flex-grow: 1;">Consulta completada</h2>
 
         <button type="button" onclick="window.abrirTutorialObjetos(6)" style="background: none; border: none; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0.8; transition: opacity 0.2s; margin-left: 10px;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" aria-label="Ver Tutorial">❓</button>
       </div>
@@ -997,6 +1035,29 @@
       </button>
     </div>
 
+<section class="objetos-faq" aria-label="FAQ">
+      
+        <details>
+          <summary>¿Cómo ayuda el I Ching (Liu Yao) a buscar objetos perdidos?</summary>
+          <p>
+            El método Liu Yao asigna elementos y relaciones a las seis líneas del hexagrama para ofrecer pistas sobre el estado del objeto, si está cerca o lejos y hacia dónde orientar la búsqueda. Puedes leer más en nuestra <a href="/articulos/encontrar-objetos-perdidos/">guía para encontrar objetos perdidos con Liu Yao</a>.
+          </p>
+        </details>
+        <details>
+          <summary>¿Puedo usar mis propias monedas o consultar sin monedas?</summary>
+          <p>
+            Sí. Puedes generar la tirada sin monedas dibujando trazos en la pantalla, o activar la entrada manual en Opciones avanzadas para introducir el resultado de tus propias monedas o de una tirada previa. Revisa la <a href="/articulos/como-consultar-con-app/">guía para consultar con la app</a> o el <a href="/articulos/como-consultar-el-iching-con-las-monedas/">método tradicional de las tres monedas</a>.
+          </p>
+        </details>
+        <details>
+          <summary>¿La consulta es gratuita y requiere registro?</summary>
+          <p>
+            La tabla de seis líneas y el informe en PDF son siempre gratuitos. Al terminar, si lo deseas, puedes pedir una interpretación en lenguaje claro asistida por IA. Todo funciona en tu navegador, sin cuentas ni correo electrónico.
+          </p>
+        </details>
+      
+    </section>
+
     
     <div id="modalContenedorIAObjetos" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:9999;justify-content:center;align-items:center;padding:20px;box-sizing:border-box;">
       <iframe src="/app/ia-objetos-perdidos-modal.html?lang=es"
@@ -1034,6 +1095,13 @@
 .summary-row:last-child { border-bottom:none; }
 .summary-label { color:#888; }
 .summary-val { color:#eee; font-weight:500; }
+.objetos-faq { margin-top: 16px; background: rgba(20, 20, 20, 0.75); border: 1px solid #2a2a2a; border-radius: 4px; padding: 6px 14px; box-sizing: border-box; }
+.objetos-faq details { border-bottom: 1px solid #222; padding: 8px 0; }
+.objetos-faq details:last-child { border-bottom: none; }
+.objetos-faq summary { font-size: 0.8rem; color: #999; cursor: pointer; outline: none; }
+.objetos-faq summary:hover { color: #ddd; }
+.objetos-faq p { font-size: 0.78rem; color: #aaa; line-height: 1.5; margin: 8px 0 4px 0; }
+.objetos-faq a { color: #eab308; text-decoration: underline; }
 </style>
 
 <script>

@@ -179,9 +179,9 @@
     <div class="consultation-card" id="resultWrap" style="display:none;">
 
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h1 class="title" style="margin: 0; flex-grow: 1;">{{ if eq .Language.Lang "de" }}Konsultation abgeschlossen
+        <h2 class="title" style="margin: 0; flex-grow: 1;">{{ if eq .Language.Lang "de" }}Konsultation abgeschlossen
           {{ else if eq .Language.Lang "en" }}Consultation complete
-          {{ else }}Consulta completada{{ end }}</h1>
+          {{ else }}Consulta completada{{ end }}</h2>
 
         <button type="button" onclick="window.abrirTutorialObjetos(6)" style="background: none; border: none; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0.8; transition: opacity 0.2s; margin-left: 10px;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" aria-label="Ver Tutorial">❓</button>
       </div>
@@ -259,6 +259,71 @@
       </button>
     </div>
 
+<!-- Información rápida desplegable (SEO e IA, visualmente discreta) -->
+    {{- $linkLiuYao := relref . "/articulos/encontrar-objetos-perdidos" -}}
+    {{- $linkMonedas := relref . "/articulos/como-consultar-el-iching-con-las-monedas" -}}
+    {{- $linkApp := relref . "/articulos/como-consultar-con-app" -}}
+    <section class="objetos-faq" aria-label="FAQ">
+      {{ if eq .Language.Lang "de" }}
+        <details>
+          <summary>Wie hilft das I Ging (Liu Yao) bei der Suche nach verlorenen Gegenständen?</summary>
+          <p>
+            Die Liu-Yao-Methode weist den sechs Linien des Hexagramms Elemente und Beziehungen zu, um Hinweise auf den Zustand, die Nähe und die wahrscheinliche Richtung des gesuchten Gegenstands zu geben. Mehr dazu liest du in unserem <a href="{{ $linkLiuYao }}">Leitfaden zu verlorenen Gegenständen mit Liu Yao</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Kann ich eigene Münzen nutzen oder ohne Münzen befragen?</summary>
+          <p>
+            Ja. Du kannst direkt am Bildschirm Striche zeichnen, um deine Ziehung ohne Münzen zu erstellen, oder unter „Erweiterte Optionen“ die manuelle Eingabe aktivieren, wenn du deine eigenen Münzen oder einen früheren Wurf nutzen möchtest. Mehr dazu im <a href="{{ $linkApp }}">Leitfaden zur App</a> und in unserer <a href="{{ $linkMonedas }}">Anleitung zur Münzmethode</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Ist die Auswertung kostenlos und brauche ich ein Konto?</summary>
+          <p>
+            Die Sechs-Linien-Tabelle und der PDF-Bericht sind immer kostenlos. Optional kannst du am Ende eine KI-Deutung in klarer Sprache anfordern. Alles läuft privat in deinem Browser, ohne Anmeldung und ohne E-Mail.
+          </p>
+        </details>
+      {{ else if eq .Language.Lang "en" }}
+        <details>
+          <summary>How does the I Ching (Liu Yao) help search for lost objects?</summary>
+          <p>
+            The Liu Yao method assigns elements and relationships to the six lines of the hexagram to map clues about the item's state, proximity, and likely direction. Learn more in our <a href="{{ $linkLiuYao }}">guide to finding lost objects with Liu Yao</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Can I use my own coins or consult without coins?</summary>
+          <p>
+            Yes. You can cast without coins by drawing strokes on the screen, or enable manual input under Advanced Options to enter results from your own physical coins or a previous cast. See our <a href="{{ $linkApp }}">app consultation guide</a> or the <a href="{{ $linkMonedas }}">three-coin method guide</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Is the consultation free and do I need an account?</summary>
+          <p>
+            The six-line hexagram table and PDF report are always free. Optionally, you can request a plain-language AI reading at the end. Everything runs privately in your browser with no sign-up and no email required.
+          </p>
+        </details>
+      {{ else }}
+        <details>
+          <summary>¿Cómo ayuda el I Ching (Liu Yao) a buscar objetos perdidos?</summary>
+          <p>
+            El método Liu Yao asigna elementos y relaciones a las seis líneas del hexagrama para ofrecer pistas sobre el estado del objeto, si está cerca o lejos y hacia dónde orientar la búsqueda. Puedes leer más en nuestra <a href="{{ $linkLiuYao }}">guía para encontrar objetos perdidos con Liu Yao</a>.
+          </p>
+        </details>
+        <details>
+          <summary>¿Puedo usar mis propias monedas o consultar sin monedas?</summary>
+          <p>
+            Sí. Puedes generar la tirada sin monedas dibujando trazos en la pantalla, o activar la entrada manual en Opciones avanzadas para introducir el resultado de tus propias monedas o de una tirada previa. Revisa la <a href="{{ $linkApp }}">guía para consultar con la app</a> o el <a href="{{ $linkMonedas }}">método tradicional de las tres monedas</a>.
+          </p>
+        </details>
+        <details>
+          <summary>¿La consulta es gratuita y requiere registro?</summary>
+          <p>
+            La tabla de seis líneas y el informe en PDF son siempre gratuitos. Al terminar, si lo deseas, puedes pedir una interpretación en lenguaje claro asistida por IA. Todo funciona en tu navegador, sin cuentas ni correo electrónico.
+          </p>
+        </details>
+      {{ end }}
+    </section>
+
     <!-- Contenedor del modal IA -->
     <div id="modalContenedorIAObjetos" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:9999;justify-content:center;align-items:center;padding:20px;box-sizing:border-box;">
       <iframe src="/app/ia-objetos-perdidos-modal.html?lang={{ .Language.Lang }}"
@@ -296,6 +361,13 @@
 .summary-row:last-child { border-bottom:none; }
 .summary-label { color:#888; }
 .summary-val { color:#eee; font-weight:500; }
+.objetos-faq { margin-top: 16px; background: rgba(20, 20, 20, 0.75); border: 1px solid #2a2a2a; border-radius: 4px; padding: 6px 14px; box-sizing: border-box; }
+.objetos-faq details { border-bottom: 1px solid #222; padding: 8px 0; }
+.objetos-faq details:last-child { border-bottom: none; }
+.objetos-faq summary { font-size: 0.8rem; color: #999; cursor: pointer; outline: none; }
+.objetos-faq summary:hover { color: #ddd; }
+.objetos-faq p { font-size: 0.78rem; color: #aaa; line-height: 1.5; margin: 8px 0 4px 0; }
+.objetos-faq a { color: #eab308; text-decoration: underline; }
 </style>
 
 <script>

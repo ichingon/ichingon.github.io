@@ -310,16 +310,6 @@
     </item>
     
     <item>
-      <title>Consulta Liu Yao — Objetos Perdidos</title>
-      <link>http://localhost:1313/objetos-perdidos/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>http://localhost:1313/objetos-perdidos/</guid>
-      <description>Consulta oracular para localizar objetos perdidos mediante el método Liu Yao.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/objetos-perdidos/featured.jpg" />
-    </item>
-    
-    <item>
       <title>Consulta Oracular</title>
       <link>http://localhost:1313/consulta-oraculo/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -327,6 +317,16 @@
       <guid>http://localhost:1313/consulta-oraculo/</guid>
       <description>Selector de métodos de consulta oracular.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/consulta-oraculo/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>Encontrar objetos perdidos con I Ching (Liu Yao) online</title>
+      <link>http://localhost:1313/objetos-perdidos/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/objetos-perdidos/</guid>
+      <description>Consulta el método Liu Yao del I Ching para orientar la búsqueda de objetos perdidos. Con monedas propias o sin monedas, PDF gratis e IA opcional.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/objetos-perdidos/featured.jpg" />
     </item>
     
   </channel>

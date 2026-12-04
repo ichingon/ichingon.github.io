@@ -113,10 +113,29 @@ enableRobotsTXT = true
       pageRef = "articulos"
       weight = 2
 
-    # 5. Consulta Oracular (Entre Artículos y YouTube)
+    # 5. Consulta Oracular (Desplegable entre Artículos y YouTube)
     [[languages.es.menu.main]]
       name = "☯️ Consulta Oracular"
+      identifier = "consulta-parent"
+      url = "#"
+      weight = 3
+
+    [[languages.es.menu.main]]
+      name = "Todos los métodos"
       pageRef = "consulta-oraculo"
+      parent = "consulta-parent"
+      weight = 1
+
+    [[languages.es.menu.main]]
+      name = "Consulta I Ching"
+      pageRef = "consulta-iching"
+      parent = "consulta-parent"
+      weight = 2
+
+    [[languages.es.menu.main]]
+      name = "Objetos perdidos (Liu Yao)"
+      pageRef = "objetos-perdidos"
+      parent = "consulta-parent"
       weight = 3
 
     # 6. External Link
@@ -233,10 +252,29 @@ enableRobotsTXT = true
       pageRef = "articulos"
       weight = 2
 
-    # 5. I Ching Consultation (Entre Articles y YouTube)
+    # 5. Oracle Consultation (Dropdown between Articles and YouTube)
     [[languages.en.menu.main]]
       name = "☯️ Oracle Consultation"
+      identifier = "consulta-parent"
+      url = "#"
+      weight = 3
+
+    [[languages.en.menu.main]]
+      name = "All Methods"
       pageRef = "consulta-oraculo"
+      parent = "consulta-parent"
+      weight = 1
+
+    [[languages.en.menu.main]]
+      name = "I Ching Consultation"
+      pageRef = "consulta-iching"
+      parent = "consulta-parent"
+      weight = 2
+
+    [[languages.en.menu.main]]
+      name = "Lost Objects (Liu Yao)"
+      pageRef = "objetos-perdidos"
+      parent = "consulta-parent"
       weight = 3
 
     # 6. External Link
@@ -353,10 +391,29 @@ enableRobotsTXT = true
       pageRef = "articulos"
       weight = 2
 
-    # 5. I Ging Beratung (Entre Artikel y YouTube)
+    # 5. Befragung des Orakels (Dropdown zwischen Artikel und YouTube)
     [[languages.de.menu.main]]
       name = "☯️ Befragung des Orakels"
+      identifier = "consulta-parent"
+      url = "#"
+      weight = 3
+
+    [[languages.de.menu.main]]
+      name = "Alle Methoden"
       pageRef = "consulta-oraculo"
+      parent = "consulta-parent"
+      weight = 1
+
+    [[languages.de.menu.main]]
+      name = "I Ging Befragung"
+      pageRef = "consulta-iching"
+      parent = "consulta-parent"
+      weight = 2
+
+    [[languages.de.menu.main]]
+      name = "Verlorene Gegenstände (Liu Yao)"
+      pageRef = "objetos-perdidos"
+      parent = "consulta-parent"
       weight = 3
 
     # 6. External Link

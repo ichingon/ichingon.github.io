@@ -411,10 +411,31 @@ Welche Fragen beantwortet das I Ging nicht? # Ich frage nicht „was man am best
       
     
       
-        <a href="/de/orakel-konsultation/" class="text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400 ">
+        <div class="relative inline-block custom-menu-parent" id="menu-parent-2" style="padding-bottom: 10px; margin-bottom: -10px;">
+          <button class="flex items-center space-x-1 text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400" style="background: none; border: none; cursor: pointer;">
+            <span>☯️ Befragung des Orakels</span>
+            <svg class="w-4 h-4 fill-current text-neutral-400" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+          </button>
           
-          ☯️ Befragung des Orakels
-        </a>
+          <div id="menu-dropdown-2" class="rounded-md shadow-xl bg-neutral-100 dark:bg-neutral-800 custom-menu-dropdown" 
+               style="display: none; position: absolute; right: 0; top: 100%; z-index: 50; width: 200px; mt-1 border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);">
+            <div style="padding: 4px 0;">
+              
+                <a href="/de/orakel-konsultation/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Alle Methoden
+                </a>
+              
+                <a href="/de/iging-befragung/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  I Ging Befragung
+                </a>
+              
+                <a href="/de/verlorene-objekte/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Verlorene Gegenstände (Liu Yao)
+                </a>
+              
+            </div>
+          </div>
+        </div>
       
     
       
@@ -650,10 +671,27 @@ Welche Fragen beantwortet das I Ging nicht? # Ich frage nicht „was man am best
         
       
         
-          <a href="/de/orakel-konsultation/" class="font-medium py-2 block custom-mobile-link ">
-            
-            ☯️ Befragung des Orakels
-          </a>
+          <div class="flex flex-col space-y-1 custom-mobile-parent" id="mob-parent-2">
+            <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
+              <span>☯️ Befragung des Orakels</span>
+              <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+            </button>
+            <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
+              
+                <a href="/de/orakel-konsultation/" class="custom-mobile-sublink">
+                  Alle Methoden
+                </a>
+              
+                <a href="/de/iging-befragung/" class="custom-mobile-sublink">
+                  I Ging Befragung
+                </a>
+              
+                <a href="/de/verlorene-objekte/" class="custom-mobile-sublink">
+                  Verlorene Gegenstände (Liu Yao)
+                </a>
+              
+            </div>
+          </div>
         
       
         

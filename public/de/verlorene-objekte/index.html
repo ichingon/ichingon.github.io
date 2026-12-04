@@ -16,8 +16,8 @@
 
   
   
-    <title>Liu Yao Konsultation — Verlorene Objekte &middot; I Chingon</title>
-    <meta name="title" content="Liu Yao Konsultation — Verlorene Objekte &middot; I Chingon">
+    <title>Verlorene Gegenstände mit I Ging (Liu Yao) finden &middot; I Chingon</title>
+    <meta name="title" content="Verlorene Gegenstände mit I Ging (Liu Yao) finden &middot; I Chingon">
   
 
   
@@ -32,7 +32,7 @@
     
   
   
-    <meta name="description" content="Orakel-Konsultation zur Lokalisierung verlorener Objekte mit der Liu-Yao-Methode.">
+    <meta name="description" content="Befrage die Liu-Yao-Methode des I Ging zur Suche nach verlorenen Gegenständen. Mit oder ohne Münzen, kostenloser PDF-Bericht und optionale KI.">
   
   
   
@@ -67,8 +67,8 @@
   
   <meta property="og:url" content="http://localhost:1313/de/verlorene-objekte/">
   <meta property="og:site_name" content="I Chingon">
-  <meta property="og:title" content="Liu Yao Konsultation — Verlorene Objekte">
-  <meta property="og:description" content="Lokalisiere verlorene Objekte mit der traditionellen Methode der sechs Linien.">
+  <meta property="og:title" content="Verlorene Gegenstände mit I Ging (Liu Yao) finden">
+  <meta property="og:description" content="Finde verlorene Gegenstände mit der Liu-Yao-Methode des I Ging. Mit eigenen Münzen oder am Bildschirm. Kostenloses PDF und optionale KI, ohne Konto.">
   <meta property="og:locale" content="de">
   <meta property="og:type" content="article">
     <meta property="og:image" content="http://localhost:1313/objetos-perdidos/featured.jpg">
@@ -76,8 +76,8 @@
   
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="http://localhost:1313/objetos-perdidos/featured.jpg">
-  <meta name="twitter:title" content="Liu Yao Konsultation — Verlorene Objekte">
-  <meta name="twitter:description" content="Lokalisiere verlorene Objekte mit der traditionellen Methode der sechs Linien.">
+  <meta name="twitter:title" content="Verlorene Gegenstände mit I Ging (Liu Yao) finden">
+  <meta name="twitter:description" content="Finde verlorene Gegenstände mit der Liu-Yao-Methode des I Ging. Mit eigenen Münzen oder am Bildschirm. Kostenloses PDF und optionale KI, ohne Konto.">
 
   
   
@@ -241,7 +241,7 @@
       "https://en.wikipedia.org/wiki/Divination"
     ],
     "operatingSystem": "Web, PWA, iOS, Android",
-    "description": "Lokalisiere verlorene Objekte mit der traditionellen Methode der sechs Linien.",
+    "description": "Finde verlorene Gegenstände mit der Liu-Yao-Methode des I Ging. Mit eigenen Münzen oder am Bildschirm. Kostenloses PDF und optionale KI, ohne Konto.",
     "keywords": [
       "verlorene Gegenstände I Ging",
       "Liu Yao",
@@ -428,10 +428,31 @@
       
     
       
-        <a href="/de/orakel-konsultation/" class="text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400 ">
+        <div class="relative inline-block custom-menu-parent" id="menu-parent-2" style="padding-bottom: 10px; margin-bottom: -10px;">
+          <button class="flex items-center space-x-1 text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400" style="background: none; border: none; cursor: pointer;">
+            <span>☯️ Befragung des Orakels</span>
+            <svg class="w-4 h-4 fill-current text-neutral-400" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+          </button>
           
-          ☯️ Befragung des Orakels
-        </a>
+          <div id="menu-dropdown-2" class="rounded-md shadow-xl bg-neutral-100 dark:bg-neutral-800 custom-menu-dropdown" 
+               style="display: none; position: absolute; right: 0; top: 100%; z-index: 50; width: 200px; mt-1 border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);">
+            <div style="padding: 4px 0;">
+              
+                <a href="/de/orakel-konsultation/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Alle Methoden
+                </a>
+              
+                <a href="/de/iging-befragung/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  I Ging Befragung
+                </a>
+              
+                <a href="/de/verlorene-objekte/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Verlorene Gegenstände (Liu Yao)
+                </a>
+              
+            </div>
+          </div>
+        </div>
       
     
       
@@ -667,10 +688,27 @@
         
       
         
-          <a href="/de/orakel-konsultation/" class="font-medium py-2 block custom-mobile-link ">
-            
-            ☯️ Befragung des Orakels
-          </a>
+          <div class="flex flex-col space-y-1 custom-mobile-parent" id="mob-parent-2">
+            <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
+              <span>☯️ Befragung des Orakels</span>
+              <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+            </button>
+            <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
+              
+                <a href="/de/orakel-konsultation/" class="custom-mobile-sublink">
+                  Alle Methoden
+                </a>
+              
+                <a href="/de/iging-befragung/" class="custom-mobile-sublink">
+                  I Ging Befragung
+                </a>
+              
+                <a href="/de/verlorene-objekte/" class="custom-mobile-sublink">
+                  Verlorene Gegenstände (Liu Yao)
+                </a>
+              
+            </div>
+          </div>
         
       
         
@@ -814,8 +852,8 @@
 
     
     <div class="consultation-card" id="formWrap">
-      <h1 class="title">Liu Yao Konsultation — Verlorene Objekte</h1>
-      <p class="subtitle">Lokalisiere verlorene Objekte mit der traditionellen Methode der sechs Linien.</p>
+      <h1 class="title">Verlorene Gegenstände mit I Ging (Liu Yao) finden</h1>
+      <p class="subtitle">Finde verlorene Gegenstände mit der Liu-Yao-Methode des I Ging. Mit eigenen Münzen oder am Bildschirm. Kostenloses PDF und optionale KI, ohne Konto.</p>
 
       <div style="display: flex; justify-content: flex-end; margin-bottom: 15px;">
         <button type="button" onclick="window.abrirTutorialObjetos(1)" style="background: none; border: none; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0.8; transition: opacity 0.2s;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" aria-label="Ver Tutorial">❓</button>
@@ -898,7 +936,7 @@
                  (AAAA-MM-DD)
               </label>
               <input type="text" id="consultationDate" class="form-input" maxlength="10"
-                value="2026-12-03" readonly
+                value="2026-12-04" readonly
                 style="background:#1a1a1a;cursor:not-allowed;">
             </div>
 
@@ -963,8 +1001,8 @@
     <div class="consultation-card" id="resultWrap" style="display:none;">
 
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h1 class="title" style="margin: 0; flex-grow: 1;">Konsultation abgeschlossen
-          </h1>
+        <h2 class="title" style="margin: 0; flex-grow: 1;">Konsultation abgeschlossen
+          </h2>
 
         <button type="button" onclick="window.abrirTutorialObjetos(6)" style="background: none; border: none; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; opacity: 0.8; transition: opacity 0.2s; margin-left: 10px;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" aria-label="Ver Tutorial">❓</button>
       </div>
@@ -1031,6 +1069,29 @@
       </button>
     </div>
 
+<section class="objetos-faq" aria-label="FAQ">
+      
+        <details>
+          <summary>Wie hilft das I Ging (Liu Yao) bei der Suche nach verlorenen Gegenständen?</summary>
+          <p>
+            Die Liu-Yao-Methode weist den sechs Linien des Hexagramms Elemente und Beziehungen zu, um Hinweise auf den Zustand, die Nähe und die wahrscheinliche Richtung des gesuchten Gegenstands zu geben. Mehr dazu liest du in unserem <a href="/de/artikel/verlorene-gegenstaende-finden/">Leitfaden zu verlorenen Gegenständen mit Liu Yao</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Kann ich eigene Münzen nutzen oder ohne Münzen befragen?</summary>
+          <p>
+            Ja. Du kannst direkt am Bildschirm Striche zeichnen, um deine Ziehung ohne Münzen zu erstellen, oder unter „Erweiterte Optionen“ die manuelle Eingabe aktivieren, wenn du deine eigenen Münzen oder einen früheren Wurf nutzen möchtest. Mehr dazu im <a href="/de/artikel/i-ging-konsultieren-mit-app/">Leitfaden zur App</a> und in unserer <a href="/de/artikel/wie-man-das-i-ging-mit-der-munzenmethode-befragt/">Anleitung zur Münzmethode</a>.
+          </p>
+        </details>
+        <details>
+          <summary>Ist die Auswertung kostenlos und brauche ich ein Konto?</summary>
+          <p>
+            Die Sechs-Linien-Tabelle und der PDF-Bericht sind immer kostenlos. Optional kannst du am Ende eine KI-Deutung in klarer Sprache anfordern. Alles läuft privat in deinem Browser, ohne Anmeldung und ohne E-Mail.
+          </p>
+        </details>
+      
+    </section>
+
     
     <div id="modalContenedorIAObjetos" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:9999;justify-content:center;align-items:center;padding:20px;box-sizing:border-box;">
       <iframe src="/app/ia-objetos-perdidos-modal.html?lang=de"
@@ -1068,6 +1129,13 @@
 .summary-row:last-child { border-bottom:none; }
 .summary-label { color:#888; }
 .summary-val { color:#eee; font-weight:500; }
+.objetos-faq { margin-top: 16px; background: rgba(20, 20, 20, 0.75); border: 1px solid #2a2a2a; border-radius: 4px; padding: 6px 14px; box-sizing: border-box; }
+.objetos-faq details { border-bottom: 1px solid #222; padding: 8px 0; }
+.objetos-faq details:last-child { border-bottom: none; }
+.objetos-faq summary { font-size: 0.8rem; color: #999; cursor: pointer; outline: none; }
+.objetos-faq summary:hover { color: #ddd; }
+.objetos-faq p { font-size: 0.78rem; color: #aaa; line-height: 1.5; margin: 8px 0 4px 0; }
+.objetos-faq a { color: #eab308; text-decoration: underline; }
 </style>
 
 <script>
