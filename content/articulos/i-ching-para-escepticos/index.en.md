@@ -7,6 +7,7 @@ showAuthorBottom: true
 tags: ["Philosophy, Science and Technology"]
 description: "Can three random coins give you good advice? Is the I Ching pure magic and superstition - or is there something rational behind it?"
 summary: "No magic and no fortune-telling: why judging the I Ching as superstition is a category error, and how its channeled chance outperforms the statistical mediocrity of conventional chatbots."
+slug : "i-ching-for-skeptics"
 ---
 
 ## "When you make a decision based on superstitious principles, don't be surprised if you get bad Karma"

@@ -7,6 +7,7 @@ showAuthorBottom: true
 tags: ["Philosophie, Wissenschaft und Technologie"]
 description: "Können drei zufällig geworfene Münzen dir einen guten Rat geben? Ist das I Ging reine Magie und Aberglaube - oder steckt etwas Rationales dahinter?"
 summary: "Ohne Magie und ohne Zukunftsvorhersagen: Warum es ein Kategorienfehler ist, das I Ging als Aberglauben abzutun, und wie sein kanalisierter Zufall die statistische Mittelmäßigkeit gewöhnlicher Chatbots übertrifft."
+slug : "i-ging-skeptiker"
 ---
 
 ## "Wenn du eine Entscheidung auf abergläubischen Prinzipien aufbaust, wundere dich nicht, wenn du schlechtes Karma bekommst"
