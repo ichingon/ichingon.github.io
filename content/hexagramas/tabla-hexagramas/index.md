@@ -1,8 +1,8 @@
 ---
-title: "Tabla para buscar los hexagramas del I Ching"
+title: "Tabla de los 64 hexagramas del I Ching (8×8)"
 translationKey: "tabla-basica"
 weight: 1
-description: "Tabla completa de los 64 hexagramas del I Ching por trigrama superior e inferior (Rey Wen), con enlace directo al texto y significado de cada hexagrama."
+description: "Tabla interactiva de los 64 hexagramas del I Ching (8×8) por trigrama superior e inferior. Haz clic en cualquier número para leer el texto completo de Richard Wilhelm, sin anuncios."
 slug: "buscador-hexagramas-i-ching"
 date: 2026-05-27
 layout: "page"
@@ -12,19 +12,7 @@ showWordCount: false
 showAuthor: false
 ---
 
-## Tabla de consulta de los 64 hexagramas del I Ching
-
-Esta tabla de referencia rápida te permite identificar el número y significado de cualquiera de los **64 hexagramas del I Ching** cruzando sus dos trigramas constituyentes. 
-
-* Busca el **Trigrama Superior** (Trigrama de Arriba) en las columnas horizontales de arriba.
-* Busca el **Trigrama Inferior** (Trigrama de Abajo) en las filas verticales de la izquierda.
-* El punto de intersección te dará el número del hexagrama según el ordenamiento tradicional del Rey Wen (**後天八卦 - Hòutiān Bāguà**; Cielo Posterior, o Mundo de los Sentidos).
-
-> 📌 **Nota de navegación:** Los enlaces en los números de cada hexagrama te dirigirán a mi traducción al castellano del texto tradicional de **Richard Wilhelm**. Los textos originales en alemán también están disponibles para su cotejo académico (seleccionando DE mediante el selector de idiomas).
-
-> 💡 **¿Buscas un análisis más profundo?** Si necesitas investigar las dinámicas ocultas del sistema, consulta nuestra **[Tabla Avanzada de Correspondencias del I Ching](/hexagramas/tabla-avanzada-correspondencias-i-ching/)**, donde encontrarás los hexagramas nucleares (*Hu Gua*) y el mapeo geométrico con el Arreglo del Cielo Anterior (*Xian Tian*).
-
----
+Cruza el **trigrama superior** (3 líneas de arriba, en las columnas) con el **trigrama inferior** (3 líneas de abajo, en las filas) y haz clic en el número para abrir el texto completo del hexagrama.
 
 <div class="tabla-iching">
 
@@ -40,3 +28,22 @@ Esta tabla de referencia rápida te permite identificar el número y significado
 | **☱ Lago** | **[10](/hexagramas/hex10/)** | **[54](/hexagramas/hex54/)** | **[60](/hexagramas/hex60/)** | **[41](/hexagramas/hex41/)** | **[19](/hexagramas/hex19/)** | **[61](/hexagramas/hex61/)** | **[38](/hexagramas/hex38/)** | **[58](/hexagramas/hex58/)** |
 
 </div>
+
+> 📌 **Nota de navegación:** Los enlaces en cada número te llevan a mi traducción al castellano del texto clásico de **Richard Wilhelm** (ordenamiento del Rey Wen, **後天八卦 - Hòutiān Bāguà**). Los textos originales en alemán también están disponibles para cotejo seleccionando **DE** en el selector de idiomas.
+
+> 💡 **¿Buscas un análisis más profundo?** Consulta la **[Tabla Avanzada de Correspondencias del I Ching](/hexagramas/tabla-avanzada-correspondencias-i-ching/)**, con los hexagramas nucleares (*Hu Gua*) y el mapeo con el Arreglo del Cielo Anterior (*Xian Tian*).
+
+---
+
+### ¿Acabas de hacer una tirada?
+
+* Si todavía no sabes cómo trazar tus seis líneas, revisa la guía paso a paso de **[cómo consultar el I Ching con las monedas](/articulos/como-consultar-el-iching-con-las-monedas/)**.
+* Si prefieres realizar una consulta privada asistida por IA sin registro ni respuestas complacientes, puedes usar directamente nuestra **[app de consulta del I Ching](/consulta-iching/)**.
+
+---
+
+### Tabla de los 64 hexagramas en imagen (para guardar o imprimir)
+
+![Tabla de los 64 hexagramas del I Ching por trigrama superior e inferior](tabla-hexagramas.png)
+
+* **[Descargar tabla en imagen (PNG)](tabla-hexagramas.png)**

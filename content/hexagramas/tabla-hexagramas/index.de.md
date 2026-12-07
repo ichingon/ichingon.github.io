@@ -2,7 +2,7 @@
 title: "Tabelle der 64 I-Ging-Hexagramme (Nachschlagetabelle)"
 translationKey: "tabla-basica"
 weight: 1
-description: "Schnellreferenztabelle aller 64 Hexagramme des I Ging nach oberem und unterem Trigramm (König-Wen-Sequenz) mit direktem Link zum Text von Richard Wilhelm."
+description: "Interaktive Nachschlagetabelle aller 64 Hexagramme des I Ging (8×8) nach oberem und unterem Trigramm. Klicken Sie auf eine Nummer für den Originaltext von Richard Wilhelm – werbefrei."
 slug: "i-ging-nachschlagetabelle"
 date: 2026-06-13
 layout: "page"
@@ -12,19 +12,7 @@ showWordCount: false
 showAuthor: false
 ---
 
-## So verwenden Sie die Nachschlagetabelle
-
-Diese Tabelle ermöglicht es Ihnen, die Nummer eines beliebigen der **64 Hexagramme des I Ging** zu bestimmen, indem Sie seine beiden konstituierenden Trigramme kreuzen.
-
-* Suchen Sie das **Obere Trigramm** in den oberen horizontalen Spalten.
-* Suchen Sie das **Untere Trigramm** in den vertikalen Zeilen links.
-* Der Schnittpunkt ergibt die Nummer des Hexagramms gemäß der traditionellen Anordnung von König Wen (**後天八卦 - Hòutiān Bāguà**; Himmel der späteren Zeit, oder Welt der Sinne).
-
-> 📌 **Hinweis zur Navigation:** Die Links in den Hexagrammnummern führen Sie direkt zum kanonischen deutschen Text von **Richard Wilhelm** für jedes Hexagramm.
-
-> 💡 **Suchen Sie eine tiefere Analyse?** Wenn Sie die verborgenen Dynamiken des Systems erforschen müssen, konsultieren Sie unsere **[Fortgeschrittene Korrespondenztabelle des I Ging](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)**, wo Sie die Kernhexagramme (*Hu Gua*) und die geometrische Zuordnung zur Anordnung des Früheren Himmels (*Xian Tian*) finden.
-
----
+Kreuzen Sie das **obere Trigramm** (die oberen 3 Linien, in den Spalten) mit dem **unteren Trigramm** (die unteren 3 Linien, in den Zeilen) und klicken Sie auf die Nummer, um den vollständigen Text des Hexagramms zu öffnen.
 
 <div class="tabla-iching">
 
@@ -40,3 +28,22 @@ Diese Tabelle ermöglicht es Ihnen, die Nummer eines beliebigen der **64 Hexagra
 | **☱ See** | **[10](/de/hexagramme/hex10/)** | **[54](/de/hexagramme/hex54/)** | **[60](/de/hexagramme/hex60/)** | **[41](/de/hexagramme/hex41/)** | **[19](/de/hexagramme/hex19/)** | **[61](/de/hexagramme/hex61/)** | **[38](/de/hexagramme/hex38/)** | **[58](/de/hexagramme/hex58/)** |
 
 </div>
+
+> 📌 **Hinweis zur Navigation:** Die Links in den Hexagrammnummern führen Sie direkt zum kanonischen deutschen Text von **Richard Wilhelm** (Anordnung von König Wen, **後天八卦 - Hòutiān Bāguà**).
+
+> 💡 **Suchen Sie eine tiefere Analyse?** Konsultieren Sie unsere **[Fortgeschrittene Korrespondenztabelle des I Ging](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)**, wo Sie die Kernhexagramme (*Hu Gua*) und die geometrische Zuordnung zur Anordnung des Früheren Himmels (*Xian Tian*) finden.
+
+---
+
+### Haben Sie gerade geworfen?
+
+* Wenn Sie noch unsicher sind, wie die sechs Linien bestimmt werden, lesen Sie unsere Schritt-für-Schritt-Anleitung: **[Wie man das I Ging mit der Münzenmethode befragt](/de/artikel/wie-man-das-i-ging-mit-der-munzenmethode-befragt/)**.
+* Wenn Sie eine private, KI-gestützte Konsultation ohne Registrierung und ohne schmeichlerische Antworten durchführen möchten, nutzen Sie direkt unsere **[I-Ging-Konsultations-App]({{< relref "consulta-iching" >}})**.
+
+---
+
+### Tabelle der 64 Hexagramme als Bild (zum Speichern oder Drucken)
+
+![Tabelle der 64 Hexagramme des I Ging nach oberem und unterem Trigramm](i-ging-64-hexagramme-tabelle.png)
+
+* **[Tabelle als Bild herunterladen (PNG)](i-ging-64-hexagramme-tabelle.png)**

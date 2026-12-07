@@ -1,8 +1,8 @@
 ---
-title: "I Ching Hexagram Chart & Lookup Table (All 64 Hexagrams)"
+title: "I Ching Hexagram Lookup Table & Chart (All 64 Hexagrams)"
 translationKey: "tabla-basica"
 weight: 1
-description: "Quick-reference chart and lookup table of all 64 I Ching hexagrams by upper and lower trigrams (King Wen sequence), with links to each hexagram's text."
+description: "Interactive 8×8 I Ching hexagram lookup table and chart by upper and lower trigrams (King Wen sequence). Click any number to read the full Richard Wilhelm text, ad-free."
 date: 2026-05-27
 layout: "page"
 showDate: false
@@ -12,19 +12,7 @@ showAuthor: false
 slug: "i-ching-lookup-chart"
 ---
 
-## How to Use the I Ching Hexagram Lookup Chart
-
-This quick-reference chart allows you to identify any of the **64 I Ching hexagrams** by crossing its two component trigrams.
-
-* Look for the **Upper Trigram** (Trigram Above) in the horizontal columns at the top.
-* Look for the **Lower Trigram** (Trigram Below) in the vertical rows on the left.
-* The point of intersection yields the hexagram number according to King Wen's traditional arrangement (**後天八卦 - Hòutiān Bāguà**; Later Heaven, or the Manifested World of Senses).
-
-> 📌 **Navigation Note:** The links on each hexagram number will direct you to my English translation of **Richard Wilhelm's** traditional text. The original German source text for each hexagram is also available for academic reference (by using the language selector and setting to DE).
-
-> 💡 **Looking for deeper structural analysis?** If you are researching the inner dynamics of the system, explore our **[Advanced I Ching Hexagram Correspondence Table](/en/hexagrams/advanced-i-ching-correspondence-table/)** to access internal nuclear hexagrams (*Hu Gua*) and the precise geometric mapping to the Earlier Heaven sequence (*Xian Tian*).
-
----
+Cross the **upper trigram** (top 3 lines, in the columns) with the **lower trigram** (bottom 3 lines, in the rows) and click the number to open the full text of the hexagram.
 
 <div class="tabla-iching">
 
@@ -40,3 +28,22 @@ This quick-reference chart allows you to identify any of the **64 I Ching hexagr
 | **☱ Lake** | **[10](/en/hexagrams/hex10/)** | **[54](/en/hexagrams/hex54/)** | **[60](/en/hexagrams/hex60/)** | **[41](/en/hexagrams/hex41/)** | **[19](/en/hexagrams/hex19/)** | **[61](/en/hexagrams/hex61/)** | **[38](/en/hexagrams/hex38/)** | **[58](/en/hexagrams/hex58/)** |
 
 </div>
+
+> 📌 **Navigation Note:** The links on each hexagram number direct you to my English translation of **Richard Wilhelm's** traditional text (King Wen sequence, **後天八卦 - Hòutiān Bāguà**). The original German source text is also available for academic reference by switching to **DE** in the language selector.
+
+> 💡 **Looking for deeper structural analysis?** Explore our **[Advanced I Ching Hexagram Correspondence Table](/en/hexagrams/advanced-i-ching-correspondence-table/)** to access nuclear hexagrams (*Hu Gua*) and the geometric mapping to the Earlier Heaven sequence (*Xian Tian*).
+
+---
+
+### Just cast a hexagram?
+
+* If you need a refresher on building the six lines, read our step-by-step guide on **[how to consult the I Ching using the coin toss method](/en/articles/how-to-consult-the-i-ching-using-the-coin-toss-method/)**.
+* If you want a private, AI-assisted consultation with no sign-ups and no sycophantic answers, try our **[I Ching consultation app]({{< relref "consulta-iching" >}})** directly.
+
+---
+
+### 64 Hexagrams Lookup Chart Image (Save or Print)
+
+![I Ching 64 hexagrams lookup chart by upper and lower trigrams](i-ching-64-hexagrams-lookup-chart.png)
+
+* **[Download lookup chart image (PNG)](i-ching-64-hexagrams-lookup-chart.png)**
