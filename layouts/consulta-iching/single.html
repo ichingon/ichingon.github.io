@@ -849,7 +849,7 @@
     try {
       var jsonPath = '/data/hexagramas.' + lang + '.json';
       var fontPath = '/data/iching-font.b64';
-      var imgPath = '/img/iching-cover-bagua.png';
+      var imgPath = '/img/iching-cover-poster.jpg';
       var dailingnaImgPath = '/img/dailingna-hexagrama33.jpg';
 
       var resHex = await fetch(jsonPath);
@@ -990,9 +990,14 @@
       ];
 
       if (logoData) {
-        coverStack.push({ image: logoData, width: 140, alignment: 'center', margin: [0, 10, 0, 30] });
+        coverStack.push({
+        image: logoData,
+        width: 160,
+        alignment: 'center',
+        margin: [0, 8, 0, 20]
+      });
       } else {
-        coverStack.push({ text: '☰   I CHING   ☷', fontSize: 16, alignment: 'center', margin: [0, 20, 0, 40] });
+        coverStack.push({ text: '☰   I CHING   ☷', fontSize: 16, alignment:  'center', margin: [0, 20, 0, 40] });
       }
 
       coverStack.push(
@@ -1001,7 +1006,6 @@
       );
 
       coverStack.push(
-        { text: '«黛灵娜 (Dài Líng Nà)»', fontSize: 10, color: '#666666', alignment: 'center', margin: [0, 5, 0, 0] },
         { 
           text: 'elichingon.com', 
           link: 'https://elichingon.com/', 
@@ -1135,7 +1139,7 @@
       var epilogueStack = [
         { text: i18n.epilogueTitle, fontSize: 15, margin: [0,0,0,10] },
         { canvas: [{ type:'line', x1:0, y1:0, x2:515, y2:0, lineWidth:1, lineColor:'#000' }], margin: [0,0,0,15] },
-        { text: i18n.epilogueText, fontSize: 10, alignment: 'justify', margin: [0,0,0,15], lineHeight: 1.5 },
+        { text: i18n.aiThanksText, fontSize: 10, alignment: 'justify', margin: [0,0,0,15], lineHeight: 1.5 },
         
         // --- BLOQUE TRUSTPILOT  ---
         { 
@@ -1213,6 +1217,7 @@
           };
         },
         footer: function(currentPage, pageCount) {
+          if (currentPage === 1) return null;
           return {
             margin: [40, 0, 40, 20],
             columns: [

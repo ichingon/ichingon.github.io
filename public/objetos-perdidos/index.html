@@ -1756,7 +1756,7 @@
       if (!resFont.ok) throw new Error('No se pudo cargar la fuente: ' + resFont.status);
       var base64FontData = await resFont.text();
 
-      var logoData = await cargarImagenBase64('\/img\/iching-cover-bagua.png');
+      var logoData = await cargarImagenBase64('\/img\/iching-cover-poster.jpg');
       var dailingnaData = await cargarImagenBase64('\/img\/dailingna-hexagrama33.jpg');
 
       pdfMake.vfs = { 'IChingCustom.ttf': base64FontData.trim() };
@@ -1846,12 +1846,11 @@
         { text: t.coverTitle, fontSize: 24, alignment: 'center', margin: [0,30,0,10] },
         { text: prepText, fontSize: 11, color: '#555555', alignment: 'center', margin: [0,0,0,15] }
       ];
-      if (logoData) coverStack.push({ image: logoData, width: 140, alignment: 'center', margin: [0,10,0,30] });
+      if (logoData) coverStack.push({ image: logoData, width: 160, alignment: 'center', link: 'https://elichingon.com/', margin: [0,8,0,20] });
       else coverStack.push({ text: '☰   LIU YAO   ☷', fontSize: 16, alignment: 'center', margin: [0,20,0,40] });
       coverStack.push(
         { text: t.prefaceTitle, fontSize: 12, alignment: 'center', bold: true, margin: [0,0,0,10] },
         { text: t.prefaceText, fontSize: 10, alignment: 'justify', italics: true, color: '#333333', margin: [30,0,30,30] },
-        { text: '«黛灵娜 (Dài Líng Nà)»', fontSize: 10, color: '#666666', alignment: 'center', margin: [0,5,0,0] },
         { text: 'elichingon.com', link: 'https://elichingon.com/', color: '#0055aa', decoration: 'underline', fontSize: 9, alignment: 'center', margin: [0,5,0,0] }
       );
 
