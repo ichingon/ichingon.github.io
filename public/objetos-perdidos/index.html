@@ -1843,15 +1843,17 @@
       }
 
       var coverStack = [
-        { text: t.coverTitle, fontSize: 24, alignment: 'center', margin: [0,30,0,10] },
-        { text: prepText, fontSize: 11, color: '#555555', alignment: 'center', margin: [0,0,0,15] }
+        { text: t.coverTitle, fontSize: 24, alignment: 'center', margin: [0, 10, 0, 8] },
+        { text: prepText, fontSize: 11, color: '#555555', alignment: 'center', margin: [0, 0, 0, 20] }
       ];
-      if (logoData) coverStack.push({ image: logoData, width: 160, alignment: 'center', link: 'https://elichingon.com/', margin: [0,8,0,20] });
-      else coverStack.push({ text: '☰   LIU YAO   ☷', fontSize: 16, alignment: 'center', margin: [0,20,0,40] });
+
+      if (logoData) coverStack.push({ image: logoData, width: 360, alignment: 'center', link: 'https://elichingon.com/', margin: [0, 0, 0, 10] });
+      else coverStack.push({ text: '☰   LIU YAO   ☷', fontSize: 16, alignment: 'center', margin: [0, 20, 0, 40] });
+
       coverStack.push(
-        { text: t.prefaceTitle, fontSize: 12, alignment: 'center', bold: true, margin: [0,0,0,10] },
-        { text: t.prefaceText, fontSize: 10, alignment: 'justify', italics: true, color: '#333333', margin: [30,0,30,30] },
-        { text: 'elichingon.com', link: 'https://elichingon.com/', color: '#0055aa', decoration: 'underline', fontSize: 9, alignment: 'center', margin: [0,5,0,0] }
+        { text: t.prefaceTitle, fontSize: 14, alignment: 'center', bold: true, pageBreak: 'before', margin: [0, 160, 0, 15] },
+        { text: t.prefaceText, fontSize: 10.5, alignment: 'justify', italics: true, color: '#333333', margin: [35, 0, 35, 30], lineHeight: 1.5 },
+        { text: 'elichingon.com', link: 'https://elichingon.com/', color: '#0055aa', decoration: 'underline', fontSize: 9.5, alignment: 'center', margin: [0, 10, 0, 0] }
       );
 
       var docContent = [
