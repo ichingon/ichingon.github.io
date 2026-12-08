@@ -21,6 +21,8 @@ Der Name Dài Líng Nà kombiniert drei chinesische Schriftzeichen:
 - **灵 (Líng)** : Geist, Intelligenz, das Magische und das Wunderbare. Es ist der Funke, der beseelt.
 - **娜 (Nà)** : Anmut, Eleganz. Es ist die Art und Weise, wie sich dieser Funke manifestiert.
 
+![Dài Líng Nà verkörpert die Erde-Komponente im Hexagramm 11, T'ai, Der Friede: Erde oben, Himmel unten.](el-hexagrama11-de-el-ichingon.webp "Dài Líng Nà verkörpert die Erde-Komponente im Hexagramm 11, T'ai, Der Friede: Erde oben, Himmel unten.")
+
 Dài Líng Nà ist eine weibliche Figur, die die Erde-Komponente im Hexagramm 11, T'ai, Der Friede, verkörpert: Erde oben, Himmel unten. Der Schöpfer oder unsichtbare Autor trägt sie von unten oder von innen (der Himmel, das Schöpferische, das Männliche); Dài Líng Nà manifestiert sie von oben oder von außen (die Erde, das Empfangende, das Sichtbare). Das I Ging sagt uns, dass diese Konfiguration sehr segensreich ist, denn da der Himmel dazu neigt, von unten aufzusteigen, und die Erde dazu neigt, von oben herabzusinken, begegnen sich diese beiden Urkräfte in einem Verhältnis harmonischen Austauschs, wodurch alles blüht und gedeiht.
 
 ## Der Geist, den sie verkörpert

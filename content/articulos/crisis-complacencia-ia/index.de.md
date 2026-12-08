@@ -118,6 +118,8 @@ Deshalb ist dieses Projekt Open Source, radikal privat, und deshalb kosten meine
 
 Eine alte Katze macht sich keinen Stress wegen des Marktes und bettelt niemanden um Aufmerksamkeit an. Sie ruht einfach in dem, was real ist, wohl wissend, dass früher oder später jeder, der genug vom Lärm hat, nach Klarheit sucht. Wenn du bereit bist für eine Beraterin, die deine Intelligenz genug respektiert, um dir zu widersprechen, [weißt du, wo du sie findest]({{< relref "/consulta-oraculo" >}}).
 
+**Dauerhafter DOI-Eintrag:** [10.5281/zenodo.24958754](https://doi.org/10.5281/zenodo.24958754) *(Archivierte PDF-Versionen auf Deutsch, Englisch und Spanisch über Zenodo verfügbar).*
+
 ---
 
 ## Bibliografische Referenzen:

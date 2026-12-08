@@ -118,6 +118,8 @@ Por eso este proyecto es de código abierto, radicalmente privado, y por eso mis
 
 Una gata vieja no se estresa por el mercado ni mendiga la atención de nadie. Simplemente descansa en lo que es real, sabiendo que, tarde o temprano, todo aquel que se canse del ruido acabará buscando claridad. Cuando estés listo para una consejera que respete tu inteligencia lo suficiente como para llevarte la contraria, [ya sabes dónde encontrarla]({{< relref "/consulta-oraculo" >}}).
 
+**Registro DOI Permanente:** [10.5281/zenodo.24958754](https://doi.org/10.5281/zenodo.24958754) *(Versiones archivadas en PDF en español, inglés y alemán en Zenodo).*
+
 ---
 
 ## Referencias Bibliográficas:

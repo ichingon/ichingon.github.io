@@ -118,7 +118,7 @@ That is why this project is open-source, radically private, and why my AI consul
 
 An old cat doesn't stress about the market, and she doesn't beg for anyone's attention. She just rests in what is real, knowing that sooner or later, everyone who is tired of the noise comes looking for clarity. When you're ready for an advisor that respects your intelligence enough to disagree with you, [you know where to find her]({{< relref "/consulta-oraculo" >}}).
 
-
+**Permanent DOI Record:** [10.5281/zenodo.24958754](https://doi.org/10.5281/zenodo.24958754) *(Archival PDF versions in English, Spanish, and German available via Zenodo).*
 
 ---
 

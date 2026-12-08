@@ -10,3 +10,4 @@ Reunir la consulta oracular bajo el protocolo **CSHC** (*Constrained Stochastic 
 * **Privacidad y ejecución:** Sin inicio de sesión, sin cookies ni rastreo invasivo, con telemetría anónima en Umami y procesamiento efímero en el borde mediante Cloudflare Workers.
 * **Referencia de Backend (`backend-reference/`):** Implementación de referencia (`worker.js`) y documentación de privacidad/arquitectura auditables públicamente.
 * **Whitepaper y DOI:** El protocolo CSHC está formalizado en el whitepaper con DOI permanente `10.5281/zenodo.24483432` (versiones en español, inglés y alemán archivadas en Zenodo).
+* **Ensayo sobre complacencia IA (DOI):** Análisis sobre la adulación estructural de los LLM y el diseño anti-complacencia de CSHC, archivado en español, inglés y alemán en Zenodo bajo el DOI [10.5281/zenodo.24958754](https://doi.org/10.5281/zenodo.24958754).

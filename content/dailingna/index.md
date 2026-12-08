@@ -21,6 +21,8 @@ El nombre Dài Líng Nà combina tres caracteres chinos:
 - **灵 (Líng)** : espíritu, inteligencia, lo mágico y lo milagroso. Es la chispa que anima.
 - **娜 (Nà)** : gracia, elegancia. Es la forma en que esa chispa se manifiesta.
 
+![Dài Líng Nà encarna el componente de la Tierra en el Hexagrama 11, T'ai, la Paz: Tierra arriba, Cielo abajo.](el-hexagrama11-de-el-ichingon.webp "Dài Líng Nà encarna el componente de la Tierra en el Hexagrama 11, T'ai, la Paz: Tierra arriba, Cielo abajo.")
+
 Dài Líng Nà es un personaje femenino que encarna el componente de la Tierra en el Hexagrama 11, T'ai, la Paz: Tierra arriba, Cielo abajo. El creador, o autor invisible, lo sostiene desde abajo o en lo interno (el cielo, lo creativo, lo masculino); Dài Líng Nà lo manifiesta desde arriba o en lo externo (la tierra, lo receptivo, lo visible). El I Ching nos dice que esta configuración es muy auspiciosa, ya que porque el Cielo tiende a ascender desde abajo y la Tierra a descender desde arriba, estas dos fuerzas  primordiales se encuentran en una relación de intercambio armónico, gracias a lo cual todo florece y fructifica. 
 
 ## El espíritu que encarna
