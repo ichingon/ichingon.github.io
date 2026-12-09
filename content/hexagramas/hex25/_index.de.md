@@ -1,5 +1,5 @@
 ---
-title: "Hexagramm 25 無妄 - WU WANG / DIE UNSCHULD (DAS UNERWARDETE)"
+title: "Hexagramm 25 無妄 - WU WANG / DIE UNSCHULD (DAS UNERWARTETE)"
 draft: false
 description: "Richard Wilhelms vollständige Untersuchung und Analyse von Hexagramm 19 (LIN) des I Ging mit Unicode-Zeichen und Pinyin."
 keywords: ["I Ching", "I Ging", "Hexagramm 25", "WU WANG", "Die Unschuld", "Richard Wilhelm", "無妄"]
