@@ -247,7 +247,7 @@ Das Ergebnis der Befragung war **[Hexagramm 25]({{< relref "hexagramas/hex25" >}
 
 Über die Bestätigung der Widerstandsfähigkeit des Systems gegen Schmeichelei hinaus lieferte diese Deutung eine entscheidende Erkenntnis für das Design des Werkzeugs, die mir erst später beim Nachdenken über diese Antwort des I Ging aus meiner eigenen App bewusst wurde: Die Gültigkeit einer Befragung hängt nicht allein von der Solidität der technischen Architektur ab. Der Code kann echte Entropie, die deterministische Einspeisung kanonischer Texte und radikale Privatsphäre garantieren, aber er kann weder die Spontaneität noch die innere Haltung des Fragenden garantieren. Nähert sich der Nutzer der Zeichenfläche mit dem Versuch, ein Ergebnis zu erzwingen oder Bestätigung zu suchen, verliert die Deutung ihre Wurzel. Diese Erkenntnis war der Anlass dafür, ausdrückliche Hinweise zur rituellen Grundhaltung in die Benutzeroberfläche der App aufzunehmen sowie einen eigenen Essay über [die richtige Haltung beim Befragen des I Ging]({{< relref "articulos/actitud-correcta-iching/" >}}) zu verfassen.
 
-Der Leser kann das vollständige Ergebnis dieses Stresstests einsehen und die hermeneutische Strenge des Protokolls selbst beurteilen, indem er den [vollständigen Beispiel-Beratungsbericht (PDF)](/pdf/I-Ching-Report-2026-09-19-Hex25-IA.de.pdf) herunterlädt.
+Der Leser kann das vollständige Ergebnis dieses Stresstests einsehen und die hermeneutische Strenge des Protokolls selbst beurteilen, indem er den [vollständigen Beispiel-Beratungsbericht (PDF)](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.de.pdf) herunterlädt.
 
 ---
 

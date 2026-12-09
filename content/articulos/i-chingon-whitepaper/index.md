@@ -247,7 +247,7 @@ El resultado de la consulta fue el **[Hexagrama 25]({{< relref "hexagramas/hex25
 
 Más allá de confirmar la resistencia del sistema a la adulación, esa lectura arrojó un hallazgo crucial para el diseño de la herramienta, del cual me di cuenta después tras reflexionar sobre esta respuesta del I Ching generada por mi propia aplicación: la validez de una consulta no depende exclusivamente de la solidez de la arquitectura técnica. El código puede garantizar entropía genuina, inyección determinista de los textos canónicos y privacidad radical, pero no puede garantizar la espontaneidad ni la disposición interior del consultante. Si el usuario se acerca al lienzo intentando forzar un resultado o buscando validación, la lectura pierde su raíz. Este descubrimiento motivó la incorporación de recordatorios explícitos sobre la disposición ritual dentro de la interfaz de la aplicación, así como un ensayo dedicado a [la actitud correcta al consultar el I Ching]({{< relref "articulos/actitud-correcta-iching/" >}}).
 
-El lector puede examinar el resultado íntegro de esta prueba de estrés y evaluar por sí mismo el nivel de rigor hermenéutico del protocolo descargando el [informe completo de la consulta de muestra (PDF)](/pdf/I-Ching-Report-2026-09-19-Hex25-IA.es.pdf).
+El lector puede examinar el resultado íntegro de esta prueba de estrés y evaluar por sí mismo el nivel de rigor hermenéutico del protocolo descargando el [informe completo de la consulta de muestra (PDF)](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.es.pdf).
 
 ---
 

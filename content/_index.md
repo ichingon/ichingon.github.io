@@ -22,4 +22,4 @@ Más allá de la consulta interactiva, el sitio reúne los [textos canónicos]({
 
 > La mayoría de las herramientas en red entregan interpretaciones banales por IA de un párrafo y poco adaptadas a tu pregunta. Nuestro motor genera un informe en PDF analítico estructurado de varias páginas que hace un diagnóstico de tu situación actual, cómo se generó, puntos especiales donde debes prestar atención (las líneas móviles) y su posible evolución.
 
-* **[ 📄 Descargar Dossier de Muestra en PDF ](/pdf/I-Ching-Report-2026-09-19-Hex25-IA.es.pdf)** *(Muestra real de un análisis de situación)*
+* **[ 📄 Descargar Dossier de Muestra en PDF ](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.es.pdf)** *(Muestra real de un análisis de situación)*

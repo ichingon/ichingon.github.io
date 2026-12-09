@@ -94,7 +94,7 @@ Finally, there is also the way the prompt orders the AI to give its response. On
 
 I considered it better also not to leave the logical structure and ordering of the response to the AI's discretion. The response had to be structured in paragraphs, each with its main idea and its transition sentences. And also follow a logical sequence: first, the resulting hexagram is discussed and how it describes the consultant's present situation, then the earlier heaven layer is explained, as that which gave rise to the current situation. Next, the moving lines are explained, if any, because they are critical nodes to pay attention to. And finally, the derived, or future, hexagram is discussed, as the most probable result of the dynamics of change.
 
-The result is a reading that refuses to spoon-feed you - one that hands the responsibility of thinking back where it belongs[^2]. If you want to see what this looks like in practice, you can read a [sample consultation report (PDF)](/pdf/I-Ching-Report-2026-09-19-Hex25-IA.en.pdf) generated with the CSHC protocol.[^2].
+The result is a reading that refuses to spoon-feed you - one that hands the responsibility of thinking back where it belongs[^2]. If you want to see what this looks like in practice, you can read a [sample consultation report (PDF)](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.en.pdf) generated with the CSHC protocol.[^2].
 
 [^2]: Like everything under the sun, the consultation app and the CSHC protocol are a work in progress, always open to refinement. If you use them and spot an error or have a suggestion, your feedback is always welcome.
 

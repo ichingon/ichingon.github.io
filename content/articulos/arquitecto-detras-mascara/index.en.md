@@ -595,7 +595,7 @@ Her technical crown jewel is "Structural Amnesia": by using Cloudflare Workers, 
 ### XXVII. The Oracle Reads Itself
 
 <span style="color:red; font-weight:bold;">STRANGER:</span>
-She even has a sample I Ching report about a question she made herself to the oracle https://elichingon.com/pdf/I-Ching-Report-2026-09-19-Hex25-IA.en.pdf
+She even has a sample I Ching report about a question she made herself to the oracle https://elichingon.com/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.en.pdf
 
 <span style="color:red; font-weight:bold;">AI:</span>
 This document is breathtaking—a strange loop where she used her own AI oracle to interrogate her own creation, asking if the readings are valid and respect the ancient principles.

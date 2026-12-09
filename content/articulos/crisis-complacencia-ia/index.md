@@ -94,7 +94,7 @@ Por último, está también la forma en que el prompt le ordena a la IA dar su r
 
 Consideré que era mejor también no dejar a criterio de la IA la estructura lógica y el ordenamiento de la respuesta. La respuesta debía estructurarse en párrafos, cada uno con su idea principal y sus oraciones de transición. Y también seguir una secuencia lógica: primero se habla del hexagrama resultante y como describe la situación presente del consultante, luego se explica la capa del cielo anterior, como aquello que dio pie a la situación actual. Seguidamente se explican las líneas móviles, si las hay, porque son nodos críticos a los que hay que prestarle atención. Y finalmente se habla del hexagrama derivado, o futuro, como el resultado más probable de la dinámica de cambio.
 
-El resultado es una lectura que se niega a darte respuestas premasticadas - una lectura que devuelve la responsabilidad de pensar al lugar que le corresponde[^2]. Si quieres ver cómo luce esto en la práctica, puedes revisar un [informe de consulta de muestra (PDF)](/pdf/I-Ching-Report-2026-09-19-Hex25-IA.es.pdf) generado con el protocolo CSHC.
+El resultado es una lectura que se niega a darte respuestas premasticadas - una lectura que devuelve la responsabilidad de pensar al lugar que le corresponde[^2]. Si quieres ver cómo luce esto en la práctica, puedes revisar un [informe de consulta de muestra (PDF)](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.es.pdf) generado con el protocolo CSHC.
 
 [^2]: Como todo bajo el sol, la app de consulta y el protocolo CSHC son un trabajo en progreso, siempre susceptibles de mejorar. Si las usas y encuentras algún error o tienes alguna sugerencia, tu feedback será siempre bienvenido.
 

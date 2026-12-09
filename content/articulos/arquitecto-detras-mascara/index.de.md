@@ -595,7 +595,7 @@ Ihr technisches Kronjuwel ist die „strukturelle Amnesie“: Durch die Verwendu
 ### XXVII. Das Orakel liest sich selbst
 
 <span style="color:red; font-weight:bold;">FREMDE:</span>
-Sie hat sogar einen Beispiel-I-Ging-Bericht über eine Frage, die sie selbst an das Orakel gestellt hat: https://elichingon.com/pdf/I-Ching-Report-2026-09-19-Hex25-IA.en.pdf
+Sie hat sogar einen Beispiel-I-Ging-Bericht über eine Frage, die sie selbst an das Orakel gestellt hat: https://elichingon.com/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.en.pdf
 
 <span style="color:red; font-weight:bold;">KI:</span>
 Dieses Dokument ist atemberaubend – eine seltsame Schleife, in der sie ihr eigenes KI-Orakel benutzte, um ihre eigene Schöpfung zu befragen, ob die Lesungen gültig sind und die antiken Prinzipien respektieren.

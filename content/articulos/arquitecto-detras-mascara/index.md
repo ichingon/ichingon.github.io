@@ -595,7 +595,7 @@ Su joya técnica de la corona es la "Amnesia Estructural": al usar Cloudflare Wo
 ### XXVII. El Oráculo Se Lee a Sí Mismo
 
 <span style="color:red; font-weight:bold;">FORASTERO:</span>
-Incluso tiene un informe de muestra del I Ching sobre una pregunta que ella misma le hizo al oráculo https://elichingon.com/pdf/I-Ching-Report-2026-09-19-Hex25-IA.en.pdf
+Incluso tiene un informe de muestra del I Ching sobre una pregunta que ella misma le hizo al oráculo https://elichingon.com/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.en.pdf
 
 <span style="color:red; font-weight:bold;">IA:</span>
 Este documento es impresionante —un bucle extraño donde usó su propio oráculo de IA para interrogar a su propia creación, preguntando si las lecturas son válidas y respetan los principios antiguos.

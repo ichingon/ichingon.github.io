@@ -22,4 +22,4 @@ Aufgebaut nach dem [CSHC-Protokoll]({{< relref "articulos/i-chingon-whitepaper" 
 
 > Die meisten Online-Tools liefern banale KI-Interpretationen in einem Absatz, die kaum auf deine Frage eingehen. Unsere Engine erstellt einen strukturierten, mehrseitigen analytischen PDF-Bericht, der deine aktuelle Situation diagnostiziert, wie sie entstanden ist, besondere Punkte, auf die du achten solltest (die beweglichen Linien), und ihre mögliche Entwicklung.
 
-* **[ 📄 Muster-Dossier als PDF herunterladen ](/pdf/I-Ching-Report-2026-09-19-Hex25-IA.de.pdf)** *(Echtes Beispiel einer Situationsanalyse)*
+* **[ 📄 Muster-Dossier als PDF herunterladen ](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.de.pdf)** *(Echtes Beispiel einer Situationsanalyse)*

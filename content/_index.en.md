@@ -22,4 +22,4 @@ Beyond interactive consultation, the site brings together the complete [canonica
 
 > Most online tools deliver one-paragraph AI interpretations that are trite and barely adapted to your question. Our engine generates a structured, multi-page analytical PDF report that diagnoses your current situation, how it was generated, special points where you should pay attention (the moving lines), and its possible evolution.
 
-* **[ 📄 Download Sample Dossier in PDF ](/pdf/I-Ching-Report-2026-09-19-Hex25-IA.en.pdf)** *(Real sample of a situation analysis)*
+* **[ 📄 Download Sample Dossier in PDF ](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.en.pdf)** *(Real sample of a situation analysis)*
