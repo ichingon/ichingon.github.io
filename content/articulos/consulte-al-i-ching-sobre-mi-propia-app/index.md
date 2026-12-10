@@ -9,7 +9,7 @@ tags: ["Casos de estudio"]
 description: "Caso de estudio: le pregunté al I Ching sobre la validez de mi app de consulta del I Ching. Aquí su respuesta."
 summary: "Relato de cómo sometí mi propia aplicación de consulta del I Ching al juicio del oráculo, qué reveló el Hexagrama 25 cambiando al 12 sobre el papel del consultante y qué cambios concretos debía introducir en la interfaz."
 math: false
-draft: false
+draft: true
 ---
 
 En este artículo inaugural de la sección de casos de estudio, o el I Ching en la práctica, de mi sitio web, les cuento sobre una consulta que le hice al I Ching usando mi app de consulta... sobre esa misma app de consulta.
