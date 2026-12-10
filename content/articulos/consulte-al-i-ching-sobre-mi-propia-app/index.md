@@ -9,10 +9,12 @@ tags: ["Casos de estudio"]
 description: "Caso de estudio: le pregunté al I Ching sobre la validez de mi app de consulta del I Ching. Aquí su respuesta."
 summary: "Relato de cómo sometí mi propia aplicación de consulta del I Ching al juicio del oráculo, qué reveló el Hexagrama 25 cambiando al 12 sobre el papel del consultante y qué cambios concretos debía introducir en la interfaz."
 math: false
-draft: true
+draft: false
 ---
 
 En este artículo inaugural de la sección de casos de estudio, o el I Ching en la práctica, de mi sitio web, les cuento sobre una consulta que le hice al I Ching usando mi app de consulta... sobre esa misma app de consulta.
+
+![Cielo redondo, tierra cuadrada: un mismo bucle que une la milenrama antigua con el trazo digital.](featured.jpg "Cielo redondo, tierra cuadrada: un mismo bucle que une la milenrama antigua con el trazo digital.")
 
 ## Los principios de diseño de mi app de consulta del I Ching
 
@@ -59,6 +61,8 @@ Lo primero que llamó mi atención fue cómo el Hexagrama 25 desplazó por compl
 En mi afán de validar mi diseño para un sistema de consulta oracular con tres componentes (KEC, I Ching como motor analítico y la IA como motor hermenéutico), me había olvidado de un cuarto componente esencial del sistema: ¡el consultante mismo! La inocencia a la cual alude el hexagrama 25 es el impulso conforme al orden natural del universo. En cierta medida, ese impulso es capturado por el componente KEC, como también lo es cuando el consultante lanza las monedas, pero no podemos olvidar ni apartar de esto la actitud mental del consultante durante todo el ritual. 
 
 La [actitud del consultante]({{< relref "articulos/actitud-correcta-iching" >}}), como yo en el fondo sabía pero no lo tenía bien presente cuando hice la pregunta al I Ching, es extremadamente importante y no podemos separarla de todo el sistema. En otras palabras, para que se tenga una consulta oracular válida tiene que haber un consultante consciente y comprometido con el proceso. Si hablamos del I Ching como un espejo, este no puede reflejar nada si no hay nadie a quien reflejar. Todo esto es obvio en retrospectiva pero muchas veces, cuando estamos atascados en un problema y consultamos al I Ching, es porque no podemos ver nuestros propios puntos ciegos en ese momento. El I Ching es particularmente útil para destrabarnos en tales situaciones.
+
+![Forma y sustancia frente a frente: el espejo no refleja nada si no hay nadie mirando.](self-reference-infinite-loop.webp "Forma y sustancia frente a frente: el espejo no refleja nada si no hay nadie mirando.")
 
 De sumo interés en esta lectura es la raíz estructural de la situación: la metáfora del adorno (el fuego al pie de la montaña), que es el [Hexagrama 22]({{< relref "/hexagramas/hex22" >}}). El adorno tiene éxito en los asuntos pequeños y hace más accesible la experiencia, pero jamás reemplaza al fundamento. Aplicado a mi proyecto, es la forma del I Ching para decirme que el lienzo con la cuadratura del círculo en la interfaz, los detalles técnicos de la implementación de la app y la interpretación del LLM, todo eso es solo forma, no sustancia. Sirven para hacer el conjunto utilizable y ameno, pero no son un sustituto para la actitud y la presencia consciente del consultante en el momento de hacer la consulta. Sin esa presencia consciente del consultante, no hay sustancia - el consultante no recibe la respuesta del oráculo porque no hay una disposición de receptividad mental de inocencia (hexagrama 25).
 
