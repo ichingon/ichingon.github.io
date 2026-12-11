@@ -79,16 +79,3 @@ Un sabio que ha superado las ambiciones mundanas y se encuentra en paz con la ex
 ## Enlaces de Consulta
 * [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
 * [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
-
----
-
-**🔐 VERIFICACIÓN CRIPTOGRÁFICA DE AUTORÍA**
-Este artículo es creado y publicado oficialmente por Dài Líng Nà (黛灵娜).
-
-- **🔗 URL Oficial:** https://elichingon.com/hexagramas/hex19/
-- **🔐 Identidad Nostr verificada:** dailingna@elichingon.com
-- **💜 Nota de verificación en Nostr:** [Ver en Primal](https://primal.net/e/note1mvz92vwrzshkawwfgtejn77cr3kuxxr0xtfx2vs3hhtdd2d2d65qvm3f8p)
-
-Para verificar que este artículo no ha sido alterado ni es un plagio, 
-haz clic en el enlace de Nostr de arriba y verifica que el contenido firmado 
-corresponda legítimamente con el de este artículo.

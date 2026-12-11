@@ -1,0 +1,450 @@
+{
+  "1": {
+    "bits": "111111",
+    "nuclear": 1,
+    "inverso": 2,
+    "volteado": 1,
+    "cielo_anterior": 52
+  },
+  "2": {
+    "bits": "000000",
+    "nuclear": 2,
+    "inverso": 1,
+    "volteado": 2,
+    "cielo_anterior": 57
+  },
+  "3": {
+    "bits": "100010",
+    "nuclear": 23,
+    "inverso": 50,
+    "volteado": 4,
+    "cielo_anterior": 36
+  },
+  "4": {
+    "bits": "010001",
+    "nuclear": 24,
+    "inverso": 49,
+    "volteado": 3,
+    "cielo_anterior": 16
+  },
+  "5": {
+    "bits": "111010",
+    "nuclear": 38,
+    "inverso": 35,
+    "volteado": 6,
+    "cielo_anterior": 15
+  },
+  "6": {
+    "bits": "010111",
+    "nuclear": 37,
+    "inverso": 36,
+    "volteado": 5,
+    "cielo_anterior": 23
+  },
+  "7": {
+    "bits": "010000",
+    "nuclear": 24,
+    "inverso": 13,
+    "volteado": 8,
+    "cielo_anterior": 20
+  },
+  "8": {
+    "bits": "000010",
+    "nuclear": 23,
+    "inverso": 14,
+    "volteado": 7,
+    "cielo_anterior": 46
+  },
+  "9": {
+    "bits": "111011",
+    "nuclear": 38,
+    "inverso": 16,
+    "volteado": 10,
+    "cielo_anterior": 31
+  },
+  "10": {
+    "bits": "110111",
+    "nuclear": 37,
+    "inverso": 15,
+    "volteado": 9,
+    "cielo_anterior": 4
+  },
+  "11": {
+    "bits": "111000",
+    "nuclear": 54,
+    "inverso": 12,
+    "volteado": 12,
+    "cielo_anterior": 53
+  },
+  "12": {
+    "bits": "000111",
+    "nuclear": 53,
+    "inverso": 11,
+    "volteado": 11,
+    "cielo_anterior": 18
+  },
+  "13": {
+    "bits": "101111",
+    "nuclear": 44,
+    "inverso": 7,
+    "volteado": 14,
+    "cielo_anterior": 26
+  },
+  "14": {
+    "bits": "111101",
+    "nuclear": 43,
+    "inverso": 8,
+    "volteado": 13,
+    "cielo_anterior": 33
+  },
+  "15": {
+    "bits": "001000",
+    "nuclear": 40,
+    "inverso": 10,
+    "volteado": 16,
+    "cielo_anterior": 42
+  },
+  "16": {
+    "bits": "000100",
+    "nuclear": 39,
+    "inverso": 9,
+    "volteado": 15,
+    "cielo_anterior": 50
+  },
+  "17": {
+    "bits": "100110",
+    "nuclear": 53,
+    "inverso": 18,
+    "volteado": 18,
+    "cielo_anterior": 63
+  },
+  "18": {
+    "bits": "011001",
+    "nuclear": 54,
+    "inverso": 17,
+    "volteado": 17,
+    "cielo_anterior": 54
+  },
+  "19": {
+    "bits": "110000",
+    "nuclear": 24,
+    "inverso": 33,
+    "volteado": 20,
+    "cielo_anterior": 59
+  },
+  "20": {
+    "bits": "000011",
+    "nuclear": 23,
+    "inverso": 34,
+    "volteado": 19,
+    "cielo_anterior": 28
+  },
+  "21": {
+    "bits": "100101",
+    "nuclear": 39,
+    "inverso": 48,
+    "volteado": 22,
+    "cielo_anterior": 13
+  },
+  "22": {
+    "bits": "101001",
+    "nuclear": 40,
+    "inverso": 47,
+    "volteado": 21,
+    "cielo_anterior": 34
+  },
+  "23": {
+    "bits": "000001",
+    "nuclear": 2,
+    "inverso": 43,
+    "volteado": 24,
+    "cielo_anterior": 32
+  },
+  "24": {
+    "bits": "100000",
+    "nuclear": 2,
+    "inverso": 44,
+    "volteado": 23,
+    "cielo_anterior": 37
+  },
+  "25": {
+    "bits": "100111",
+    "nuclear": 53,
+    "inverso": 46,
+    "volteado": 26,
+    "cielo_anterior": 22
+  },
+  "26": {
+    "bits": "111001",
+    "nuclear": 54,
+    "inverso": 45,
+    "volteado": 25,
+    "cielo_anterior": 62
+  },
+  "27": {
+    "bits": "100001",
+    "nuclear": 2,
+    "inverso": 28,
+    "volteado": 27,
+    "cielo_anterior": 55
+  },
+  "28": {
+    "bits": "011110",
+    "nuclear": 1,
+    "inverso": 27,
+    "volteado": 28,
+    "cielo_anterior": 60
+  },
+  "29": {
+    "bits": "010010",
+    "nuclear": 27,
+    "inverso": 30,
+    "volteado": 29,
+    "cielo_anterior": 2
+  },
+  "30": {
+    "bits": "101101",
+    "nuclear": 28,
+    "inverso": 29,
+    "volteado": 30,
+    "cielo_anterior": 1
+  },
+  "31": {
+    "bits": "001110",
+    "nuclear": 44,
+    "inverso": 41,
+    "volteado": 32,
+    "cielo_anterior": 3
+  },
+  "32": {
+    "bits": "011100",
+    "nuclear": 43,
+    "inverso": 42,
+    "volteado": 31,
+    "cielo_anterior": 38
+  },
+  "33": {
+    "bits": "001111",
+    "nuclear": 44,
+    "inverso": 19,
+    "volteado": 34,
+    "cielo_anterior": 27
+  },
+  "34": {
+    "bits": "111100",
+    "nuclear": 43,
+    "inverso": 20,
+    "volteado": 33,
+    "cielo_anterior": 56
+  },
+  "35": {
+    "bits": "000101",
+    "nuclear": 39,
+    "inverso": 5,
+    "volteado": 36,
+    "cielo_anterior": 44
+  },
+  "36": {
+    "bits": "101000",
+    "nuclear": 40,
+    "inverso": 6,
+    "volteado": 35,
+    "cielo_anterior": 9
+  },
+  "37": {
+    "bits": "101011",
+    "nuclear": 64,
+    "inverso": 40,
+    "volteado": 38,
+    "cielo_anterior": 43
+  },
+  "38": {
+    "bits": "110101",
+    "nuclear": 63,
+    "inverso": 39,
+    "volteado": 37,
+    "cielo_anterior": 6
+  },
+  "39": {
+    "bits": "001010",
+    "nuclear": 64,
+    "inverso": 38,
+    "volteado": 40,
+    "cielo_anterior": 24
+  },
+  "40": {
+    "bits": "010100",
+    "nuclear": 63,
+    "inverso": 37,
+    "volteado": 39,
+    "cielo_anterior": 35
+  },
+  "41": {
+    "bits": "110001",
+    "nuclear": 24,
+    "inverso": 31,
+    "volteado": 42,
+    "cielo_anterior": 40
+  },
+  "42": {
+    "bits": "100011",
+    "nuclear": 23,
+    "inverso": 32,
+    "volteado": 41,
+    "cielo_anterior": 49
+  },
+  "43": {
+    "bits": "111110",
+    "nuclear": 1,
+    "inverso": 23,
+    "volteado": 44,
+    "cielo_anterior": 39
+  },
+  "44": {
+    "bits": "011111",
+    "nuclear": 1,
+    "inverso": 24,
+    "volteado": 43,
+    "cielo_anterior": 41
+  },
+  "45": {
+    "bits": "000110",
+    "nuclear": 53,
+    "inverso": 26,
+    "volteado": 46,
+    "cielo_anterior": 48
+  },
+  "46": {
+    "bits": "011000",
+    "nuclear": 54,
+    "inverso": 25,
+    "volteado": 45,
+    "cielo_anterior": 61
+  },
+  "47": {
+    "bits": "010110",
+    "nuclear": 37,
+    "inverso": 22,
+    "volteado": 48,
+    "cielo_anterior": 8
+  },
+  "48": {
+    "bits": "011010",
+    "nuclear": 38,
+    "inverso": 21,
+    "volteado": 47,
+    "cielo_anterior": 19
+  },
+  "49": {
+    "bits": "101110",
+    "nuclear": 44,
+    "inverso": 4,
+    "volteado": 50,
+    "cielo_anterior": 5
+  },
+  "50": {
+    "bits": "011101",
+    "nuclear": 43,
+    "inverso": 3,
+    "volteado": 49,
+    "cielo_anterior": 10
+  },
+  "51": {
+    "bits": "100100",
+    "nuclear": 39,
+    "inverso": 57,
+    "volteado": 52,
+    "cielo_anterior": 30
+  },
+  "52": {
+    "bits": "001001",
+    "nuclear": 40,
+    "inverso": 58,
+    "volteado": 51,
+    "cielo_anterior": 51
+  },
+  "53": {
+    "bits": "001011",
+    "nuclear": 64,
+    "inverso": 54,
+    "volteado": 54,
+    "cielo_anterior": 17
+  },
+  "54": {
+    "bits": "110100",
+    "nuclear": 63,
+    "inverso": 53,
+    "volteado": 53,
+    "cielo_anterior": 64
+  },
+  "55": {
+    "bits": "101100",
+    "nuclear": 28,
+    "inverso": 59,
+    "volteado": 56,
+    "cielo_anterior": 14
+  },
+  "56": {
+    "bits": "001101",
+    "nuclear": 28,
+    "inverso": 60,
+    "volteado": 55,
+    "cielo_anterior": 25
+  },
+  "57": {
+    "bits": "011011",
+    "nuclear": 38,
+    "inverso": 51,
+    "volteado": 58,
+    "cielo_anterior": 58
+  },
+  "58": {
+    "bits": "110110",
+    "nuclear": 37,
+    "inverso": 52,
+    "volteado": 57,
+    "cielo_anterior": 29
+  },
+  "59": {
+    "bits": "010011",
+    "nuclear": 27,
+    "inverso": 55,
+    "volteado": 60,
+    "cielo_anterior": 45
+  },
+  "60": {
+    "bits": "110010",
+    "nuclear": 27,
+    "inverso": 56,
+    "volteado": 59,
+    "cielo_anterior": 7
+  },
+  "61": {
+    "bits": "110011",
+    "nuclear": 27,
+    "inverso": 62,
+    "volteado": 61,
+    "cielo_anterior": 47
+  },
+  "62": {
+    "bits": "001100",
+    "nuclear": 28,
+    "inverso": 61,
+    "volteado": 62,
+    "cielo_anterior": 21
+  },
+  "63": {
+    "bits": "101010",
+    "nuclear": 64,
+    "inverso": 64,
+    "volteado": 64,
+    "cielo_anterior": 11
+  },
+  "64": {
+    "bits": "010101",
+    "nuclear": 63,
+    "inverso": 63,
+    "volteado": 63,
+    "cielo_anterior": 12
+  }
+}

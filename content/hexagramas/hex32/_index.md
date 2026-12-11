@@ -85,16 +85,3 @@ Hay personas que están en continuo movimiento apresurado, sin llegar interiorme
 ## Enlaces de Consulta
 * [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
 * [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
-
----
-
-**🔐 VERIFICACIÓN CRIPTOGRÁFICA DE AUTORÍA**
-Este artículo es creado y publicado oficialmente por Dài Líng Nà (黛灵娜).
-
-- **🔗 URL Oficial:** https://elichingon.com/hexagramas/hex32/
-- **🔐 Identidad Nostr verificada:** dailingna@elichingon.com
-- **💜 Nota de verificación en Nostr:** [Ver en Primal](https://primal.net/e/note1m0f059wgkdxnt6cm3hd882haq0759s2mst2snn5f5gcxgr92az5q8gz0d3)
-
-Para verificar que este artículo no ha sido alterado ni es un plagio, 
-haz clic en el enlace de Nostr de arriba y verifica que el contenido firmado 
-corresponda legítimamente con el de este artículo.

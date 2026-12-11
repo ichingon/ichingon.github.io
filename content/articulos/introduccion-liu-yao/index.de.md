@@ -10,6 +10,9 @@ description: "Entdecken Sie, was die Liu-Yao-Methode ist, wie sie sich vom klass
 summary: "Liu Yao ist nicht das traditionelle I-Ging. Erfahren Sie, wie dieses alte System aus der Han-Dynastie als Diagnose-Engine fungiert, um konkrete Probleme wie verlorene Gegenstände, mechanische Ausfälle und mehr zu lösen."
 math: false
 draft: false
+slug: "eine-einfuehrung-in-liu-yao"
+aliases:
+  - "/artikel/eine-einführung-in-liu-yao/"
 ---
 
 Wenn Menschen auf unsere [Anwendung]({{< relref "objetos-perdidos" >}}) stoßen und den Begriff „Liu Yao“ sehen, lautet die erste Frage meist: *"Aber was genau ist das? Ist es das I-Ging oder etwas anderes?"*

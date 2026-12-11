@@ -89,16 +89,3 @@ No todo ser humano está obligado a mezclarse en los asuntos del mundo. Existen 
 ## Enlaces de Consulta
 * [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
 * [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
-
----
-
-**🔐 VERIFICACIÓN CRIPTOGRÁFICA DE AUTORÍA**
-Este artículo es creado y publicado oficialmente por Dài Líng Nà (黛灵娜).
-
-- **🔗 URL Oficial:** https://elichingon.com/hexagramas/hex18/
-- **🔐 Identidad Nostr verificada:** dailingna@elichingon.com
-- **💜 Nota de verificación en Nostr:** [Ver en Primal](https://primal.net/e/note17q857xzkccvu9am6m0tdscpuvlfjmr5xslskwraftmaevh0v2v5qg9cx8a)
-
-Para verificar que este artículo no ha sido alterado ni es un plagio, 
-haz clic en el enlace de Nostr de arriba y verifica que el contenido firmado 
-corresponda legítimamente con el de este artículo.

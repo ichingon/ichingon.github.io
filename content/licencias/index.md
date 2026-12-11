@@ -74,8 +74,6 @@ Si alguien copia, plagia o presenta como propio el contenido de este sitio sin a
 
 ### ¿Cómo verificar?
 
-### ¿Cómo verificar?
-
 Cada artículo principal y protocolo incluye un bloque de verificación al final del contenido con un enlace directo al *hash* del *commit* exacto en GitHub. Para más detalles sobre el proceso técnico de auditoría, consulta la página de [verificación de autenticidad](https://elichingon.com/verificar/).
 
 **Protocolo de Verificación**: Control de Versiones Git (SHA-1 / SHA-256)

@@ -91,16 +91,3 @@ El ejemplo está tomado de la dinastía Zhou. Esta dinastía honraba a los colab
 * [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
 
 [^1]: Compárese con el dicho de Goethe: "Todavía es de día, que se mueva el hombre; la noche entra, donde nadie puede trabajar".
-
----
-
-**🔐 VERIFICACIÓN CRIPTOGRÁFICA DE AUTORÍA**
-Este artículo es creado y publicado oficialmente por Dài Líng Nà (黛灵娜).
-
-- **🔗 URL Oficial:** https://elichingon.com/hexagramas/hex17/
-- **🔐 Identidad Nostr verificada:** dailingna@elichingon.com
-- **💜 Nota de verificación en Nostr:** [Ver en Primal](https://primal.net/e/note132a3czz8l8jssduzxzvgxmhec2tecqfuweldxktg0tuyen5jadjsy4qp5l)
-
-Para verificar que este artículo no ha sido alterado ni es un plagio, 
-haz clic en el enlace de Nostr de arriba y verifica que el contenido firmado 
-corresponda legítimamente con el de este artículo.

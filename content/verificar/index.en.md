@@ -14,7 +14,7 @@ showAuthor: false
 
 The intellectual property, timestamping, and Prior Art of the Constrained Stochastic Hermeneutical Computing (CSHC) protocol are mathematically secured using Git's immutable cryptographic hashing (SHA). 
 
-We do not rely on centralized notaries or unstable decentralized networks (sorry, but NOSTR is disfunctional, in my opinion) to prove authorship. Instead, every major milestone of this protocol is permanently anchored to a public repository, creating an irreversible, time-stamped record.
+We do not rely on centralized notaries or unstable decentralized networks (sorry, but NOSTR is dysfunctional, in my opinion) to prove authorship. Instead, every major milestone of this protocol is permanently anchored to a public repository, creating an irreversible, time-stamped record.
 
 ### How to Verify
 

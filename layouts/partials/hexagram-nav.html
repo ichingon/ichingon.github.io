@@ -3,7 +3,47 @@
 
 {{ if $isHex }}
   {{ $num := int (replaceRE `^hex0*` "" $seg) }}
+  {{ $lang := .Language.Lang }}
 
+  {{/* --- 1. BLOQUE DE CORRESPONDENCIAS ESTRUCTURALES --- */}}
+  {{ with index site.Data.hexagramas (string $num) }}
+    {{ $titleRel := cond (eq $lang "de") "Strukturelle Entsprechungen" (cond (eq $lang "en") "Structural Correspondences" "Correspondencias estructurales") }}
+
+    {{ $items := slice
+      (dict "label" (cond (eq $lang "de") "Kernhexagramm (Hu)" (cond (eq $lang "en") "Nuclear (Hu)" "Nuclear (Hu)")) "num" (int .nuclear))
+      (dict "label" (cond (eq $lang "de") "Komplementär (Cuo)" (cond (eq $lang "en") "Opposite (Cuo)" "Inverso (Cuo)")) "num" (int .inverso))
+      (dict "label" (cond (eq $lang "de") "Umgekehrt (Zong)" (cond (eq $lang "en") "Inverted (Zong)" "Volteado (Zong)")) "num" (int .volteado))
+      (dict "label" (cond (eq $lang "de") "Früherer Himmel" (cond (eq $lang "en") "Earlier Heaven" "Cielo Anterior")) "num" (int .cielo_anterior))
+    }}
+
+    <section class="mt-8 pt-6 border-t border-neutral-200 dark:border-neutral-700 print:hidden" aria-label="{{ $titleRel }}">
+      <h2 class="text-xs font-semibold uppercase tracking-wider text-neutral-500 dark:text-neutral-400 mb-3">
+        {{ $titleRel }}
+      </h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
+        {{ range $items }}
+          {{ $label := .label }}
+          {{ $targetNum := .num }}
+          {{ $targetPage := site.GetPage (printf "/hexagramas/hex%02d" $targetNum) }}
+          {{ if eq $targetNum $num }}
+            <div class="p-3 rounded-md border border-neutral-200 dark:border-neutral-700 bg-neutral-50/50 dark:bg-neutral-800/30">
+              <span class="block text-xs text-neutral-500 dark:text-neutral-400">{{ $label }}</span>
+              <span class="font-semibold text-neutral-600 dark:text-neutral-400">{{ with $targetPage }}{{ .Title }}{{ else }}#{{ $targetNum }}{{ end }}</span>
+            </div>
+          {{ else }}
+            {{ with $targetPage }}
+              <a href="{{ .RelPermalink }}" class="group block p-3 rounded-md border border-neutral-200 dark:border-neutral-700 hover:border-primary-500 dark:hover:border-primary-400 transition-colors">
+                <span class="block text-xs text-neutral-500 dark:text-neutral-400">{{ $label }}</span>
+                <span class="font-semibold text-neutral-800 dark:text-neutral-200 group-hover:text-primary-600 dark:group-hover:text-primary-400">{{ .Title }}</span>
+              </a>
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+
+  {{/* --- 2. NAVEGACIÓN ANTERIOR / TABLA / SIGUIENTE --- */}}
   {{ $prevPage := false }}
   {{ if gt $num 1 }}
     {{ $prevPage = site.GetPage (printf "/hexagramas/hex%02d" (sub $num 1)) }}
@@ -16,11 +56,11 @@
 
   {{ $tablePage := site.GetPage "/hexagramas/tabla-hexagramas" }}
 
-  {{ $labelPrev := cond (eq .Language.Lang "de") "Vorheriges" (cond (eq .Language.Lang "en") "Previous" "Anterior") }}
-  {{ $labelNext := cond (eq .Language.Lang "de") "Nächstes" (cond (eq .Language.Lang "en") "Next" "Siguiente") }}
-  {{ $labelTable := cond (eq .Language.Lang "de") "Tabelle 8×8" (cond (eq .Language.Lang "en") "8×8 Chart" "Tabla 8×8") }}
+  {{ $labelPrev := cond (eq $lang "de") "Vorheriges" (cond (eq $lang "en") "Previous" "Anterior") }}
+  {{ $labelNext := cond (eq $lang "de") "Nächstes" (cond (eq $lang "en") "Next" "Siguiente") }}
+  {{ $labelTable := cond (eq $lang "de") "Tabelle 8×8" (cond (eq $lang "en") "8×8 Chart" "Tabla 8×8") }}
 
-  <nav class="mt-8 pt-6 border-t border-neutral-200 dark:border-neutral-700 flex flex-wrap items-center justify-between gap-4 text-sm print:hidden" aria-label="Hexagram navigation">
+  <nav class="mt-6 pt-6 border-t border-neutral-200 dark:border-neutral-700 flex flex-wrap items-center justify-between gap-4 text-sm print:hidden" aria-label="Hexagram navigation">
     <div class="flex-1 min-w-[140px]">
       {{ with $prevPage }}
         <a href="{{ .RelPermalink }}" class="group inline-flex flex-col text-left">

@@ -5,11 +5,15 @@ theme = "blowfish"
 defaultContentLanguage = "es"
 defaultContentLanguageInSubdir = false
 enableRobotsTXT = true
+removePathAccents = true
 
 [sitemap]
   changefreq = "weekly"
   priority = 0.5
   filename = "sitemap.xml"
+
+[pagination]
+  pagerSize = 100
 
 # Declaración explícita de taxonomías nativas para tus artículos
 [taxonomies]
