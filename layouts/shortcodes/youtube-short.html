@@ -1,8 +1,29 @@
+{{- $id := "" -}}
+{{- $title := "YouTube Short" -}}
+{{- $cc := "true" -}}
+{{- if .IsNamedParams -}}
+  {{- $id = .Get "id" -}}
+  {{- $title = .Get "title" | default "YouTube Short" -}}
+  {{- $cc = .Get "cc" | default "true" -}}
+{{- else -}}
+  {{- $id = .Get 0 -}}
+  {{- $title = .Get 1 | default "YouTube Short" -}}
+  {{- $cc = .Get 2 | default "true" -}}
+{{- end -}}
+
+{{- $lang := .Page.Language.Lang -}}
+{{- $params := "" -}}
+{{- if and (ne $lang "es") (ne $cc "false") -}}
+  {{- $params = printf "?cc_load_policy=1&cc_lang_pref=%s" $lang -}}
+{{- end -}}
+
 <div class="custom-short-wrapper">
-  <iframe 
-    src="https://www.youtube.com/embed/{{ .Get 0 }}" 
-    title="{{ .Get 1 | default "YouTube Short" }}"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/{{ $id }}{{ $params }}"
+    title="{{ $title }}"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    referrerpolicy="strict-origin-when-cross-origin"
+    loading="lazy"
     allowfullscreen>
   </iframe>
 </div>
