@@ -147,8 +147,8 @@ This has been only the first step in the vast art of consulting and interpreting
 
 ---
 
-### Complement the reading with the video:
+## Complement the reading with the video:
 
-If you prefer to deepen these concepts visually and hear a detailed analysis, I invite you to watch the full lesson on my channel:
+If you prefer to deepen these concepts visually and hear a detailed analysis, I invite you to watch the full lesson on my channel. The video is in Spanish, with manually created English subtitles available:
 
 {{< youtube "XKtszTrWK3U" >}}

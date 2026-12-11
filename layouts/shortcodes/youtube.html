@@ -1,0 +1,18 @@
+{{- $id := .Get "id" | default (.Get 0) -}}
+{{- $lang := .Page.Language.Lang -}}
+{{- $params := "" -}}
+{{- if and (ne $lang "es") (ne (.Get "cc") "false") -}}
+  {{- $params = printf "?cc_load_policy=1&cc_lang_pref=%s" $lang -}}
+{{- end -}}
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 1.5rem 0;">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/{{ $id }}{{ $params }}"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+    loading="lazy"
+    title="YouTube video">
+  </iframe>
+</div>

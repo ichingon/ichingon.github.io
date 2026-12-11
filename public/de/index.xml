@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>de</language>
     <copyright>© 2026 Dài Líng Nà (黛灵娜)</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/de/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/de/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Tabelle der 64 I-Ging-Hexagramme (Nachschlagetabelle)</title>
@@ -27,6 +27,16 @@
       <guid>http://localhost:1313/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/</guid>
       <description>&lt;h2 class=&#34;relative group&#34;&gt;Über diese Strukturtabelle&#xA;    &lt;div id=&#34;über-diese-strukturtabelle&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;&#xA;    &#xA;    &lt;span&#xA;        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;&#xA;        &lt;a class=&#34;text-primary-300 dark:text-neutral-700 !no-underline&#34; href=&#34;#%c3%bcber-diese-strukturtabelle&#34; aria-label=&#34;Anker&#34;&gt;#&lt;/a&gt;&#xA;    &lt;/span&gt;&#xA;    &#xA;&lt;/h2&gt;&#xA;&lt;p&gt;Diese Matrix kreuzt die klassische Anordnung von König Wen mit ihren spanischen Namen, Pinyin und vereinfachtem Chinesisch, einer kurzen Wesensbeschreibung, dem inneren &lt;strong&gt;Kernhexagramm&lt;/strong&gt; und der archetypischen Entsprechung im &lt;strong&gt;Früheren Himmel&lt;/strong&gt; (先天八卦 - Xiān Tiān Bāguà, oder Anordnung des Früheren Himmels, auch 伏羲八卦 - Fú Xī Bāguà, die Anordnung nach Kaiser Fu Xi).&lt;/p&gt;&#xA;&lt;blockquote&gt;&lt;p&gt;📌 &lt;strong&gt;Hinweis zur Navigation:&lt;/strong&gt; Die Links in den Hexagrammnummern führen Sie direkt zum kanonischen deutschen Text von &lt;strong&gt;Richard Wilhelm&lt;/strong&gt; für jedes Hexagramm.&lt;/p&gt;</description>
       
+    </item>
+    
+    <item>
+      <title>Ich habe das I Ging nach der Gültigkeit meiner I-Ging-App gefragt (und seine Antwort hat mir Verbesserungen nahegelegt)</title>
+      <link>http://localhost:1313/de/artikel/i-ging-prueft-meine-app/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:1313/de/artikel/i-ging-prueft-meine-app/</guid>
+      <description>Ein Bericht darüber, wie ich meine eigene I-Ging-App dem Urteil des Orakels unterwarf, was das Hexagramm 25 im Wandel zu 12 über die Rolle des Fragenden offenbarte und welche konkreten Änderungen ich an der Benutzeroberfläche vornehmen musste.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/articulos/consulte-al-i-ching-sobre-mi-propia-app/featured.jpg" />
     </item>
     
     <item>

@@ -148,8 +148,8 @@ Dies war erst der erste Schritt in der weitläufigen Kunst der Befragung und Int
 
 ---
 
-### Ergänzen Sie die Lektüre mit dem Video:
+## Ergänzen Sie die Lektüre mit dem Video:
 
-Wenn Sie diese Konzepte lieber visuell vertiefen und eine detaillierte Analyse hören möchten, lade ich Sie ein, die vollständige Lektion auf meinem Kanal anzusehen:
+Wenn Sie diese Konzepte lieber visuell vertiefen und eine detaillierte Analyse hören möchten, lade ich Sie ein, die vollständige Lektion auf meinem Kanal anzusehen. Das Video ist auf Spanisch, es stehen jedoch manuell erstellte deutsche Untertitel zur Verfügung:
 
 {{< youtube "XKtszTrWK3U" >}}

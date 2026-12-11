@@ -571,6 +571,21 @@
     <lastmod>2026-12-10T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="http://localhost:1313/en/articles/i-ching-judges-my-app/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="http://localhost:1313/de/artikel/i-ging-prueft-meine-app/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="http://localhost:1313/articulos/consulte-al-i-ching-sobre-mi-propia-app/"
+    />
   </url>
   <url>
     <loc>http://localhost:1313/articulos/i-ching-para-escepticos/</loc>
