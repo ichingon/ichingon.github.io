@@ -108,7 +108,7 @@
     <div class="flex flex-col space-y-1 pt-4 border-t border-neutral-800 custom-mobile-parent" id="mob-parent-lang">
       <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
         <span class="flex items-center gap-2">
-          <span style="font-size: 1.1rem; line-height: 1;">🌐</span> Idiomas
+          <span style="font-size: 1.1rem; line-height: 1;">🌐</span> {{ cond (eq .Language.Lang "de") "Sprachen" (cond (eq .Language.Lang "en") "Languages" "Idiomas") }}
         </span>
         <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
       </button>
