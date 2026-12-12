@@ -1,6 +1,6 @@
 ---
 title: "Curso básico y práctico de I Ching: Sabiduría, Autoconocimiento y el Arte de la Consulta"
-date: 2026-07-27
+date: 2026-12-12
 author: "Dài Líng Nà (黛灵娜)"
 showAuthor: true
 showAuthorBottom: true
@@ -11,22 +11,26 @@ showWordCount: false
 tags: ["Fundamentos del I Ching"]
 description: "¿Quieres aprender qué es el I Ching y cómo puedes utilizarlo para orientar decisiones importantes en tu vida? En este curso, que incluye material audiovisual en mi canal de Youtube, aprenderás cómo."
 summary: "¿Quieres aprender qué es el I Ching y cómo puedes utilizarlo para orientar decisiones importantes en tu vida? En este curso, que incluye material audiovisual en mi canal de Youtube, aprenderás cómo."
+images: ["curso-basico.jpg"]
 math: false
 ---
 
 ## Descripción del Curso
 
-Este curso transforma el milenario "Libro de las Mutaciones" en una herramienta práctica, psicológica y espiritual para tu vida diaria. Antes de enseñarte a lanzar monedas o hablarte de filosofía china, te demostraremos cómo este libro es, en realidad, una tecnología para hackear tus propios bloqueos mentales y ver tus problemas desde otro ángulo. Lejos de la magia, el misticismo o las supersticiones, aprenderás que el I Ching es un espejo de tu propia mente: utiliza el azar para evitar que tu ego elija las respuestas que quiere escuchar, obligándote a establecer un diálogo sincero con tu subconsciente. 
+Este curso básico y práctico transforma el milenario "Libro de las Mutaciones" en una herramienta racional de autoconocimiento, pensamiento lateral y toma de decisiones para tu vida diaria. Antes de enseñarte a lanzar monedas o hablarte de filosofía china, verás cómo el I Ching funciona en realidad como una tecnología de **azar estructurado**: utiliza la aleatoriedad para impedir que tu ego elija las respuestas que quiere escuchar, rompiendo tus proyecciones y obligándote a mirar tus problemas desde ángulos que tu mente lineal - o una inteligencia artificial complaciente- suele pasar por alto. 
+
+A lo largo de cuatro unidades con videos, ensayos y ejercicios de autoevaluación, pasarás de comprender la lógica binaria del oráculo a realizar, registrar e identificar tus propias tiradas con la actitud mental adecuada.
+
+![Curso básico del I Ching](curso-basico.jpg "")
 
 ## Objetivos de Aprendizaje
 
-En este curso básico sobr el I Ching como una herramienta práctica, aprenderas a:
+En este curso básico sobre el I Ching como herramienta práctica, aprenderás a:
 
-1. **Descubrir** el propósito real del I Ching como una herramienta práctica de introspección, asimilando que su uso del azar sirve para hacer una pausa y evitar los sesgos del ego.
-2. **Comprender** la estructura del I Ching como un lenguaje universal o "idioma analítico" (similar a la utopía lingüística descrita por Borges, donde cada letra es significativa). El estudiante aprenderá a leer este idioma identificando sus **"letras"** (trazos Yin y Yang), sus **"palabras primordiales"** (los 8 trigramas) y sus **"sentencias"** (los 64 hexagramas).
-3. **Dominar** la mecánica del método de consulta mediante las tres monedas para calcular los valores de las seis líneas (asignando 3 a la cara y 2 a la cruz), e identificar las líneas estáticas y mutantes para derivar el hexagrama presente y el futuro.
-4. **Formular** preguntas efectivas para el oráculo, comprendiendo por qué se deben evitar las formulaciones dicotómicas (de "sí o no") para obtener respuestas descriptivas de la situación.
-5. **Cultivar** la actitud mental indispensable para interpretar las respuestas: el desapego de las expectativas egoicas (El Retiro) y la adopción de una actitud de equanimidad y apertura (La Modestia), comprobando que esta sabiduría universal no riñe con las creencias espirituales personales.
+1. **Descubrir** el propósito real del I Ching desde una perspectiva racional y escéptica, comprendiendo cómo el azar estructurado sirve para hacer una pausa, romper proyecciones y estimular la introspección, la intuición y el pensamiento lateral.
+2. **Comprender** la estructura del I Ching como un lenguaje universal o "idioma analítico" (similar a la utopía lingüística descrita por Borges), identificando sus **"letras"** (trazos Yin y Yang), sus **"palabras primordiales"** (los 8 trigramas) y sus **"sentencias"** (los 64 hexagramas).
+3. **Realizar** una tirada del I Ching —ya sea mediante las tres monedas, los tallos de milenrama o la captura de entropía cinestésica en mi app de consulta—, registrarla utilizando la notación numérica de seis dígitos e identificar el hexagrama resultante y el derivado con ayuda de la tabla de búsqueda.
+4. **Formular** preguntas claras, abiertas y significativas (evitando las preguntas dicotómicas de "sí o no") y **cultivar** la disposición mental adecuada durante la consulta —quietud, ecuanimidad y honestidad sin agendas ocultas—, teniendo además presentes los criterios de privacidad y criterio crítico al apoyarte en herramientas de Inteligencia Artificial.
 
 ---
 
@@ -34,37 +38,63 @@ En este curso básico sobr el I Ching como una herramienta práctica, aprenderas
 
 ### Unidad 1: ¿Para qué sirve realmente el I Ching? (El Despertar)
 
-#### Objetivo de aprendizaje:
+#### Objetivo de aprendizaje
 
-**Descubrir** el propósito real del I Ching como una herramienta práctica de introspección, asimilando que su uso del azar sirve para hacer una pausa y evitar los sesgos del ego.
+**Descubrir** el propósito real del I Ching desde una perspectiva racional y práctica: una herramienta de introspección, pensamiento lateral y creatividad que utiliza el azar estructurado para hacer una pausa, romper nuestras proyecciones y escapar tanto de los sesgos del ego como de la complacencia algorítmica.
 
 #### Contenido
 
-Esta Unidad es una introducción al I Ching y para qué sirve. Exploraremos cómo el oráculo no predice el futuro, sino que a través del azar nos impide elegir la respuesta fácil. Finalmente, entenderemos que el verdadero obstáculo para ver la verdad son nuestras propias ilusiones; el I Ching actúa como un espejo que rompe nuestras proyecciones para que dejemos de "pelear con fantasmas" y veamos quiénes estamos siendo hoy.
+Esta unidad responde a la pregunta fundamental antes de lanzar una sola moneda: *¿para qué sirve realmente el I Ching en el siglo XXI?*
+
+Lejos de ser un libro de adivinación mágica para predecir el futuro, el I Ching funciona como una tecnología de **azar estructurado**. Al obligarte a confrontar una metáfora que tu mente racional no eligió, bloquea la tendencia natural de tu ego a buscar solo las respuestas cómodas o que confirman lo que ya crees.
+
+Desde un ángulo escéptico y práctico, esta mecánica cumple dos funciones poderosas:
+* **Espejo de tu presente:** El verdadero obstáculo para ver con claridad suelen ser nuestras propias ilusiones. El I Ching no destruye tu ego, sino que **rompe tus proyecciones** para que dejes de "pelear con fantasmas" y veas quién estás siendo hoy.
+* **Motor de pensamiento lateral y creatividad:** En una época dominada por respuestas predecibles y complacientes —incluso las generadas por la Inteligencia Artificial convencional—, el I Ching introduce una fricción fértil que despierta tu intuición, te saca de los bucles mentales repetitivos y te obliga a mirar tus problemas desde ángulos inesperados.
 
 #### Recursos de aprendizaje 
-* Video (Short): {{< youtube-short "IsICgqv4BFs" "¿Para qué sirve realmente el I Ching? ䷓ ䷼" >}} (Enfocado en cómo el azar bloquea la elección a conveniencia y conecta con el subconsciente)
-* Video (Short): {{< youtube-short "S45hSl9hh7o" "El I Ching como un espejo 🪞🔥" >}} (Enfocado en romper las ilusiones de la mente para ver la realidad de nuestro presente)
+
+* Artículo: [El I Ching para escépticos: azar estructurado contra la mediocridad de la IA]({{< relref "/articulos/i-ching-para-escepticos" >}}) - ensayo central sobre cómo el azar estructurado combate los sesgos cognitivos y estimula el pensamiento divergente.
+* Video (Short): {{< youtube-short "IsICgqv4BFs" "¿Para qué sirve realmente el I Ching? ䷓ ䷼" >}} (Enfocado en cómo el azar bloquea la elección a conveniencia y conecta con el subconsciente).
+* Video (Short): {{< youtube-short "S45hSl9hh7o" "El I Ching como un espejo 🪞🔥" >}} (Enfocado en romper las ilusiones de la mente para ver la realidad de nuestro presente).
 
 #### Auto-evaluación
 
-1. **En nuestro curso vimos que el I Ching es un libro de 64 capítulos. A efectos prácticos de nuestra vida, ¿qué representa cada uno de los 64 hexagramas del I Ching?**
+1. **En nuestro curso vimos que el I Ching es un libro de 64 capítulos. A efectos prácticos de nuestra vida, ¿qué representa cada uno de los 64 hexagramas?**
     
-    *   A) Un presagio mágico e infalible.
+    *   A) Un presagio mágico e infalible sobre el futuro.
     *   B) Una metáfora de una situación de la vida.
-    *   C) Un mantra para disponernos en un estado o vibración particular.
-    *   D) Una configuración de 6 bits.
+    *   C) Un mantra para disponernos en una vibración particular.
+    *   D) Una profecía inmutable que no podemos cambiar.
     
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />Cada hexagrama es una metáfora de una situación específica de la vida y ofrece consejos sobre cómo navegarla. No es una predicción mágica, sino un mapa para tu presente.</details>
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />Cada hexagrama es una metáfora de una situación específica de la vida y ofrece criterios para navegarla. No es una predicción mágica, sino un mapa para comprender tu presente.</details>
 
-2. **Según el enfoque de este canal, cuando el I Ching te da una respuesta que encaja perfectamente con tu problema, ¿de dónde proviene realmente esa sabiduría?**
+2. **Según el enfoque de este curso, cuando el I Ching te da una respuesta que encaja con tu problema, ¿de dónde proviene realmente esa sabiduría?**
     
     *  A) De los espíritus ancestrales que guían las monedas.
     *  B) De la magia cuántica del universo.
-    *  C) De tu propio subconsciente.
-    *  D) De la configuración y la preparación de las tres monedas para el ritual adivinatorio.
+    *  C) De tu propio subconsciente y tu capacidad de reflexión.
+    *  D) De la configuración y preparación ritual de las tres monedas.
     
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />El I Ching funciona como un espejo. La respuesta no está en el libro ni en las monedas; la aleatoriedad simplemente te obliga a hacer una pausa y te ayuda a dialogar con tu propio subconsciente.</details>
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />El I Ching funciona como un espejo. La respuesta no está en el papel ni en las monedas; la aleatoriedad simplemente te obliga a hacer una pausa y te ayuda a dialogar con tu propio subconsciente.</details>
+
+3. **¿Por qué el I Ching resulta una herramienta útil incluso desde una postura racional o escéptica?**
+    
+    *  A) Porque utiliza el azar estructurado para sacarte de tus patrones mentales habituales, estimulando el pensamiento lateral, la intuición y la creatividad.
+    *  B) Porque demuestra matemáticamente cómo predecir eventos futuros con exactitud.
+    *  C) Porque sustituye el criterio humano por respuestas automáticas y definitivas.
+    *  D) Porque permite validar siempre la decisión que ya habías tomado de antemano.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: A</strong><br /><br />No hace falta creer en lo sobrenatural para aprovechar el I Ching. Al presentar un ángulo inesperado que tu ego no eligió, rompe la inercia mental y te ayuda a descubrir perspectivas que la lógica lineal o una IA complaciente suelen pasar por alto.</details>
+
+4. **¿Cuál es el efecto del I Ching frente a nuestras ilusiones y expectativas egoicas?**
+    
+    *  A) Alimentar nuestras fantasías para hacernos sentir mejor.
+    *  B) Destruir por completo el ego mediante castigos simbólicos.
+    *  C) Evitar que tengamos que tomar decisiones difíciles por nuestra cuenta.
+    *  D) Actuar como un espejo que rompe nuestras proyecciones para que veamos con claridad la realidad del presente.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: D</strong><br /><br />El I Ching no busca destruir tu ego ni halagarlo; rompe tus proyecciones para que dejes de pelear con fantasmas mentales y enfrentes la situación real tal como es hoy.</details>
 
 ---
 
@@ -81,6 +111,7 @@ Veremos cómo el I Ching es un autómata y un sistema binario que fascinó a Lei
 #### Recursos de aprendizaje
 * Video: El ABC del I Ching: Todo lo que necesitas saber
     {{< youtube "MpnKp6seVNM" >}}
+* Video: ¿Es el universo un software escrito en código "I Ching"? {{< youtube "Kcc7bbuM_Ms" >}}
 * Ensayo: "El idioma analítico de John Wilkins" - es un material complementario
     Borges, J. L. (1974). El idioma analítico de John Wilkins. En Obras completas (pp. 706-709). Emecé Editores.
 * Artículo: [El ABC del I Ching](https://elichingon.com/articulos/el-abc-del-i-ching/) - versión en mi página web sobre el video de arriba.
@@ -117,139 +148,238 @@ Veremos cómo el I Ching es un autómata y un sistema binario que fascinó a Lei
 
 ---
 
-### Unidad 3: El Método Práctico de consulta mediante las tres monedas
+### Unidad 3: Métodos Prácticos de Consulta (Monedas, Milenrama y Entropía Cinestésica)
 
 #### Objetivo de aprendizaje
 
-**Dominar** la mecánica del método de consulta mediante las tres monedas para calcular los valores de las seis líneas (asignando 3 a la cara y 2 a la cruz), e identificar las líneas estáticas y mutantes para derivar el hexagrama presente y el futuro.
+**Realizar** una tirada del I Ching - ya sea mediante las tres monedas, los tallos de milenrama o la captura de entropía cinestésica mediante mi app de consulta- y registrar e identificar una tirada del I Ching , utilizando la notación numérica de seis dígitos y la tabla de búsqueda para determinar el hexagrama resultante y el derivado.
 
 #### Contenido
 
-En esta Unidad damos las instrucciones precisas para realizar el ritual de consulta mediante las tres monedas. Aprenderemos a perparar las monedas, concentrarnos, realizar los seis lanzamientos y obtener el hexagrama resultante y el derivado. Explicaremos la numerología básica: caras (3) y cruces (2), la suma para obtener líneas Yin (6, 8) o Yang (7, 9), y cómo las líneas mutantes (los 6 y los 9) nos revelan el "hexagrama futuro" o la evolución de nuestro problema.
+Para consultar el I Ching necesitamos generar seis líneas (de abajo hacia arriba) mediante un proceso aleatorio. Sin importar qué herramienta elijas - los tradicionales 50 tallos de milenrama, las populares tres monedas o una interfaz digital moderna-, existe una cualidad fundamental que debe respetarse: **el azar debe ser generado físicamente por ti mismo**. Al lanzar las monedas, manipular los tallos o trazar con tu mano sobre una pantalla, tu propio movimiento corporal inyecta el azar real necesario para romper la previsibilidad de la mente racional.
+
+En esta unidad aprenderás la numerología básica que comparten estos métodos: cada lanzamiento arroja un valor entre **6 y 9**, que define tanto la polaridad de la línea como su estabilidad:
+
+* **6 (Yin mutante):** línea partida que se transforma en Yang.
+* **7 (Yang estático):** línea continua que permanece igual.
+* **8 (Yin estático):** línea partida que permanece igual.
+* **9 (Yang mutante):** línea continua que se transforma en Yin.
+
+##### Cómo anotar tu tirada: la secuencia de 6 dígitos
+
+Para registrar tus consultas de forma rápida, limpia y universal (especialmente útil para llevar un diario o introducir tiradas físicas en herramientas digitales), escribimos los seis resultados como una secuencia continua de seis dígitos, por ejemplo: **`768879`**.
+
+La regla es sencilla: **el dígito de la izquierda corresponde siempre a la Línea 1 (la base del hexagrama) y el dígito de la derecha corresponde a la Línea 6 (la cima)**. Así, en la tirada `768879`:
+
+* Línea 1 (base): `7` (Yang estático)
+* Línea 2: `6` (Yin mutante)
+* Línea 3: `8` (Yin estático)
+* Línea 4: `8` (Yin estático)
+* Línea 5: `7` (Yang estático)
+* Línea 6 (cima): `9` (Yang mutante)
+
+##### Cómo encontrar tu hexagrama en la tabla
+
+Una vez que tienes tus seis líneas, el hexagrama se divide en dos bloques de tres líneas: el **trigrama inferior** (líneas 1, 2 y 3) y el **trigrama superior** (líneas 4, 5 y 6). Para saber qué número de hexagrama obtuviste, solo debes cruzar ambos trigramas en la tabla de búsqueda:
+
+1. Ubica tu **trigrama inferior** en la columna vertical izquierda.
+2. Ubica tu **trigrama superior** en la fila horizontal superior.
+3. El número donde se cruzan fila y columna es tu **hexagrama resultante**. Si tuviste líneas mutantes (6 o 9), conviértelas en su opuesto y repite el cruce para hallar el **hexagrama derivado (o futuro)**.
+
+![Tabla de búsqueda de los 64 hexagramas del I Ching](tabla-hexagramas.png "Tabla de búsqueda de hexagramas")
+
+Puedes consultar la tabla interactiva completa en [esta página de mi sitio]({{< relref "/hexagramas/tabla-hexagramas" >}}).
+
+> **💡 Atajo práctico:**
+> 
+> Si quieres ahorrarte el trabajo de buscar en la tabla y calcular las mutaciones a mano - o si simplemente no tienes monedas contigo-, puedes usar mi [aplicación de consulta del I Ching]({{< relref "/consulta-iching" >}}). Puedes generar la tirada directamente en pantalla mediante **Captura de Entropía Cinestésica (KEG)**, o bien elegir el modo **Manual** en las opciones avanzadas para introducir tu secuencia de seis dígitos (por ejemplo, `878977`). La aplicación identificará automáticamente el hexagrama resultante, el derivado y las líneas móviles, y te permitirá descargar un **informe gratuito en PDF** con los textos completos de Richard Wilhelm.
 
 #### Recursos de aprendizaje
 
 * Video: El I Ching finalmente tiene sentido: aprende el método correcto de las monedas
     {{< youtube "XKtszTrWK3U" >}}
-* Artículo: [Como consultar al I Ching mediante el lanzamiento de las monedas](https://elichingon.com/articulos/como-consultar-el-iching-con-las-monedas/) - versión en mi página web sobre el video de arriba.
+* Artículo: [Cómo consultar al I Ching mediante el lanzamiento de las monedas]({{< relref "/articulos/como-consultar-el-iching-con-las-monedas" >}}) - versión escrita y detallada del video anterior.
+* Artículo: [¿Cómo consultar el I Ching sin monedas ni tallos de milenrama?]({{< relref "/articulos/como-consultar-con-app" >}}) - explica la diferencia probabilística entre las monedas y la milenrama, y cómo usar la Captura de Entropía Cinestésica (KEG) y el modo manual en la app.
 
 #### Auto-evaluación
 
-1. **Para calcular si una línea es Yin o Yang, ¿qué valores numéricos fijos se le asignan a la Cara y a la Cruz de cada moneda?**
+> **📝 Consejo práctico:** Para los ejercicios con secuencias numéricas, ten a mano **papel y lápiz**. Dibuja el hexagrama de abajo hacia arriba (línea 1 en la base, línea 6 en la cima), marca las líneas mutantes y utiliza la **tabla de búsqueda** para identificar tanto el hexagrama resultante como el derivado.
+
+1. **¿Qué cualidad esencial deben compartir todos los métodos válidos de consulta al I Ching (monedas, tallos de milenrama o Captura de Entropía Cinestésica)?**
     
-    *  A) Cara = 1, Cruz = 2.
-    *  B) Cara = 3, Cruz = 2.
+    *  A) Todos deben utilizar exclusivamente objetos fabricados en bronce o madera.
+    *  B) Que todos tengan exactamente la misma probabilidad matemática de arrojar un 6 o un 9.
+    *  C) Que solo se puedan realizar una vez al mes.
+    *  D) Que el azar sea generado físicamente por el propio usuario en el momento de la consulta.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: D</strong><br /><br />Ya sea lanzando monedas, manipulando tallos de milenrama o trazando con tu mano en la pantalla (KEG), lo fundamental es que tu propio movimiento físico genere la aleatoriedad real que da origen a la tirada.</details>
+
+2. **En el método de las tres monedas, ¿qué valores numéricos fijos se le asignan a la Cara y a la Cruz de cada moneda?**
+    
+    *  A) Cara = 3, Cruz = 2.
+    *  B) Cara = 1, Cruz = 2.
     *  C) Cara = 2, Cruz = 3.
     *  D) Ambas valen 3, pero depende de la intención.
     
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />A la Cara se le asigna un valor de 3 y a la Cruz un valor de 2. Al sumar las tres monedas siempre obtendrás un resultado entre 6 y 9, lo que definirá el tipo de línea.</details>
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: A</strong><br /><br />A la Cara se le asigna un valor de 3 y a la Cruz un valor de 2. Al sumar las tres monedas siempre obtendrás un resultado entre 6 y 9, lo que definirá el tipo de línea.</details>
 
-2. **Al ir anotando los resultados de tus seis lanzamientos en un papel, ¿en qué orden debes dibujar las líneas para construir tu hexagrama correctamente?**
+3. **Al escribir una tirada usando la notación de seis dígitos (por ejemplo, `768879`), ¿qué línea representa el primer dígito de la izquierda?**
     
-    *  A) De arriba hacia abajo (de la línea 6 a la 1).
-    *  B) Desde el centro hacia los extremos.
-    *  C) De abajo hacia arriba (de la línea 1 en la base a la 6 en la cima).
-    *  D) El orden no importa, solo sumar los valores.
+    *  A) La línea 6 (la cima del hexagrama).
+    *  B) El número del hexagrama resultante.
+    *  C) La línea 1 (la base del hexagrama).
+    *  D) El orden es indiferente, siempre que se sumen los dígitos.
     
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />El hexagrama siempre se construye desde la base hacia la cima. Tu primer lanzamiento forma la línea 1 (abajo) y tu sexto lanzamiento forma la línea 6 (arriba).</details>
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />El hexagrama siempre se construye y se lee de abajo hacia arriba. En la notación de seis dígitos, el número de la izquierda es siempre la línea 1 (base) y el de la derecha es la línea 6 (cima).</details>
 
-3. **¿Qué significa que en tus seis lanzamientos NO obtengas ningún 6 ni ningún 9 (solo obtienes sietes y ochos)?**
+4. **En una tirada dada por `688779`, ¿cuál es el hexagrama resultante?**
     
-    *  A) Que hiciste mal el ritual y debes volver a lanzar.
-    *  B) Que obtuviste un hexagrama estático y la situación no está mutando.
-    *  C) Que el oráculo se niega a responder a tu pregunta.
-    *  D) Que debes leer la Imagen del hexagrama, pero ignorar el Dictamen.
+    *  A) ䷊ (Hexagrama 11)
+    *  B) ䷋ (Hexagrama 12)
+    *  C) ䷀ (Hexagrama 1)
+    *  D) No hay hexagrama resultante porque la tirada contiene líneas mutantes.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />Al leer de izquierda a derecha (de abajo hacia arriba), las tres primeras líneas (6, 8, 8) son todas Yin (trigrama inferior: Tierra) y las tres superiores (7, 7, 9) son todas Yang (trigrama superior: Cielo). Al cruzarlos en la tabla obtenemos el Hexagrama 12, El Estancamiento (䷋).</details>
 
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />Si no hay 6 ni 9, no hay "líneas mutantes". Tienes un hexagrama estático, lo que indica que tu situación no está cambiando. El dictamen y la imagen de ese hexagrama te dará la claridad que buscas.</details>
+5. **En una tirada dada por `778887`, ¿cuál es el hexagrama derivado (o futuro)?**
+    
+    *  A) ䷿ (Hexagrama 64)
+    *  B) ䷁ (Hexagrama 2)
+    *  C) ䷊ (Hexagrama 11)
+    *  D) No hay hexagrama derivado (es un hexagrama estático).
+
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: D</strong><br /><br />La secuencia `778887` solo contiene sietes y ochos. Al no haber ningún 6 ni ningún 9, no existen líneas mutantes; por lo tanto, obtuviste un hexagrama estático y no hay hexagrama derivado.</details>
+
+6. **En una tirada dada por `878787`, ¿cuál es el hexagrama resultante?**
+    
+    *  A) ䷿ (Hexagrama 64)
+    *  B) ䷾ (Hexagrama 63)
+    *  C) ䷜ (Hexagrama 29)
+    *  D) ䷝ (Hexagrama 30)
+
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: A</strong><br /><br />Las tres primeras líneas (8, 7, 8) forman el trigrama inferior Agua (Yin-Yang-Yin), y las tres superiores (7, 8, 7) forman el trigrama superior Fuego (Yang-Yin-Yang). Fuego sobre Agua corresponde al Hexagrama 64, Antes de la Consumación (䷿).</details>
+
+7. **En una tirada dada por `988786` (cuyo hexagrama resultante es el 51, Lo Suscitativo ䷲), ¿cuál es el hexagrama derivado tras aplicar todas las mutaciones?**
+    
+    *  A) ䷏ (Hexagrama 16)
+    *  B) ䷔ (Hexagrama 21)
+    *  C) ䷢ (Hexagrama 35)
+    *  D) No hay hexagrama derivado.
+
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />Hay dos líneas mutantes: la línea 1 es un 9 (Yang que muta a Yin) y la línea 6 es un 6 (Yin que muta a Yang). Al transformar ambas, el trigrama inferior queda en Tierra (Yin-Yin-Yin) y el superior en Fuego (Yang-Yin-Yang). Fuego sobre Tierra da el Hexagrama 35, El Progreso (䷢).</details>
 
 ---
 
-### Unidad 4: El Ritual y la Formulación de la Pregunta
+### Unidad 4: El Arte de Preguntar y la Actitud Correcta ante el Oráculo
 
 #### Objetivo de aprendizaje
 
-**Formular** preguntas efectivas para el oráculo, comprendiendo por qué se deben evitar las formulaciones dicotómicas (de "sí o no") para obtener respuestas descriptivas de la situación.
+**Formular** preguntas claras, abiertas y significativas para el oráculo -evitando las formulaciones dicotómicas de "sí o no"- y **cultivar** la disposición mental adecuada durante el ritual de consulta (quietud, ecuanimidad y honestidad sin agendas ocultas) para aprovechar el I Ching como herramienta de introspección, pensamiento lateral y creatividad.
 
 #### Contenido
 
-En esta Unidad, argumentamos sobre la necesidad de un ritual meditativo y deliberado para aquietar la mente, previo a la consulta. Discutiremos el peligro de las preguntas de "sí o no" ante un sistema basado en el Yin y el Yang. A través del Hexagrama 33 (El Retiro), aprenderemos a distanciarnos del parloteo mental incesante y de la urgencia de resultados inmediatos.
+Uno de los mayores obstáculos para quien se acerca por primera vez al I Ching no es lanzar las monedas, sino quedarse en blanco frente a la pregunta: *¿qué puedo preguntar realmente y cómo debo hacerlo?*
 
-#### Recursos de aprendizaje 
+##### 1. ¿Qué y cómo preguntar al I Ching?
 
-* Video: ¿Cual es el ritual correcto para consultar el I Ching?
+El I Ching no es un dado mágico para responder con un "sí" o un "no". Al estar construido sobre el principio del Taijitu (la interacción dinámica del Yin y el Yang, donde cada polo contiene la semilla de su opuesto), sus respuestas son descriptivas, diagnósticas, matizadas y deliberadamente ambiguas: siempre muestran las dos caras de la moneda —tanto el potencial como el riesgo—, dibujando el mapa de fuerzas que operan en una situación y cómo tiende a evolucionar.
+
+Por eso, más allá de resolver encrucijadas personales o profesionales, el I Ching funciona de maravilla como una herramienta de **pensamiento lateral**, para destrabar problemas complejos, estimular la intuición y abrir perspectivas creativas que tu mente analítica no estaba considerando.
+
+Para formular una buena pregunta, sigue tres reglas prácticas:
+* **Evita el "sí o no":** En lugar de pedir una sentencia cerrada, pregunta por la dinámica de la situación o por la actitud más sabia ante ella.
+* **Examina tus supuestos:** Antes de lanzar, pregúntate *¿para qué quiero saber esto realmente?* y qué emociones o expectativas traes contigo.
+* **Escríbela siempre:** Poner la pregunta por escrito aclara tus pensamientos y fija un marco indispensable para interpretar la respuesta después (ya sea que la analices por tu cuenta o con apoyo de un intérprete humano o una IA).
+
+| ❌ Evita formularla así | ✅ Mejor formúlala así |
+| :--- | :--- |
+| *"¿Me conviene aceptar este trabajo o no me conviene?"* | *"¿Qué escenario y aprendizajes se abren para mí si acepto esta oferta de trabajo?"* |
+| *"¿Mi pareja me está ocultando algo?"* | *"¿Qué aspecto de mi relación actual necesito comprender con mayor claridad?"* |
+| *"¿Voy a tener éxito con mi proyecto?"* | *"¿Cuál es el principal punto ciego o bloqueo que debo atender en mi proyecto hoy?"* |
+
+##### Un apunte importante: privacidad y el uso de Inteligencia Artificial
+
+Con frecuencia, las preguntas más valiosas para el I Ching son profundamente personales o confidenciales. Si realizas tu consulta con papel, lápiz y monedas e interpretas la respuesta por tu cuenta, no hay ningún problema con ello: todo queda entre tú y tu cuaderno. 
+
+Sin embargo, si decides recurrir a una Inteligencia Artificial para que te ayude a interpretar la lectura, conviene tener presentes dos advertencias importantes:
+
+* **El sesgo de la adulación:** Las IA comerciales suelen ser complacientes y zalameras; tienden a darte la razón y validar tus sesgos en lugar de mostrarte tus puntos ciegos (puedes leer más en mi artículo sobre [la complacencia de la IA]({{< relref "/articulos/crisis-complacencia-ia" >}})).
+* **Riesgos de privacidad:** Cuando envías una pregunta íntima a través de internet, esa información viaja por servidores externos y puede quedar registrada o utilizarse para entrenar futuros modelos (profundizo en este tema en mi artículo sobre [privacidad al consultar con IA]({{< relref "/articulos/privacidad" >}})).
+
+Si optas por el apoyo digital, mi [aplicación de consulta]({{< relref "consulta-iching" >}}) está diseñada específicamente para minimizar ambos riesgos - tanto en el resguardo de tu información como en la arquitectura hermenéutica que frena la complacencia algorítmica-, tal como explico en detalle en mi [documento técnico (whitepaper)]({{< relref "/articulos/i-chingon-whitepaper" >}}).
+
+##### 2. El ritual y la actitud mental: La Montaña y la Mano Inocente
+
+Tener una buena pregunta es solo la mitad del camino; la otra mitad es tu estado interno al momento de consultar. A lo largo de varias consultas sobre el propio acto de preguntar, el I Ching dibuja una hoja de ruta clara a través de cuatro hexagramas:
+
+* **No importunes al oráculo (Hexagrama 4, La Necedad Juvenil):** Consultar dos o tres veces lo mismo para "probar" el sistema o hasta que salga la respuesta que tu ego quiere rompe el espejo. La claridad exige honestidad, no insistencia ansiosa.
+* **Acaya el ruido interno (Hexagrama 33, La Retirada):** La imagen es el cielo sobre la montaña. Retirarse no significa huir del mundo, sino tomar distancia del "hombre inferior" que habita en nosotros: el parloteo mental, la urgencia de soluciones mágicas y los prejuicios.
+* **Vacía tu taza (Hexagrama 15, La Modestia):** Como en *El Monte Análogo* de René Daumal, la base de la sabiduría es accesible a todos, pero su cumbre solo se revela a quien asciende con la actitud correcta. La retirada voluntaria del ego desemboca en *La Modestia*: no falsa humildad, sino ecuanimidad y equilibrio para recibir la verdad sin pelear contra ella.
+* **Acércate con una "mano inocente" (Hexagrama 25, La Inocencia):** Ya sea que lances monedas de bronce o traces sobre una pantalla digital, la validez de la lectura depende de tu honestidad y espontaneidad. Inocencia no significa ingenuidad, sino actuar sin agendas ocultas ni intentos sutiles de manipular el resultado. Cuando intentas forzar el proceso, el resultado inevitable es el **Estancamiento (Hexagrama 12)**.
+
+Todo ritual conlleva una **fricción necesaria**: la tecnología puede automatizar los cálculos y los textos, pero jamás puede automatizar tu introspección.
+
+#### Recursos de aprendizaje
+
+* Artículo: [¿Qué podemos preguntar al I Ching?]({{< relref "/articulos/que-podemos-preguntar/" >}}) - guía práctica para superar el bloqueo inicial y redactar preguntas que produzcan lecturas claras.
+* Artículo: [La Montaña y la Mano Inocente: sobre la actitud correcta ante el I Ching]({{< relref "/articulos/actitud-correcta-iching/" >}}) - reflexión profunda sobre La Retirada, La Modestia, La Inocencia y el papel del consultante en la era digital.
+* Video: ¿Cuál es el ritual correcto para consultar el I Ching?
     {{< youtube "1SX6vBhESFY" >}}
-
-#### Auto-evaluación
-
-1. **Según el Hexagrama 4 (La Necedad Juvenil), ¿qué actitud debemos evitar al relacionarnos y hacerle preguntas al oráculo?**
-    
-    *  A) Hacer preguntas sobre nuestra vida emocional profunda.
-    *  B) Importunar al oráculo preguntando dos o tres veces lo mismo para probarlo.
-    *  C) Tomarnos demasiado tiempo para escribir la pregunta en papel.
-    *  D) Agradecer al oráculo antes de lanzar las monedas.
-    
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />El I Ching refleja tu mente. Si preguntas varias veces dudando del oráculo o buscando a la fuerza la respuesta que tu ego quiere, es una "importunidad" y el oráculo dejará de instruirte.</details>
-
-2. **En el Hexagrama 33 (El Retiro), se aconseja mantener a distancia al "hombre inferior". Durante el ritual de consulta, ¿quién es este hombre inferior?**
-    
-    *  A) Cualquier persona negativa que esté cerca de nosotros físicamente.
-    *  B) Nuestro propio parloteo mental, el ego y la urgencia de resultados inmediatos.
-    *  C) Un consultante novato que no sabe sumar bien las monedas.
-    *  D) Nuestros problemas financieros o de trabajo.
-    
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />El "hombre inferior" no es otra persona, sino nuestras propias tendencias inferiores: el ruido mental incesante, los sesgos del ego y la desesperación por obtener soluciones mágicas e inmediatas.</details>
-
-3. **¿Cuál es la forma correcta de lidiar con nuestras ansiedades o expectativas egoicas durante el ritual de consulta, según el I Ching?**
-    
-    *  A) Reprimirlas con fuerza bruta y frustración si aparecen en la mente.
-    *  B) Rendirnos y dejar la consulta para otro día.
-    *  C) Dejar que dominen la sesión para que el oráculo las vea claramente.
-    *  D) Observarlas con compasión e imparcialidad, sin dejarnos atrapar por su drama.
-    
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: D</strong><br /><br />El I Ching nos pide no usar la violencia interna ni el desprecio contra nuestras tendencias egoicas. Se trata de observarlas compasivamente, creando un espacio de silencio que fomente la introspección.</details>
-
----
-
-### Unidad 5: El Secreto de la Interpretación: Desapego y Modestia
-
-#### Objetivo
-
-En esta Unidad aprenderemos cómo **cultivar** la actitud mental indispensable para obtener respuestas útiles del oráculo y poder interpretarlas.
-
-#### Contenido
-
-Analizaremos cómo el retiro voluntario del ego nos lleva a la cima de la montaña (Hexagrama 15, La Modestia). Aprenderemos que la modestia nos permite "vaciar la taza" para recibir la verdad sin luchar contra ella. Reflexionaremos sobre cómo esta actitud virtuosa es un punto de encuentro con otras grandes tradiciones religiosas y espirituales.
-
-#### Recursos de aprendizaje 
-
 * Video: I Ching: Cómo conectar con su sabiduría durante tu consulta (El secreto del desapego)
     {{< youtube "jJtNCKuzzME" >}}
 
 #### Auto-evaluación
 
-1. **En la historia del "Monte Análogo" de René Daumal, ¿por qué algunas personas pasan de largo sin poder ver la montaña (que representa el autoconocimiento)?**
+1. **¿Por qué conviene evitar preguntas dicotómicas (de "sí o no") al consultar el I Ching?**
     
-    *  A) Porque es una montaña invisible hecha de gas.
-    *  B) Porque les faltó usar el método de las varillas de milenrama.
-    *  C) Porque no están en la sintonía adecuada ni han iniciado el viaje en su corazón.
-    *  D) Porque no pertenecen a la cultura china antigua.
+    *  A) Porque el I Ching solo puede responder preguntas sobre el pasado y nunca sobre decisiones futuras.
+    *  B) Porque las preguntas cortas confunden el cálculo matemático de las líneas mutantes.
+    *  C) Porque el sistema se basa en el Taijitu (Yin y Yang), por lo que ofrece respuestas descriptivas, matizadas y con cierta ambigüedad que muestran las dos caras de una situación en lugar de veredictos cerrados.
+    *  D) Porque las reglas tradicionales prohíben hacer preguntas sobre trabajo o dinero.
     
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />Al igual que el I Ching, la base está ahí, pero la sabiduría profunda solo se revela a quienes adoptan la actitud de quietud. Si tu mente sigue atrapada en preocupaciones egoístas, no encontrarás siquiera la base de la montaña.</details>
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />El I Ching no es una moneda al aire para obtener un simple "sí" o "no". Al estar basado en el <em>Taijitu</em>, siempre muestra las dos caras de una situación; formular preguntas abiertas te permite recibir un mapa matizado de las fuerzas en juego, estimular el pensamiento lateral y descubrir ángulos que no estabas viendo.</details>
 
-2. **La línea mutante 4 de El Retiro dice: "el retiro voluntario trae buena fortuna". ¿Al consultar el oráculo, ¿qué acción práctica representa esta línea?**
+2. **¿Por qué es tan recomendable escribir tu pregunta antes de realizar la tirada?**
     
-    *  A) Terminar la consulta rápidamente si la respuesta parece negativa.
-    *  B) Despegarnos de la necesidad de una respuesta específica.
-    *  C) Retirarnos a vivir a las montañas para estudiar filosofía.
-    *  D) Abandonar nuestros proyectos si enfrentamos el primer obstáculo.
+    *  A) Porque al escribir aclaras tus propios pensamientos y creas un marco concreto e indispensable para interpretar la respuesta después.
+    *  B) Porque sin un registro escrito el hexagrama resultante pierde validez técnica.
+    *  C) Porque así puedes repetir la misma pregunta varias veces hasta que salga un hexagrama favorable.
+    *  D) Únicamente para llevar un control estadístico de cuántas líneas 6 y 9 obtienes al año.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: A</strong><br /><br />Escribir la pregunta te obliga a depurar tus supuestos y fija el contexto exacto sobre el cual vas a leer los textos del oráculo (tanto si interpretas tú mismo como si usas apoyo de una IA).</details>
 
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />Es el primer paso en tu ascenso interior. Significa elegir conscientemente soltar el control, entregando la pregunta al oráculo sin aferrarte al resultado que tu ego desea escuchar.</details>
+3. **Según el Hexagrama 4 (La Necedad Juvenil), ¿qué actitud debemos evitar al relacionarnos con el oráculo?**
+    
+    *  A) Hacer preguntas creativas o relacionadas con bloqueos profesionales.
+    *  B) Tomarnos unos minutos de silencio para reflexionar antes de lanzar.
+    *  C) Consultar el oráculo utilizando una aplicación digital en lugar de monedas físicas.
+    *  D) Importunar al oráculo preguntando dos o tres veces lo mismo para ponerlo a prueba o forzar la respuesta deseada.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: D</strong><br /><br />El I Ching refleja tu estado mental. Repetir la misma pregunta por duda o para arrancar una respuesta a la medida de tu ego es una "importunidad" que bloquea el aprendizaje.</details>
 
-3. **El hexagrama futuro resultante de este retiro es el 15, La Modestia. En el contexto de recibir la sabiduría del I Ching, ¿qué es verdaderamente la modestia?**
+4. **En el Hexagrama 33 (La Retirada), se aconseja mantener a distancia al "hombre inferior". Durante el ritual de consulta, ¿a qué se refiere esto?**
     
-    *  A) Creer ciegamente que somos inferiores y no merecemos la felicidad.
-    *  B) Adoptar una postura de eterno pesimismo ante los problemas.
-    *  C) No contarle a nadie que estamos usando el I Ching.
-    *  D) La ecuanimidad, equilibrio mental y fluir con la verdad, sin luchar contra ella.
+    *  A) A cualquier persona escéptica que esté cerca de nosotros físicamente.
+    *  B) A nuestro propio parloteo mental, los prejuicios del ego y la urgencia de resultados mágicos e inmediatos.
+    *  C) A un consultante principiante que todavía necesita usar la tabla de búsqueda.
+    *  D) A los problemas materiales o cotidianos sobre los que queremos preguntar.
     
-    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: D</strong><br /><br />La modestia no es falsa humildad. Es equanimidad y equilibrio. Es vaciar la mente de miedos y arrogancia para poder fluir con el oráculo y aceptar la verdad, incluso si no coincide con tus deseos iniciales.</details>
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: B</strong><br /><br />El "hombre inferior" no es alguien externo, sino nuestras propias tendencias reactivas: el ruido mental incesante, las expectativas egoicas y la impaciencia.</details>
+
+5. **El ascenso de La Retirada desemboca en el Hexagrama 15 (La Modestia). En el contexto de interpretar el I Ching, ¿qué es verdaderamente la modestia?**
+    
+    *  A) La ecuanimidad y el equilibrio mental para vaciar la mente de expectativas y fluir con la verdad, incluso si incomoda.
+    *  B) Creer que somos inferiores y que no tenemos criterio propio para tomar decisiones.
+    *  C) Mantener una postura pesimista ante cualquier hexagrama que obtengamos.
+    *  D) Ocultar que estudiamos el I Ching para evitar críticas.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: A</strong><br /><br />La modestia en el I Ching no es falsa humildad. Es ecuanimidad: soltar el control y vaciar la taza para poder escuchar lo que la situación realmente muestra.</details>
+
+6. **Al hablar de acercarse al oráculo con una "mano inocente" (Hexagrama 25, La Inocencia), ¿qué significa esa inocencia y qué ocurre si intentamos manipular la consulta?**
+    
+    *  A) Significa consultar con total ingenuidad y sin pensar previamente la pregunta; si la pensamos demasiado, la lectura falla.
+    *  B) Significa pedirle a otra persona que lance las monedas por nosotros para evitar sesgos.
+    *  C) Significa honestidad y espontaneidad sin agendas ocultas; si intentamos controlar o forzar el resultado, caemos en el Estancamiento (Hexagrama 12).
+    *  D) Significa que solo las personas sin conocimientos previos del I Ching pueden obtener lecturas válidas.
+    
+    <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />Inocencia no es ingenuidad, sino pureza de intención y atención plena en la pregunta sin esperar una respuesta preconcebida. Querer manipular la herramienta rompe el diálogo y conduce al Estancamiento (Hexagrama 12).</details>

@@ -54,9 +54,11 @@ Once the sixth line is generated, you press the Continue button. The app will in
 
 For those of you who still want to use their own coins (or yarrow stalks), or simply wish to reproduce a casting made on a previous date for AI interpretation, the app allows you to enter the 6 line values manually. To access that feature, you must press the "⚙️ Advanced Options (Optional)" drop down menu, and from there, mark the "Manual" option next to the "Interactive Simulation" option. The "Consultation Date" text box is enabled to allow you to enter the date of consultation in the YYYY-MM-DD format (for example 2026-11-03). You should enter the date when you made the consultation. This is important especially for the Liu Yao divination methods, which rely on the correct date when the I Ching was consulted.
 
-{{< figure src="manual-entry-option.en.webp" alt="Achillea millefolium" caption="Select Manual entry from the Advanced Options drop down menu" >}}
+{{< figure src="manual-entry-option.en.webp" alt="Manual entry for a past casting" caption="Select Manual entry from the Advanced Options drop down menu" >}}
 
 As with the Interactive Simulation mode to cast your hexagrams, you press the orange "Begin Consultation" button below and you will be taken to a screen where you can select the different values (6,7,8 or 9) for each of the hexagram's six lines. Once again, press Continue when you're done to proceed to the next screen.
+
+{{< figure src="manual-entry-option2.en.webp" alt="Manual entry for a past I Ching casting" caption="Select the different values (6,7,8 or 9) for each of your hexagram's six lines." >}}
 
 ## Bridging Ancient Tradition and Modern Systems
 

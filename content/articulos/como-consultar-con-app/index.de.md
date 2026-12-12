@@ -58,6 +58,8 @@ Für diejenigen unter euch, die weiterhin ihre eigenen Münzen (oder Schafgarben
 
 Wie beim interaktiven Simulationsmodus drückst du nun unten auf die orangefarbene Schaltfläche „Konsultation beginnen“ und gelangst zu einem Bildschirm, auf dem du die verschiedenen Werte (6, 7, 8 oder 9) für jede der sechs Linien des Hexagramms auswählen kannst. Drücke noch einmal Weiter, wenn du fertig bist, um zur Auswertung zu gelangen.
 
+{{< figure src="manual-entry-option2.de.webp" alt="Manuelle Eingabe der I Ging Werte" caption="Wähle die verschiedenen Werte (6, 7, 8 oder 9) für jede der sechs Linien deines Hexagramms aus." >}}
+
 ## Die Verbindung Von Alter Tradition Und Modernen Systemen
 
 Egal, ob du dich dafür entscheidest, die Ergebnisse eines physischen Münzwurfs einzugeben, oder die Kinästhetische Entropie-Erfassung der App nutzt, um direkt auf deinem Bildschirm zu werfen – das Ziel bleibt dasselbe: der reibungslose Zugriff auf die strukturelle Logik des I Ging. Indem die physischen Einschränkungen traditioneller Methoden durch ein interaktives digitales System ersetzt werden, wird der Konsultationsprozess unmittelbar und überall zugänglich.

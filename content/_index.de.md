@@ -10,7 +10,7 @@ Aufgebaut nach dem [CSHC-Protokoll]({{< relref "articulos/i-chingon-whitepaper" 
 
 Über die interaktive Konsultation hinaus bündelt die Website die vollständigen [kanonischen Texte]({{< relref "/hexagramas/tabla-hexagramas/" >}}) aus Richard Wilhelms I-Ging-Übersetzung zum direkten Studium sowie eine Sammlung [eigener Essays und Anleitungen]({{< relref "articulos/" >}}) zum I Ging.
 
-{{< youtube-short "rgToMd5pUbo" "Entdecke elichingon.com: Das I Ching des 21. Jahrhunderts 📱💻" >}}
+{{< youtube-short "lTuGxQyoBoc" "Das I Ging- Wofür ist es da?" >}}
 
 {{< contador-ia >}}
 

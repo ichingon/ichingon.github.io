@@ -58,6 +58,8 @@ Para aquellos que todavía prefieren usar sus propias monedas (o tallos de milen
 
 Al igual que en el modo de Simulación Interactiva, presionas el botón naranja "Comenzar Consulta" y serás llevado a una pantalla donde podrás seleccionar los diferentes valores (6, 7, 8 o 9) para cada una de las seis líneas de tu hexagrama. Una vez más, presiona Continuar cuando hayas terminado para pasar a la siguiente pantalla.
 
+{{< figure src="manual-entry-option2.webp" alt="Entrada manual de valores del I Ching" caption="Selecciona los diferentes valores (6, 7, 8 o 9) para cada una de las seis líneas de tu hexagrama" >}}
+
 ## Uniendo la Tradición Antigua y los Sistemas Modernos
 
 Ya sea que elijas ingresar los resultados de un lanzamiento físico de monedas o uses la Captura de Entropía Cinestésica de la aplicación para trazar las líneas directamente en tu pantalla, el objetivo sigue siendo el mismo: acceder a la lógica estructural del I Ching sin fricciones innecesarias. Al reemplazar las limitaciones físicas de los métodos tradicionales con un sistema digital interactivo, el proceso de consulta se vuelve inmediato y accesible desde cualquier lugar.
