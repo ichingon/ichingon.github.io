@@ -8,7 +8,7 @@ showFooterAuthor: true
 showDate: false
 showReadingTime: false
 showWordCount: false
-tags: ["I-Ging-Grundlagen"]
+tags: ["Grundlagen des I Ging"]
 description: "Möchtest du lernen, was das I Ging ist und wie du es nutzen kannst, um wichtige Entscheidungen in deinem Leben zu treffen? In diesem Kurs, inklusive Videomaterial auf meinem YouTube-Kanal, zeige ich dir, wie es geht."
 summary: "Möchtest du lernen, was das I Ging ist und wie du es nutzen kannst, um wichtige Entscheidungen in deinem Leben zu treffen? In diesem Kurs, inklusive Videomaterial auf meinem YouTube-Kanal, zeige ich dir, wie es geht."
 images: ["curso-basico.de.jpg"]
