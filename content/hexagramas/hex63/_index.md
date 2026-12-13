@@ -75,8 +75,3 @@ También la actitud religiosa es influida por el estado anímico en tiempos post
 > Sumerge la cabeza en el agua. Peligro.
 
 Aquí se añade al final una advertencia. Después de cruzar un agua, solo se puede sumergir la cabeza si uno se vuelve imprudentemente hacia el agua. Mientras se avanza y no se mira atrás, se evita este peligro. Sin embargo, hay algo seductor en detenerse y mirar hacia atrás, al peligro superado. Pero tal vana auto-reflexión no trae ventura. Por ello se cae en peligro, y si no se decide a seguir adelante sin detenerse, se cae víctima de ese peligro.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

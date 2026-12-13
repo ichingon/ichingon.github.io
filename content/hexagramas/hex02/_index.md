@@ -115,7 +115,3 @@ Cuando aparecen puros seises, el signo de Lo Receptivo se transforma en el signo
 [^1]: Se encuentra aquí una concepción similar a la que Goethe expresa en los versos: / Así contempla con mirada modesta / La obra maestra de la eterna tejedora, / Cómo el pedal mueve mil hilos; / Las lanzaderas se cruzan de un lado a otro, / Los hilos fluyen encontrándose, / Un golpe da mil conexiones; / Esto no lo ha mendigado juntándolo, / Ella lo ha urdido desde la eternidad, / Para que el eterno maestro / Con confianza pueda introducir la trama.
 
 [^2]: Mientras que la línea superior de Lo Creativo muestra orgullo titánico y forma un paralelo con la leyenda griega de Ícaro, en la línea superior de Lo Receptivo hay un paralelo con el mito de Lucifer, que se rebela contra la deidad suprema, o con la lucha de las potencias oscuras contra los dioses del Valhalla, que termina con el crepúsculo de los dioses.
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

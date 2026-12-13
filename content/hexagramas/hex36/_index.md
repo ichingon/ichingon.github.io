@@ -82,8 +82,3 @@ El príncipe Gi vivió en la corte del terrible tirano Dschou Sin, que como ejem
 > Primero se elevó hasta el cielo, luego se hundió en las profundidades de la tierra.
 
 Aquí se alcanza el punto culminante de la oscuridad. La oscura potencia estaba al principio tan elevada que podía herir a todos los buenos y luminosos. Pero al final perece por su propia oscuridad, pues el mal debe caer en el momento en que ha superado completamente al bien y ha consumido así la fuerza a la que hasta entonces debía su existencia.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

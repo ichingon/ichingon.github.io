@@ -77,8 +77,3 @@ La restricción debe ser llevada a cabo de la manera correcta para poder actuar.
 > La perseverancia trae desgracia. El arrepentimiento desaparece.
 
 Cuando uno es demasiado severo en la restricción, los hombres no lo soportan. Cuanto más consecuente es uno en tal severidad, tanto más es algo malo; pues un retroceso no se puede evitar a la larga. Así también se venga el cuerpo atormentado, si uno quiere proceder con una ascesis demasiado severa. Pero si esta severidad despiadada no es algo que se pudiera aplicar duradera y regularmente, puede sin embargo haber tiempos en que sea el único medio para preservarse de caer en falta y del arrepentimiento. Son esas las situaciones en que la falta de consideración hacia la propia persona es el único medio para salvar el alma, que de otro modo perecería en la mediocridad y la tentación.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

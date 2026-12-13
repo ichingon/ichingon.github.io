@@ -76,9 +76,3 @@ In close proximity to the supreme, strong, and light principle, the nature of th
 > The house of the inferior person splits apart.
 
 Here, the end of disintegration is reached. Once misfortune has spent its force, better times return. The seed of the good remains; just as fruit falls to the earth, the good grows anew from its seed. The superior person returns to a position of influence and effectiveness, carried by public opinion as if in a carriage. Conversely, the malice of the inferior person backfires, causing their own house to collapse. This reflects a natural law: evil is not only destructive to the good, but in its ultimate consequences, it destroys itself, because evil, which lives only by negation, cannot sustain itself independently. Even the inferior person fares best when kept under proper discipline by a superior person.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -86,9 +86,3 @@ Es ist hier eine Lage gezeichnet, da man in Fortschrittszeiten sich an maßgeben
 > Beharrlichkeit bringt Beschämung.
 
 Fortschreiten mit den Hörnern, d.h. angriffsweise vorgehen, soll man in solchen Zeiten, um die es sich hier handelt, nur den Fehlern der eigenen Leute gegenüber. Dabei muß man sich bewußt bleiben, daß solch angriffsweises Vorgehen immer mit Gefahr verbunden ist. Dadurch vermeidet man die Fehler, die sonst drohen, und was man beabsichtigt hat, gelingt. Dagegen wird eine Beharrliche Fortsetzung dieser allzu energischen Haltung, namentlich Fernerstehenden gegenüber. Beschämung bringen.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -31,14 +31,14 @@ Kreuzen Sie das **obere Trigramm** (die oberen 3 Linien, in den Spalten) mit dem
 
 > 📌 **Hinweis zur Navigation:** Die Links in den Hexagrammnummern führen Sie direkt zum kanonischen deutschen Text von **Richard Wilhelm** (Anordnung von König Wen, **後天八卦 - Hòutiān Bāguà**).
 
-> 💡 **Suchen Sie eine tiefere Analyse?** Konsultieren Sie unsere **[Fortgeschrittene Korrespondenztabelle des I Ging](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)**, wo Sie die Kernhexagramme (*Hu Gua*) und die geometrische Zuordnung zur Anordnung des Früheren Himmels (*Xian Tian*) finden.
+> 💡 **Suchst du das vollständige Verzeichnis oder strukturelle Entsprechungen?** Schau dir [Die 64 Hexagramme des I Ging (König-Wen-Folge)]({{< relref "/hexagramas/tabla-hexagramas2" >}}) an — mit den kanonischen Texten, Kernhexagrammen (*Hu Gua*), dem Früheren Himmel (*Fu Xi*), komplementären (*Cuò*) und umgekehrten Hexagrammen (*Zōng*).
 
 ---
 
-### Haben Sie gerade geworfen?
+### Hast du gerade eine Ziehung gemacht?
 
-* Wenn Sie noch unsicher sind, wie die sechs Linien bestimmt werden, lesen Sie unsere Schritt-für-Schritt-Anleitung: **[Wie man das I Ging mit der Münzenmethode befragt](/de/artikel/wie-man-das-i-ging-mit-der-munzenmethode-befragt/)**.
-* Wenn Sie eine private, KI-gestützte Konsultation ohne Registrierung und ohne schmeichlerische Antworten durchführen möchten, nutzen Sie direkt unsere **[I-Ging-Konsultations-App]({{< relref "consulta-iching" >}})**.
+* Wenn du gerade erst anfängst und die vollständige Methode lernen möchtest (6-stellige Notation, wandelnde Linien und wie man Fragen formuliert), mache meinen kostenlosen [I-Ging-Grundkurs]({{< relref "/articulos/curso-basico" >}}) oder lies die Kurzanleitung zum [Befragen mit Münzen]({{< relref "/articulos/como-consultar-el-iching-con-las-monedas" >}}).
+* Wenn du dir das manuelle Nachschlagen sparen möchtest, nutze meine [I-Ging-Befragungs-App]({{< relref "/consulta-iching" >}}): Du kannst ohne Münzen direkt am Bildschirm ziehen oder deine 6-stellige Zahlenfolge im manuellen Modus eingeben, um Richard Wilhelms Texte als kostenlosen PDF-Bericht zu erhalten (inklusive **10 kostenloser täglicher Kontingente** für die KI-Interpretation).
 
 ---
 

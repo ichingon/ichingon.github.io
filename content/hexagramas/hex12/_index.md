@@ -90,8 +90,3 @@ El tiempo cambia. Ha llegado el hombre justo que puede restablecer el orden. ¡P
 La obstrucción no dura eternamente. Sin embargo, no cesa por sí sola, sino que se requiere del hombre justo para ponerle fin. Esa es la diferencia entre la paz y la obstrucción. La paz requiere un esfuerzo constante para ser mantenida. Abandonada a sí misma, se convertiría en obstrucción y decadencia. El tiempo de decadencia no se transforma por sí solo en paz y florecimiento, sino que requiere esfuerzo para ser eliminado. En esto se caracteriza la posición creadora del ser humano, necesaria para que el mundo llegue al orden.
 
 [^1]: Confucio dice al respecto: »El peligro surge donde uno se siente seguro en su puesto. La ruina amenaza donde uno procura mantener su existencia. La confusión surge donde uno tiene todo en orden. Por ello el Noble, cuando está seguro, no olvida el peligro; cuando existe, no olvida la ruina; y cuando tiene orden, no olvida la confusión. Así su persona permanece a salvo, y el reino se mantiene.«
-
-## Enlaces de Consulta
-* [El texto original en Alemán](./hex12.de.md)
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

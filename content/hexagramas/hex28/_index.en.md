@@ -84,9 +84,3 @@ Politically, it is implied that if one abandons connections with the lower strat
 > It goes over the crown of the head. Misfortune. No blame.
 
 This depicts a scenario where extraordinary conditions have escalated to their absolute peak. Driven by courage, one seeks to fulfill their duty under all circumstances, thereby inviting extreme danger. The water closes over one's head; this is the misfortune. Yet, sacrificing one's life to uphold what is good and right leaves no stain of blame. There are values more vital than mere survival.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

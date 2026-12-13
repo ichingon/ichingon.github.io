@@ -91,10 +91,3 @@ Es ist hier der Schlichter des Streits gezeigt, der machtvoll und gerecht ist un
 > am Ende eines Morgens wird er ihm dreimal entrissen.
 
 Hier ist jemand gezeichnet, der den Streit bis zum bitteren Ende geführt und recht behalten hat. Er bekommt eine Auszeichnung. Aber das Glück ist nicht von Dauer. Es wird immer wieder angefochten, und Streit ohne Ende ist die Folge.
-
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -84,9 +84,3 @@ A tiger's pelt, with its clearly visible black stripes on a yellow background, i
 After the major, fundamental questions are settled, minor transformations in detail and more precise executions are still necessary. These are comparable to the distinct but smaller spots of the panther's pelt. A change also occurs among the inferior people as a result. They likewise molt in accordance with the new order. Admittedly, this molting is not deep-seated, but that is not to be expected either. One must be satisfied with what is possible. To try to go too far and achieve too much would lead to unrest and misfortune. For what should be striven for through a great revolution are clear, consolidated conditions that grant a general reassurance within the limits of what is currently possible.
 
 [^1]: Compare the three-fold "The time is at hand" in Goethe's Fairy Tale, before the great revolution takes place.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

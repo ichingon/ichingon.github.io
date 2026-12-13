@@ -80,9 +80,3 @@ In Zeiten allgemeiner Auflösung und Trennung ist ein großer Gedanke der Organi
 > Weggehen, Sich fernhalten, Hinausgehen ist ohne Makel.
 
 Das Auflösen des Blutes bedeutet auflösen, was Blut und Wunden bringen könnte, die Gefahr vermeiden. Es ist hier aber nicht der Gedanke ausgesprochen, daß man nur für sich selbst Schwierigkeiten umgeht, sondern der, daß man die Seinen rettet, ihnen hilft wegzugehen, noch ehe die Gefahr da ist, sich fernzuhalten von einer schon vorhandenen Gefahr und den Ausweg zu finden aus einer Gefahr, die sie schon ergriffen hat. Auf diese Weise tut man das Rechte.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

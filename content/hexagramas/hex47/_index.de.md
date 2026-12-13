@@ -89,9 +89,3 @@ Es ist jemand, dem das Wohl der Menschen am Herzen liegt, von oben und unten her
 > so hat man Heil.
 
 Man ist bedrängt durch Bande, die sich leicht zerreißen lassen. Die Bedrängnis naht sich ihrem Ende. Aber man ist noch unschlüssig. Man ist noch beeinflußt von dem früheren Zustand und denkt, man werde es zu bereuen haben, wenn man sich bewegt. Aber sobald man zur Einsicht kommt, diese geistige Haltung ablegt und einen starken Entschluß faßt, so gelingt es, der Bedrängnis Herr zu werden.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

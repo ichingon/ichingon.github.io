@@ -91,9 +91,3 @@ When someone is destined for good fortune by fate, it comes inevitably. All orac
 There are people who dispense blessings to the entire world. Every increase in strength or resources granted to them benefits all people and therefore implies no decrease for others. Through persistent and diligent work, one achieves success and finds the helpers needed. Yet, what one accomplishes is not a limited private advantage; it is open and accessible to everyone.
 
 [^1]: Cf. the widow's mite in the Gospel of Luke.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

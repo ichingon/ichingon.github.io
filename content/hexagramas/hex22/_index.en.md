@@ -85,9 +85,3 @@ One withdraws from interaction with people of the depths who seek only splendor 
 Here, at the highest stage, all ornament is discarded. Form no longer conceals content but allows it to be fully expressed. The highest grace consists not in the outward decoration of the material, but in its simple, appropriate shaping.
 
 The dark lines are about to ascend, threatening to overthrow the final firm and light line by undermining it with their influence. The base and dark elements do not attack the noble and strong directly; instead, they gradually hollow it out through imperceptible influence until it finally collapses.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

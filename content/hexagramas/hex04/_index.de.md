@@ -101,9 +101,3 @@ Ein unerfahrener Mensch, der kindlich und anspruchslos Belehrung sucht, ist gut 
 Unter Umständen muß ein unverbesserlicher Tor bestraft werden. Wer nicht hören will, muß fühlen. Diese Strafe ist von der Aufrüttlung zu Beginn verschieden. Aber die Verhängung der Strafe darf nicht im Zorn geschehen, sondern muß sich auf eine sachliche Abwehr unberechtigter Übergriffe beschränken. Sie ist nie Selbstzweck, sondern hat nur der Herstellung geordneter Verhältnisse zu dienen.
 
 Das gilt sowohl von der Erziehung als auch von den Maßregeln einer Regierung gegen eine Bevölkerung, die sich Ausschreitungen zuschulden kommen läßt. Das Einschreiten der Regierung muß immer nur abwehrend sein und hat als einziges Ziel die Herstellung der öffentlichen Sicherheit und Ruhe.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

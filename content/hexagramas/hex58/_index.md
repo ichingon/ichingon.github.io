@@ -72,8 +72,3 @@ También al mejor hombre se le acercan elementos peligrosos. Si uno se involucra
 > Alegría seductora.
 
 Cuando uno es interiormente vanidoso, atrae hacia sí las alegrías de la diversión y tiene que padecer bajo ellas (cf. seis en el tercer puesto). Cuando uno no está interiormente afianzado, las alegrías del mundo exterior, a las que no se sustrae, actúan tan fuertemente sobre él que es arrastrado. Aquí ya no se habla de peligro, de ventura o desventura. Se ha entregado el timón de la vida, y depende del azar y de las influencias externas lo que llegue a ser de uno.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

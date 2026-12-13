@@ -116,7 +116,3 @@ When all the lines are sixes, the hexagram of The Receptive transforms into the 
     > Securely may the woof design.
 
 [^2]: While the top line of The Creative shows titanic pride and forms a parallel to the Greek myth of Icarus, the top line of The Receptive presents a parallel to the myth of Lucifer, who rebels against the supreme deity, or to the struggle of the dark forces against the gods of Valhalla, which ends with the Twilight of the Gods.
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -81,9 +81,3 @@ Limitation must be carried out in the right way to be effective. If someone only
 > Remorse disappears.
 
 If one is too severe in limitation, people cannot endure it. The more consistent one is in such severity, the worse it becomes, for a reaction cannot be avoided in the long run. Similarly, a tormented body avenges itself when one attempts to proceed with overly strict asceticism. Yet, even if this ruthless severity is not something that can be applied permanently and regularly, there are times when it is the only means to guard against guilt and remorse. These are situations where ruthlessness toward oneself is the sole way to save the soul, which would otherwise perish in halfheartedness and temptation.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

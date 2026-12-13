@@ -87,9 +87,3 @@ This is a good well that has a spring of living water at its core. A man who pos
 > It is reliable. Supreme good fortune!
 
 The well is there for everyone. No prohibition restricts those who draw from it. No matter how many come, they find what they need, for the well is reliable. It has a constant source and does not dry up; therefore, it is a great blessing for the whole land. This represents the truly great person who is inexhaustibly rich in internal virtue. The more people draw from him, the greater his wealth becomes.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

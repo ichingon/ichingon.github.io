@@ -85,9 +85,3 @@ Der Nacken ist der unbeweglichste Teil des Körpers. Wenn die Einwirkung hier si
 > Wangen und Zunge.
 
 Die äußerlichste Art, auf andre Einfluß bekommen zu wollen, ist durch bloßes Geschwätz, ohne daß den Worten etwas Wirkliches entspricht. Solche Anregung durch bloße Bewegung der Sprechwerkzeuge bleibt notwendig unbedeutend. Darum ist von Glück oder Unglück nichts hinzugefügt.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -99,9 +99,3 @@ Here, life's journey reaches its fulfillment. The work stands completed. Its pat
 Even when their feathers fall, they are gathered and used as ornaments in the sacred pantomimes of the temple dances.
 
 Thus, the life of a person who has achieved fulfillment becomes a bright light for the people of the earth, who look up to him as an inspiring example.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

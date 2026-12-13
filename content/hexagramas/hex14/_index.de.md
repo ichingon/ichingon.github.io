@@ -93,9 +93,3 @@ Konfuzius sagt über diesen Strich:
 [^4]: Eine andere Übersetzung, die allgemein akzeptiert ist. würde lauten:
     > Er verläßt sich nicht auf seine Fülle. Kein Makel.
     Das würde bedeuten, daß man sich von Fehlern freihält dadurch, daß man hat, als habe man nicht.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

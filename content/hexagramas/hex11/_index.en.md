@@ -97,9 +97,3 @@ The Sovereign Yi is Tang, the Completer. He decreed that the imperial princesses
 > Perseverance brings humiliation.
 
 The change already indicated in the middle of the hexagram has come to pass. The city wall sinks back into the moat from which it was dug. Doom breaks in. In this case, it is necessary to submit to fate and not try to halt it through violent resistance. The only thing left to do is to maintain oneself within the narrowest circle. If one wished to stubbornly resist evil in the usual way, the collapse would only worsen, and humiliation would be the consequence.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

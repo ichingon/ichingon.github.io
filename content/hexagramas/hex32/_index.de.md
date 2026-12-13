@@ -82,9 +82,3 @@ Dementsprechend ist für eine Frau konservatives Halten am Hergebrachten ganz gu
 > Rastlosigkeit als dauernder Zustand bringt Unheil.
 
 Es gibt Menschen, die dauernd in hastiger Bewegung sind, ohne innerlich zur Ruhe zu kommen. Die Rastlosigkeit hindert nicht nur alle Gründlichkeit, sondern wird direkt zur Gefahr, wenn sie an maßgebender Stelle herrscht.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

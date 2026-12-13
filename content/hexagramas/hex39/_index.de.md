@@ -76,9 +76,3 @@ Hier sehen wir den Mann, der berufen ist, der Not zu steuern. Er darf den Hemmni
 > Fördernd ist es, den großen Mann zu sehen.
 
 Es ist hier jemand gezeichnet, der die Welt und ihr Getriebe schon hinter sich hat. Wenn nun die Zeit der Hemmnisse für die Welt kommt, so könnte es scheinen, als wäre es das einfachste für ihn, einfach die Welt hinter sich zu lassen und sich hinaus ins Jenseits zu flüchten. Aber dieser Weg ist ihm versperrt. Er darf nicht allein selig werden und die Welt ihrer Not überlassen. Sondern seine Pflicht ruft ihn noch einmal zurück ins Weltgetriebe. Gerade seine Erfahrung und innere Freiheit ermöglichen ihm dann, etwas Großes und Reifes zu schaffen, das Heil bringt. Und es ist fördernd, den großen Mann zu sehen, mit dem zusammen man das Werk der Rettung vollbringen kann.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

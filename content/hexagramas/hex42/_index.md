@@ -84,8 +84,3 @@ La verdadera bondad no calcula ni pregunta por mérito y gratitud, sino que se d
 El sentido de la situación es que los superiores mediante la renuncia deben aumentar a los inferiores. Al descuidar este deber y no beneficiar a nadie, uno se sustrae también a la influencia propiciadora de los demás y pronto se ve aislado. Con ello atrae sobre sí ataques. Una actitud que no está duraderamente en armonía con las exigencias del tiempo traerá consigo inevitablemente desventura.
 
 Confucio dice sobre esta línea: «El Noble aquieta su persona antes de moverse; se concentra en su sentido antes de hablar; consolida sus relaciones antes de pedir algo. Al poner en orden estas tres cosas, el Noble está en completa seguridad. Pero si uno es precipitado en sus movimientos, la gente no colabora. Si uno está agitado en sus palabras, no encuentran eco en la gente. Si uno exige algo sin relaciones previas, la gente no se lo concede. Si nadie está con uno, entonces los dañadores se acercan».
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

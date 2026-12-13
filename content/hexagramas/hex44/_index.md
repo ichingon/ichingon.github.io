@@ -86,8 +86,3 @@ La sandía, al igual que el pez, es un símbolo del principio oscuro; es dulce p
 > Deshonra, pero sin error.
 
 Cuando un hombre se ha retirado del mundo, el bullicio de los asuntos humanos le resulta con frecuencia insoportable. Existen personalidades que, con un orgullo noble, se mantienen apartadas de todo lo vulgar y lo rechazan de forma tajante cada vez que sale a su encuentro. Tales hombres suelen ser tildados de orgullosos e inaccesibles; sin embargo, dado que ya no se encuentran ligados al mundo por deberes prácticos de acción, la situación no reviste mayor gravedad y saben sobrellevar con entereza el rechazo de la multitud.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

@@ -91,9 +91,3 @@ Confucius says concerning this:
 The warm attachment of the heart is lacking here. One actually stands outside the fellowship with others. Yet one joins them. The fellowship does not embrace everyone, but only those living outwardly together. The pasture is the meadow outside the city. The ultimate goal of the union of mankind is not yet attained here. However, one need not reproach oneself. One joins society without separate, selfish aims.
 
 [^1]: The inner trigram signifies clarity, the outer strength.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

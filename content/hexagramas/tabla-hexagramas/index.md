@@ -31,15 +31,14 @@ Cruza el **trigrama superior** (3 líneas de arriba, en las columnas) con el **t
 
 > 📌 **Nota de navegación:** Los enlaces en cada número te llevan a mi traducción al castellano del texto clásico de **Richard Wilhelm** (ordenamiento del Rey Wen, **後天八卦 - Hòutiān Bāguà**). Los textos originales en alemán también están disponibles para cotejo seleccionando **DE** en el selector de idiomas.
 
-> 💡 **¿Buscas un análisis más profundo?** Consulta la **[Tabla Avanzada de Correspondencias del I Ching](/hexagramas/tabla-avanzada-correspondencias-i-ching/)**, con los hexagramas nucleares (*Hu Gua*) y el mapeo con el Arreglo del Cielo Anterior (*Xian Tian*).
+> 💡 **¿Buscas el índice completo o correspondencias estructurales?** Consulta [Los 64 Hexagramas del I Ching (Secuencia del Rey Wen)]({{< relref "/hexagramas/tabla-hexagramas2" >}}), con los textos canónicos, hexagramas nucleares (*Hu Gua*), Cielo Anterior (*Fu Xi*), inversos (*Cuò*) y volteados (*Zōng*).
 
 ---
 
 ### ¿Acabas de hacer una tirada?
 
-* Si todavía no sabes cómo trazar tus seis líneas, revisa la guía paso a paso de **[cómo consultar el I Ching con las monedas](/articulos/como-consultar-el-iching-con-las-monedas/)**.
-* Si prefieres realizar una consulta privada asistida por IA sin registro ni respuestas complacientes, puedes usar directamente nuestra **[app de consulta del I Ching](/consulta-iching/)**.
-
+* Si estás empezando y quieres aprender el método completo (notación de 6 dígitos, líneas mutantes y cómo formular preguntas), toma mi [Curso Básico de I Ching]({{< relref "/articulos/curso-basico" >}}) gratuito, o revisa la guía rápida de [cómo consultar con las monedas]({{< relref "/articulos/como-consultar-el-iching-con-las-monedas" >}}).
+* Si prefieres ahorrarte el cálculo manual, entra a mi [app de consulta del I Ching]({{< relref "/consulta-iching" >}}): puedes hacer la tirada en pantalla o introducir tu secuencia de 6 dígitos en modo manual para obtener los textos de Richard Wilhelm en PDF (y tienes **10 cupos diarios gratuitos** para interpretación con IA).
 ---
 
 ### Tabla de los 64 hexagramas en imagen (para guardar o imprimir)

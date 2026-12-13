@@ -86,9 +86,3 @@ Der herrschende Mann ist bescheiden, so daß er für Rat der Tüchtigen zugängl
 > Drei Jahre lang sieht er nichts. Unheil !
 
 Es ist hier ein Mann gezeichnet, der durch seinen Hochmut und Eigenwillen das Gegenteil erreicht von dem, was er erstrebt. Er sucht Fülle und Pracht für seine Wohnung. Er will unbedingt Herr sein in seinem Haus. Aber dadurch entfremdet er sich seine Familie, so daß er schließlich ganz vereinsamt dasteht.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

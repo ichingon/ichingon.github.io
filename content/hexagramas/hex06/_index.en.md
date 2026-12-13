@@ -93,9 +93,3 @@ This refers to the arbiter of the conflict, who is powerful, just, and possesses
 > by the end of a single morning it will be snatched away three times.
 
 This depicts someone who has carried a conflict to its bitter end and won. He receives a decoration, but his good fortune is not lasting. It is repeatedly challenged, resulting in endless conflict.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -90,9 +90,3 @@ The waiting is over; the danger can no longer be averted. One falls into the pit
 
 
 [^1]: In Goethe's *Hermann and Dorothea*, this truth is expressed thus: "For our wishes hide from us the very thing we wish for; gifts come down from above in their own distinct shapes."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

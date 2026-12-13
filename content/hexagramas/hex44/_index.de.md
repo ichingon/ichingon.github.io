@@ -86,9 +86,3 @@ Die Melone ist wie der Fisch ein Symbol des dunklen Prinzips. Sie ist süß, abe
 > Beschämung. Kein Makel.
 
 Wenn man sich aus der Welt zurückgezogen hat, so wird einem das Getriebe der Welt oft unerträglich. Oft gibt es Menschen, die sich in edlem Stolz von allem Gemeinen fernhalten und es schroff zurückstoßen, wo es ihnen entgegenkommt. Solche Menschen werden als stolz und unzugänglich gescholten, aber da sie nicht mehr durch Pflichten des Handelns an die Welt gebunden sind, so ist das weiter nicht schlimm. Sie wissen die Abneigung der Masse in Fassung zu tragen.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

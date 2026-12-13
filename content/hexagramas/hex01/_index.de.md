@@ -109,9 +109,3 @@ Wenn alle Linien Neunen sind, so kommt das ganze Zeichen in Bewegung und verwand
 [^1]: Das Zeichen ist dem 4- Monat (Mai-Juni) zugeordnet, wenn die lichte Kraft auf ihrer Höhe steht, noch ehe die Sonnenwende den Rückgang des Jahres beginnt.
 [^2]: Vgl. Genesis Kap. z, I ff., wo auch die Entfaltung des Einzelwesen auf das Fallen des Regens zurückgeführt wird.
 [^3]: Das Schöpferische bewirkt Anfang und Zeugung aller Wesen. Man kann es daher bezeichnen als Himmel. lichte Kraft, Vater, Herr. Es ist nun eine Frage, ob das Schöpferische im Chinesischen persönlich gedacht ist wie Zeus bei den Griechen. Die Antwort lautet, daß dieses Problem für das Chinesentum gar nicht das Wichtigste isr. Das Göttlich-Schöpferische ist sozusagen überpersönlich. Es macht sich nur fühlbar und bemerkbar durch seine übermächtige Aktivität. Wohl hat es sozusagen ein Äußeres, das ist der Himmel. Und der Himmel hat wie Das Lebende ein seelisches Selbstbewußtsein, das ist Gott (der höchste Herrscher). Allein ganz objektiv redet man von dem allen als dem Schöpferischen.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

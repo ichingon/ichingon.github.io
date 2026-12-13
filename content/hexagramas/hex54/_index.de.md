@@ -96,9 +96,3 @@ Wir sehen hier ein Mädchen vornehmer Abkunft, die in bescheidene Verhältnisse 
 > Nichts, das fördernd wäre.
 
 Beim Opfer für die Ahnen mußte die Frau die Früchte in einem Korb darbringen, der Mann persönlich das Opfertier schlachten. Hier werden die Formen nur oberflächlich erfüllt. Die Frau nimmt einen leeren Korb, der Mann sticht ein schon vorher geschlachtetes Schaf, nur eben um die Form zu wahren. Aber diese unfromme, frivole Gesinnung verheißt kein Glück für die Ehe.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

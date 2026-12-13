@@ -80,8 +80,3 @@ Si desde el exterior, por puro azar, sobreviene un mal inesperado que no tiene s
 > Nada es propicio.
 
 Cuando uno se encuentra en una situación donde ya no es el momento de avanzar, lo correcto es esperar de manera tranquila y sin intenciones ocultas. Si se actúa de forma irreflexiva para forzar el avance en contra del destino, no se logrará ningún éxito.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

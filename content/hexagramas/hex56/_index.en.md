@@ -82,9 +82,3 @@ Circumstances often arise that compel a person to seek a home abroad. If one und
 > Through carelessness, he loses his cow. Misfortune!
 
 The image of the bird whose nest burns down shows the loss of one's resting place. If the bird was careless and imprudent while building its nest, this misfortune can happen. The same applies to the wanderer. If he gives himself up to jest and laughter, forgetting that he is a wanderer, he will later have to weep and lament. For if a person carelessly loses his cow-that is, his modest adaptability-it leads to evil.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -73,9 +73,3 @@ A prince or anyone in a leading position must possess the wisdom to draw capable
 > Magnanimous approach. Good fortune. No blame.
 
 A sage who has overcome the world and is inwardly finished with life may occasionally find himself in a position to re-enter the worldly sphere and approach others. This brings great good fortune to the people to whom he turns his teaching and help. For the sage himself, this magnanimous self-humbling carries no blame.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

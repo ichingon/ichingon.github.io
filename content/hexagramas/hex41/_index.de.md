@@ -91,9 +91,3 @@ Wenn jemand vom Schicksal zum Glück bestimmt ist, so kommt es unweigerlich. All
 Es gibt Menschen, die Segen spenden für die ganze Welt. Jeder Kraftzuwachs, jede Mehrung, die ihnen zuteil wird, kommt allen Menschen zugute und bedeutet daher keine Minderung für die andern. Durch beharrliche und eifrige Arbeit hat man Erfolg und findet Gehilfen wie man sie braucht. Aber was man wirkt, ist nicht ein irgendwie begrenzter Privatvorteil, sondern es ist offen und für jedermann zugänglich.
 
 [^1]: * Vgl. das Scherflein der Witwe im Lukasevangelium.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

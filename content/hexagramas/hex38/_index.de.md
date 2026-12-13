@@ -92,9 +92,3 @@ Man findet einen treuen Menschen, den man in der allgemeinen Entfremdung zuerst 
 > Beim Hingehen fällt Regen, dann kommt Heil.
 
 Hier ist die Vereinsamung durch Mißverständnisse, nicht durch die äußeren Verhältnisse, sondern durch innere Zustande bedingt. Man verkennt seine besten Freunde, halt sie für unrein wie ein schmutziges Schwein und für gefährlich wie einen Wagen voll Teufel. Man setzt sich in Verteidigungsstellung. Aber schließlich erkennt man seinen Irrtum, legt den Bogen weg und merkt, daß der andere in bester Absicht zu enger Verbindung kommt. So löst sich die Spannung. Die Vereinigung löst den Gegensatz, wie der fallende Regen die Schwüle vor dem Gewitter ablöst. Alles geht gut, denn der Gegensatz schlägt gerade auf seiner Höhe in sein Gegenteil um.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

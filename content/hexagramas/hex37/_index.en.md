@@ -85,9 +85,3 @@ The order of the family rests ultimately on the character of the master of the h
 
 [^1]: Cf. "Let the woman learn betimes to serve according to her destiny."
 [^2]: Cf. "There is no fear in love."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

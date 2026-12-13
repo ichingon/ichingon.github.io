@@ -86,8 +86,3 @@ Este es un buen pozo que tiene en su fondo una fuente de agua viva. Un hombre qu
 > Es fidedigno. ¡Suprema Ventura!
 
 El pozo está ahí para todos. Ninguna prohibición impide a quienes lo extraen. Por muchos que vengan, encuentran lo que necesitan; pues el pozo es fidedigno. Tiene una fuente y no se agota; por eso es una gran ventura para todo el país. Así es el hombre verdaderamente grande, inagotablemente rico en bien interior. Cuantos más hombres extraen de él, mayor se hace su riqueza.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

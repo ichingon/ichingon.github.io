@@ -88,10 +88,3 @@ Wenn sich die Menschen von selbst um einen sammeln, so ist das, wenn es einem un
 > Klagen und Seufzen, Tränen in Strömen. Kein Makel.
 
 Es kann vorkommen, daß man sich wohl anschließen möchte, aber in seinen guten Absichten verkannt wird. Da ist man traurig und klagt. Aber das ist der rechte Weg. Denn dadurch kann es kommen, daß der andere zur Besinnung kommt und man den gesuchten und schmerzlich vermißten Anschluß doch noch findet.
-
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

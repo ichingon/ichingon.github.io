@@ -86,9 +86,3 @@ Konfuzius sagt darüber: »Gefahr entsteht, wo einer sich auf seinem Platz siche
 > Erst Stockung, dann Heil.
 
 Die Stockung dauert nicht ewig. Allerdings hört sie nicht von selber auf, sondern es bedarf des rechten Mannes, um ihr ein Ende zu bereiten. Das ist der Unterschied des Friedens und der Stockung. Der Friede bedarf dauernder Anstrengung, um festgehalten zu werden. Sich selbst überlassen, würde er sich in Stockung und Niedergang verwandeln. Die Niedergangszeit verwandelt sich nicht von selbst in Frieden und Blüte, sondern sie bedarf der Anstrengung, um beseitigt zu werden. Hierin ist die schöpferische Stellung des Menschen gekennzeichnet, die nötig ist, damit die Welt in Ordnung kommt.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

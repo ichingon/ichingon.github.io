@@ -88,9 +88,3 @@ Ein Mann an maßgebender Stelle, zu dem die andern aufblicken, muß dauernd zur 
 Während die vorige Linie einen Mann darstellt, der sich selbst betrachtet, ist hier an höchster Stelle alles Persönliche, aufs eigene Ich Bezogene, ausgeschaltet. Es ist hier ein Weiser gezeigt, der außerhalb des Weltgetriebes frei vom Ich die Gesetze des Lebens betrachtet und so als Höchstes erkennt, weil man frei von Makel wird.
 
 [^1]: Die Verschiedenheit in der Bewertung des Verhaltens von Mann und Frau ist nicht auf das alte China beschränkt, Das Bild, das Schiller in der "Glocke" von der Hausfrau zeichnet, bewegt sich vollkommen in diesen Kreise.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

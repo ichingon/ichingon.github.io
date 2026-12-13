@@ -84,11 +84,3 @@ The times are changing. The right man has arrived who can restore order. Therefo
 > First standstill, then good fortune.
 
 The standstill does not last forever. However, it does not end by itself; it requires the right man to put an end to it. This marks the difference between peace and standstill. Peace requires continuous effort to be maintained. Left to itself, it would turn into standstill and decline. A period of decline does not turn back into peace and prosperity on its own; it requires effort to be overcome. This highlights the creative role of man, which is necessary to bring order to the world.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)
-
-[^1]: Confucius says on this: "Danger arises when a man feels secure in his position. Ruin threatens when he seeks to preserve his existence. Confusion develops when he has everything in order. Therefore, when secure, the superior man does not forget danger; when surviving, he does not forget ruin; and when there is order, he does not forget confusion. In this way, he achieves personal security, and the realm is preserved."

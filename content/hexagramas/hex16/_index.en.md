@@ -94,9 +94,3 @@ Here, enthusiasm is obstructed. One finds oneself under continuous pressure, whi
 > that is no blame.
 
 Allowing oneself to be blinded by enthusiasm is harmful. However, even if this delusion is already an accomplished fact, if one can still change, one becomes free of blame. Sobriety following false enthusiasm is entirely possible and highly favorable.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-advanced-matrix/)

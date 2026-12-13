@@ -79,8 +79,3 @@ En tiempos de disolución y separación general, un gran pensamiento es el punto
 > Alejarse, mantenerse a distancia, salir de allí, es sin mácula.
 
 Disolver la sangre significa disolver lo que podría traer sangre y heridas, evitar el peligro. Pero aquí no se expresa el pensamiento de que uno solo evita las dificultades para sí mismo, sino que salva a los suyos, les ayuda a alejarse antes de que el peligro esté presente, a mantenerse alejados de un peligro ya existente y a encontrar la salida de un peligro que ya los ha alcanzado. De esta manera, uno hace lo correcto.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

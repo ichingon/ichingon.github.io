@@ -93,13 +93,3 @@ Everyone must have something to follow, something that serves as a guiding star.
 This refers to someone who has already left the turmoil of the world behind: a sublime sage. Yet a follower appears who understands him and will not let him go. Thus, the sage returns to the world once more to assist the follower in his work, creating an eternal bond.
 
 The analogy is drawn from the Zhou dynasty. This dynasty honored meritorious helpers by granting them a place in the ancestral temple of the ruling family on the Western Mountain. In this manner, such a man was integrated into the destiny of the royal house.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)
-
-[^1]: Cf. Goethe's famous lines:
-    > While it is day, let man be active;
-    > The night comes, when no man can work.

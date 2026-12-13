@@ -97,9 +97,3 @@ Unkraut wächst immer wieder nach und läßt sich schwer ausrotten. So bedarf de
 > Kein Ruf! Schließlich kommt Unheil.
 
 Der Sieg scheint errungen zu sein. Es ist nur noch ein Rest übrig von dem Bösen, dessen entschlossene Ausrottung an der Zeit ist. Es sieht alles ganz leicht aus. Aber gerade darin besteht die Gefahr. Wenn man nicht auf der Hut ist, gelingt es dem bösen, durch Verdeckung zu entkommen, en wenn es erst entgangen ist, so entsteht neues Unheil aus den übriggebliebenen Keimen; denn das Böse stirbt nicht leicht. Auch beim Bösen des eigenen Charakters muß man gründliche Arbeit tun. Wenn man nachlässigerweise etwas übriglassen wollte, so würde daraus neues Übel entstehen.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

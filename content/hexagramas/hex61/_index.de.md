@@ -88,9 +88,3 @@ Hier ist der Herr gezeichnet, der durch die Kraft seines Wesens alles zusammenh�
 > Beharrlichkeit bringt Unheil.
 
 Der Hahn ist zuverlässig. Er ruft, wenn es Morgen wird. Er kann aber nicht selbst zum Himmel fliegen. Er kräht nur. So soll durch bloße Worte Glaube erweckt werden. Das gelingt wohl gelegentlich. Aber wenn man es dauernd betreibt, so ist das vom Übel.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

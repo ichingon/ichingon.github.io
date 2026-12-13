@@ -79,9 +79,3 @@ Here we see the individual called to organize relief in times of distress. He mu
 > It is favorable to see the great man.
 
 This depicts someone who has already left the world and its turmoil behind. When a time of obstruction falls upon the world, it might seem easiest for him to simply leave everything behind and escape into isolation. However, this path is closed to him. He cannot seek personal salvation alone while abandoning the world to its distress. Instead, duty calls him back once more into the world's turmoil. His very experience and inner freedom enable him to accomplish something significant and mature that brings salvation. It is therefore favorable to see the great man, in cooperation with whom the work of rescue can be fulfilled.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -88,11 +88,3 @@ Die Gefahr entsteht daraus, daß man zu hoch hinaus will. Das Wasser in der Schl
 > Unheil !
 
 Ein Mensch, der in der äußersten Gefahr den rechten Weg verloren hat und unverbesserlich in seine Sünden verstrickt ist, hat keine Aussicht, aus der Gefahr herauszukommen. Er gleicht einem Verbrecher, der gefesselt hinter dornumhegten Kerkermauern sitzt.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)
-
-[^1]: Es wurde die gewöhnliche Übersetzung »zwei Reisschalen« auf Grund von chinesischen Kommentaren verbessert.

@@ -83,9 +83,3 @@ Here, the restraint of the impetuous forward drive is achieved indirectly. A boa
 > Success.
 
 The period of obstruction has passed. The energy accumulated over long containment breaks through, achieving immense success. This represents a sage who is honored by the ruler, and whose principles now prevail to shape the world.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

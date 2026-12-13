@@ -77,9 +77,3 @@ Hier ist die Zähmung des ungestüm Vorwättsdrängenden auf indirekte Weise err
 > Man erlangt den Himmelsweg. Gelingen.
 
 Die Zeit der Hemmung ist vorüber. Die lange durch Hemmung angesammelte Kraft bricht sich Bahn und hat großen Erfolg. Es ist ein Weiser, der vom Herrscher geehrt wird und dessen Grundsätze nun durchdringen und die Welt gestalten.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

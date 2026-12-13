@@ -86,9 +86,3 @@ While in "Work on What Has Been Spoiled" (No. 18) a completely new starting poin
 > Perseverance brings misfortune.
 
 One's insight is penetrating enough. One tracks the harmful influences down into their most secret corners. Yet, one no longer possesses the strength to combat them decisively. In this case, any attempt to penetrate into the personal domains of darkness only brings misfortune.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

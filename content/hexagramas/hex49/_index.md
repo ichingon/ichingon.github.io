@@ -82,10 +82,3 @@ La piel de un tigre, con sus nítidas franjas negras sobre fondo dorado, posee u
 > Permanecer en la perseverancia trae ventura.
 
 Una vez resueltas y consolidadas las grandes reformas estructurales, resta ejecutar las adaptaciones secundarias y los ajustes de detalle. Estas modificaciones menores se asemejan a las manchas de la piel de un leopardo, las cuales son nítidas pero de menor tamaño. Como consecuencia de este proceso, también en las clases populares se experimenta una transformación: el hombre común se adapta formalmente a la nueva reglamentación modificando su conducta exterior. Ciertamente, esta asimilación no es de carácter profundo, pero es algo que no se puede exigir de buenas a primeras. Es indispensable conformarse con lo que es prácticamente realizable. Intentar forzar la situación para lograr una pureza ideológica absoluta provocaría una agitación estéril y traería desdicha. El objetivo último de una gran revolución es establecer un estado de derecho claro y estable que devuelva la tranquilidad colectiva basándose en lo que es posible en ese momento histórico.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
-
-[^1]: Compárese entonces en el cuento de Goethe el triple anuncio: «Es ist an der Zeit» (Es la hora), antes de que ocurra la gran revolución.

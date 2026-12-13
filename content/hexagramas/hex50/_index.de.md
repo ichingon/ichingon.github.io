@@ -99,10 +99,3 @@ Es ist ein Mann an herrschender Stelle, der in seinem Wesen zugänglich und besc
 > Nichts, das nicht fördernd wäre.
 
 Beim vorigen Strich sind die Tragringe golden genannt, um ihre Stärke zu bezeichnen. Hier heißen sie von Nephrit. Der Nephrit zeichnet sich dadurch aus, daß er Härte mit einem milden Glanz vereinigt. Vom Standpunkt des Mannes aus, der für den Rat zugänglich ist, wirkt dieser Rat als starke Förderung. Hier ist der Rat bezeichnet vom Standpunkt des Weisen aus, der ihn erteilt. Er wird dabei milde und geläutert sein wie edler Nephrit. Auf diese Weise findet das Werk Wohlgefallen vor den Augen der Gottheit, die großes Heil spendet, und wird angenehm bei Menschen, weshalb alles gut geht.
-
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

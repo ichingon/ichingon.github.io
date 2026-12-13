@@ -83,9 +83,3 @@ Oft kommen Verhältnisse vor, die einen veranlassen, in der Fremde seine Heimat 
 > Er verliert die Kuh im Leichtsinn. Unheil !
 
 Das Bild des Vogels, dem sein Nest verbrennt, zeigt den Verlust des Ruheorts. Wenn der Vogel beim Bau seines Nestes leichtsinnig und unvorsichtig war, so kann ihm dieses Unglück begegnen. So auch dem Wanderer. Wenn er sich gehen läßt in Scherz und Lachen und nicht mehr daran denkt, daß er ein Wanderer ist, so wird er später zu weinen und zu klagen haben. Denn wenn man im Leichtsinn seine Kuh, d. i. seine bescheidene Anpassungsfähigkeit, verliert, so ist das vom Übel.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

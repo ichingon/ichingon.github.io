@@ -80,9 +80,3 @@ The situation is unambiguous. Inner detachment is an established fact. This give
 
 [^1]: A similar thought is expressed in this sign as in the words of Jesus: "Resist not evil" (Matt. 5:39).
 [^2]: A similar idea is suggested here as in Jacob's nocturnal struggle with the God of Peniel (Gen. 32): "I will not let thee go, except thou bless me."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

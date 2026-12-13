@@ -92,9 +92,3 @@ In gefährlicher Lage, namentlich solange man der Lage nicht gewachsen ist, ist 
 Hier ist die Vollendung der Bemühung zur Ruhe gegeben. Man ist ruhig nicht in kleinlich abgezirkelter Weise im einzelnen, sondern eine allgemeine Resignation im ganzen gibt Ruhe und Heil für alles Einzelne.
 
 [^1]: Vergl. Goethe: " Sehnsucht ins Ferne, Künftige zu beschwichtigen, Beschäftige dich hier und heut im Tüchtigen."
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

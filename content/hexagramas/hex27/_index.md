@@ -88,8 +88,3 @@ Uno es plenamente consciente de sus propias carencias. Debería velar por la nut
 > Es propicio cruzar las grandes aguas.
 
 Aquí se describe a un sabio de la más alta estofa, de quien emanan todas las influencias que proveen para la nutrición de los demás. Una posición de este calibre comporta una gravísima responsabilidad. Si el sabio se mantiene consciente de este peso, hallará la ventura y podrá emprender con absoluta confianza obras grandes y difíciles, como el cruce de las grandes aguas. Estas empresas aportarán una felicidad generalizada para él y para todos.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

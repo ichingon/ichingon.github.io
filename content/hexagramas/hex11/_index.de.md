@@ -97,9 +97,3 @@ Der Herrscher I ist Tang, der Vollender. Er hatte bestimmt, daß die kaiserliche
 Der schon in der Mitte des Zeichens angedeutete Wechsel ist eingetreten. Der Stadtwall sinkt wieder in den Graben zurück, aus dem er gekommen war. Das Verhängnis bricht herein. IN diesem Fall gilt es, sich dem Schicksal zu fügen und nicht durch gewaltsamen Widerstand das Schicksal aufhalten zu wollen. Das Einzige, was übrig bleibt, ist, im engsten Kreis sich zu wahren. Wollte man auf dem üblichen Weg beharrlich dem Übel widerstreben, so würde der Zusammenbruch nur schlimmer, und Beschämung wäre die Folge.
 
 [^1]: Denselben Gedanken hat Goethe ausgedrückt in den Versen: Dich im Unendlichen zu finden, Mußt unterscheiden und verbinden
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

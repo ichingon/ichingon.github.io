@@ -110,9 +110,3 @@ When all lines are nines, the entire hexagram comes into motion and changes into
 [^1]: The hexagram is assigned to the fourth month (May-June), when the light force is at its height, before the solstice begins the decline of the year.
 [^2]: Cf. Genesis Ch. 2, 1 ff., where the unfolding of individual beings is also attributed to the falling of rain.
 [^3]: The Creative brings about the beginning and generation of all beings. It can therefore be designated as Heaven, light force, father, lord. The question arises whether the Creative is conceived personally in Chinese, like Zeus among the Greeks. The answer is that this problem is not the most important for Chinese thought. The divinely creative is, so to speak, transpersonal. It makes itself felt and noticed solely through its supreme activity. It does, so to speak, have an outer aspect, which is heaven. And heaven, like all living things, possesses a spiritual self-consciousness, which is God (the Supreme Ruler). Yet quite objectively, all of this is spoken of as the Creative.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

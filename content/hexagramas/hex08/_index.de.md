@@ -96,9 +96,3 @@ Das Haupt ist der Anfang. Ohne einen rechten Anfang gibt es kein rechtes Ende. W
 
 
 [^1]: Vergleiche dazu das Distichon: "Immer strebe zum Ganzen, und kannst du seIber kein Ganzes werden, als dienendes Glied schließ an ein Ganzes dich an..
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

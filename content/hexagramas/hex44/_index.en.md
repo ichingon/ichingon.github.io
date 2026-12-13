@@ -86,9 +86,3 @@ The melon, like the fish, is a symbol of the dark principle. It is sweet but rot
 > Humiliation. No blame.
 
 When one has withdrawn from the world, the turmoil of the world often becomes unbearable. There are often people who, in noble pride, keep themselves distant from everything vulgar and abruptly reject it whenever it approaches them. Such people are criticized as proud and inaccessible, but since they are no longer bound to the world by duties of action, this is not serious. They know how to bear the dislike of the masses with composure.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

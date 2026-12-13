@@ -84,10 +84,3 @@ Todo ser humano debe tener algo a lo que seguir, que le sirva como estrella guí
 Se trata de una persona que ya ha dejado atrás, para sí misma, el ajetreo del mundo: un sabio sublime. Pero aparece un seguidor que lo comprende y no se aparta de él. Así, él vuelve una vez más al mundo y ayuda a aquel en su obra. Así surge una conexión de tipo eterno.
 
 El ejemplo está tomado de la dinastía Zhou. Esta dinastía honraba a los colaboradores meritorios dándoles un lugar en el templo ancestral de la familia gobernante en el Monte del Oeste. Así, tal hombre era incorporado al ámbito del destino de la casa gobernante.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
-
-[^1]: Compárese con el dicho de Goethe: "Todavía es de día, que se mueva el hombre; la noche entra, donde nadie puede trabajar".

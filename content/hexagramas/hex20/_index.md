@@ -89,7 +89,3 @@ Mientras que la línea anterior mostraba a un hombre examinándose a sí mismo, 
 ---
 
 [^1]: La diferencia en la valoración del comportamiento de hombre y mujer no se limita a la antigua China. La imagen que Schiller traza de la ama de casa en «La campana» se mueve completamente en este mismo círculo de ideas.
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

@@ -86,9 +86,3 @@ Befreiungszeiten bedürfen des inneren Entschlusses. Die Gemeinen sind nicht zu 
 Der Habicht auf hoher Mauer ist das Bild eines machtvollen Gemeinen an hoher Stelle, der die Befreiung hindert. Er widersteht der Einwirkung durch innere Einflüsse, da er in seiner Bosheit verhärtet ist. Er muß gewaltsam beseitigt werden; dazu bedarf es der entsprechenden Mittel.
 
 Kungtse sagt darüber: »Der Habicht ist der Zweck der Jagd. Pfeil und Bogen sind die Werkzeuge und Mittel. Der Schütze ist der Mensch, der die Mittel zum Zweck richtig gebrauchen muß. Der Edle birgt die Mittel in seiner Person. Er wartet die Zeit ab, und dann handelt er. Wie sollte da nicht alles gut gehen? Er handelt und ist frei. Darum braucht er nur auszugehen und erlegt die Beute. So steht es mit einem Menschen, der handelt, nachdem er die Mittel fertiggestellt hat.«
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

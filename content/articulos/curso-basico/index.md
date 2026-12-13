@@ -9,7 +9,7 @@ showDate: false
 showReadingTime: false
 showWordCount: false
 tags: ["Fundamentos del I Ching"]
-description: "¿Quieres aprender qué es el I Ching y cómo puedes utilizarlo para orientar decisiones importantes en tu vida? En este curso, que incluye material audiovisual en mi canal de Youtube, aprenderás cómo."
+description: "¿Quieres aprender qué es el I Ching y cómo puedes utilizarlo para orientar decisiones importantes en tu vida? En este curso, que incluye material audiovisual en mi canal de YouTube, aprenderás cómo."
 summary: "¿Quieres aprender qué es el I Ching y cómo puedes utilizarlo para orientar decisiones importantes en tu vida? En este curso, que incluye material audiovisual en mi canal de Youtube, aprenderás cómo."
 images: ["curso-basico.jpg"]
 math: false
@@ -116,8 +116,8 @@ Veremos cómo el I Ching es un autómata y un sistema binario que fascinó a Lei
 * Video: ¿Es el universo un software escrito en código "I Ching"? {{< youtube "Kcc7bbuM_Ms" >}}
 * Ensayo: "El idioma analítico de John Wilkins" - es un material complementario
     Borges, J. L. (1974). El idioma analítico de John Wilkins. En Obras completas (pp. 706-709). Emecé Editores.
-* Artículo: [El ABC del I Ching](https://elichingon.com/articulos/el-abc-del-i-ching/) - versión en mi página web sobre el video de arriba.
-* Artículo: [El I Ching y el universo que se computa a sí mismo](https://elichingon.com/articulos/el_i_ching_y_el_universo_que_se_computa_a_si_mismo/) - en las primeras secciones de este artículo se ofrece una explicación un poco más completa y detallada de los elementos constituyentes del "lenguaje del I Ching".
+* Artículo: [El ABC del I Ching]({{< relref "articulos/el-abc-del-i-ching/" >}}) - versión en mi página web sobre el video de arriba.
+* Artículo: [El I Ching y el universo que se computa a sí mismo]({{< relref "articulos/el_i_ching_y_el_universo_que_se_computa_a_si_mismo/" >}}) - en las primeras secciones de este artículo se ofrece una explicación un poco más completa y detallada de los elementos constituyentes del "lenguaje del I Ching".
 
 #### Auto-evaluación
 
@@ -130,7 +130,7 @@ Veremos cómo el I Ching es un autómata y un sistema binario que fascinó a Lei
     
     <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: A</strong><br /><br />Ambos coinciden en que todo se encuentra en un proceso de transformación continua, donde las cosas mutan y eventualmente se convierten en sus opuestos.</details>
 
-2. Al observar el símbolo del Taijitu (Yin y Yang), ¿qué nos enseña visualmente sobre la relación entre estas fuerzas opuestas?
+2. **Al observar el símbolo del Taijitu (Yin y Yang), ¿qué nos enseña visualmente sobre la relación entre estas fuerzas opuestas?**
     
     *  A) Que una fuerza debe destruir a la otra para que haya paz.
     *  B) Que son fuerzas completamente independientes y separadas.
@@ -154,7 +154,7 @@ Veremos cómo el I Ching es un autómata y un sistema binario que fascinó a Lei
 
 #### Objetivo de aprendizaje
 
-**Realizar** una tirada del I Ching - ya sea mediante las tres monedas, los tallos de milenrama o la captura de entropía cinestésica mediante mi app de consulta- y registrar e identificar una tirada del I Ching , utilizando la notación numérica de seis dígitos y la tabla de búsqueda para determinar el hexagrama resultante y el derivado.
+**Realizar** una tirada del I Ching - ya sea mediante las tres monedas, los tallos de milenrama o la captura de entropía cinestésica mediante mi app de consulta- y registrar e identificar una tirada del I Ching, utilizando la notación numérica de seis dígitos y la tabla de búsqueda para determinar el hexagrama resultante y el derivado.
 
 #### Contenido
 
@@ -308,14 +308,14 @@ Sin embargo, si decides recurrir a una Inteligencia Artificial para que te ayude
 * **El sesgo de la adulación:** Las IA comerciales suelen ser complacientes y zalameras; tienden a darte la razón y validar tus sesgos en lugar de mostrarte tus puntos ciegos (puedes leer más en mi artículo sobre [la complacencia de la IA]({{< relref "/articulos/crisis-complacencia-ia" >}})).
 * **Riesgos de privacidad:** Cuando envías una pregunta íntima a través de internet, esa información viaja por servidores externos y puede quedar registrada o utilizarse para entrenar futuros modelos (profundizo en este tema en mi artículo sobre [privacidad al consultar con IA]({{< relref "/articulos/privacidad" >}})).
 
-Si optas por el apoyo digital, mi [aplicación de consulta]({{< relref "consulta-iching" >}}) está diseñada específicamente para minimizar ambos riesgos - tanto en el resguardo de tu información como en la arquitectura hermenéutica que frena la complacencia algorítmica-, tal como explico en detalle en mi [documento técnico (whitepaper)]({{< relref "/articulos/i-chingon-whitepaper" >}}).
+Si optas por el apoyo digital, mi [aplicación de consulta]({{< relref "/consulta-iching" >}}) está diseñada específicamente para minimizar ambos riesgos - tanto en el resguardo de tu información como en la arquitectura hermenéutica que frena la complacencia algorítmica-, tal como explico en detalle en mi [documento técnico (whitepaper)]({{< relref "/articulos/i-chingon-whitepaper" >}}).
 
 ##### 2. El ritual y la actitud mental: La Montaña y la Mano Inocente
 
 Tener una buena pregunta es solo la mitad del camino; la otra mitad es tu estado interno al momento de consultar. A lo largo de varias consultas sobre el propio acto de preguntar, el I Ching dibuja una hoja de ruta clara a través de cuatro hexagramas:
 
 * **No importunes al oráculo (Hexagrama 4, La Necedad Juvenil):** Consultar dos o tres veces lo mismo para "probar" el sistema o hasta que salga la respuesta que tu ego quiere rompe el espejo. La claridad exige honestidad, no insistencia ansiosa.
-* **Acaya el ruido interno (Hexagrama 33, La Retirada):** La imagen es el cielo sobre la montaña. Retirarse no significa huir del mundo, sino tomar distancia del "hombre inferior" que habita en nosotros: el parloteo mental, la urgencia de soluciones mágicas y los prejuicios.
+* **Acalla el ruido interno (Hexagrama 33, La Retirada):** La imagen es el cielo sobre la montaña. Retirarse no significa huir del mundo, sino tomar distancia del "hombre inferior" que habita en nosotros: el parloteo mental, la urgencia de soluciones mágicas y los prejuicios.
 * **Vacía tu taza (Hexagrama 15, La Modestia):** Como en *El Monte Análogo* de René Daumal, la base de la sabiduría es accesible a todos, pero su cumbre solo se revela a quien asciende con la actitud correcta. La retirada voluntaria del ego desemboca en *La Modestia*: no falsa humildad, sino ecuanimidad y equilibrio para recibir la verdad sin pelear contra ella.
 * **Acércate con una "mano inocente" (Hexagrama 25, La Inocencia):** Ya sea que lances monedas de bronce o traces sobre una pantalla digital, la validez de la lectura depende de tu honestidad y espontaneidad. Inocencia no significa ingenuidad, sino actuar sin agendas ocultas ni intentos sutiles de manipular el resultado. Cuando intentas forzar el proceso, el resultado inevitable es el **Estancamiento (Hexagrama 12)**.
 
@@ -385,3 +385,13 @@ Todo ritual conlleva una **fricción necesaria**: la tecnología puede automatiz
     *  D) Significa que solo las personas sin conocimientos previos del I Ching pueden obtener lecturas válidas.
     
     <details><summary><strong>🔽 Haz clic aquí para ver la respuesta correcta</strong></summary><strong>Respuesta correcta: C</strong><br /><br />Inocencia no es ingenuidad, sino pureza de intención y atención plena en la pregunta sin esperar una respuesta preconcebida. Querer manipular la herramienta rompe el diálogo y conduce al Estancamiento (Hexagrama 12).</details>
+
+---
+
+## ¿Listo para tu primera consulta?
+
+Ya conoces el propósito del I Ching, su estructura binaria, cómo registrar una tirada y cómo formular preguntas abiertas sin sesgos. El siguiente paso es llevarlo a la práctica:
+
+* Si tienes monedas a mano, haz tu tirada en papel y busca el resultado en la [tabla de los 64 hexagramas]({{< relref "/hexagramas/tabla-hexagramas" >}}).
+* Si prefieres realizar la tirada en pantalla con **Captura de Entropía Cinestésica (KEG)** o introducir tu secuencia de 6 dígitos en modo manual para descargar un informe en PDF, entra directamente a la [aplicación de consulta del I Ching]({{< relref "/consulta-iching" >}}).
+* A medida que hagas tus tiradas y leas los textos de los hexagramas, te irás familiarizando poco a poco con el lenguaje del I Ching. Si además quieres una segunda perspectiva, puedes solicitar una interpretación por IA directamente desde mi [aplicación de consulta]({{< relref "/consulta-iching" >}}). Todos los días hay **10 cupos gratuitos** disponibles para este análisis con IA: ¡aprovéchalos!

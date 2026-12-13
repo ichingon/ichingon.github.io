@@ -88,8 +88,3 @@ La fidelidad conduce a una unión firme, porque descansa en la mutua complementa
 > Si el Noble insiste en actuar, viene la desventura.
 
 El éxito está ahí. El viento ha reunido la lluvia. Se ha alcanzado una posición firme. Esto ha llegado por la acumulación gradual de pequeños efectos que resultan de la veneración por un carácter superior. Un éxito así, acumulado pieza por pieza, requiere mucha cautela. Si uno se entregara a la ilusión de que puede apoyarse en él, sería peligroso. Lo femenino, lo débil que ha obtenido la victoria, no debe invocarlo jamás con obstinación. Eso traería peligro. La fuerza sombría en la luna es más fuerte cuando está casi llena. Si está como luna llena directamente frente al sol, su mengua es inevitable. En tales circunstancias, uno debe contentarse con lo alcanzado. Seguir adelante antes de que llegue el momento traería desventura.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

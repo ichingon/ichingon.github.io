@@ -74,9 +74,3 @@ Ein Fürst oder jemand in leitender Stellung soll die Weisheit besitzen, in sein
 > Großherzige Annäherung. Heil. Kein Makel.
 
 Ein Weiser, der die Welt überwunden hat und innerlich schon mit dem Leben fertig ist, kann unter Umständen in die Lage kommen, noch einmal ins Diesseits hereinzukommen und sich den andern Menschen anzunähern. Das ist für die andern Menschen, denen er seine Belehrung und Hilfe zuwendet, von großem Heil. Aber auch für ihn selbst ist diese großherzige Selbsterniedrigung kein Makel.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

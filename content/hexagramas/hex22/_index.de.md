@@ -85,9 +85,3 @@ Man zieht sich aus dem Verkehr mit den Menschen der Tiefe, die nur Pracht und Lu
 Hier auf der obersten Stufe wird aller Schmuck abgelegt. Die Form verdeckt nicht mehr den Gehalt, sondern läßt ihn zur vollen Geltung kommen. Die höchste Anmut besteht nicht in äußerer Verzierung des Materials, sondern in seiner schlichten, sachgemäßen Gestaltung.
 
 Die dunklen Linien sind im Begriff, nach oben zu steigen und auch den letzten festen und lichten Strich zu Fall zu bringen, indem sie ihn durch ihren Einfluß zersetzen. Das Gemeine, Dunkle bekämpft das Edle, Starke nicht direkt, sondern höhlt es durch unmerkliche Wirkung allmählich aus, so daß es schließlich zusammenbricht.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

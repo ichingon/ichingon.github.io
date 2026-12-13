@@ -80,8 +80,3 @@ La mujer debe seguir durante toda su vida a un hombre; el hombre, en cambio, deb
 > La inquietud como estado duradero trae infortunio.
 
 Hay personas que están en continuo movimiento apresurado, sin llegar interiormente al reposo. La inquietud no solo impide toda profundidad, sino que se convierte directamente en peligro cuando reina en un lugar decisivo.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

@@ -99,9 +99,3 @@ This describes a person in a ruling position who is accessible and modest by nat
 > Nothing that would not be furthering.
 
 In the preceding line, the carrying rings were called golden to emphasize their strength. Here they are described as being made of jade. Jade is characterized by its ability to combine hardness with a mild, gentle luster. From the standpoint of the leader who is open to counsel, this advice acts as a powerful aid. Here, the counsel is described from the standpoint of the sage who gives it. In doing so, it will be gentle and refined, like noble jade. In this way, the work finds favor in the eyes of the divine, which grants great good fortune, and becomes acceptable to people, causing everything to go well.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -124,8 +124,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.fea1753f3a1f151173c19e5d8bd74384c78bb25fab479be74a65c1c22ee6eab0baf12e559069623ad8f84a3de2335b22ff513747b4b10a586abab962b72f0524.css"
-    integrity="sha512-/qF1PzofFRFzwZ5di9dDhMeLsl&#43;rR5vnSmXBwi7m6rC68S5VkGliOtj4Sj3iM1si/1E3R7SxClhqurlity8FJA==">
+    href="/css/main.bundle.min.ba2df5bea309f2f9109b3fc0fe7f0146fb0fa58b03fecdd6e87e72d6683f287534ecf787e0f8b3ce15fcb03e1da40d6b6a8dc0b5b925cb9068d538676e63fe6c.css"
+    integrity="sha512-ui31vqMJ8vkQmz/A/n8BRvsPpYsD/s3W6H5y1mg/KHU07PeH4PizzhX8sD4dpA1rao3Atbkly5Bo1ThnbmP&#43;bA==">
 
   
   
@@ -414,7 +414,7 @@
                 </a>
               
                 <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
-                  Advanced Table (64 rows)
+                  King Wen Sequence (64)
                 </a>
               
             </div>
@@ -423,10 +423,31 @@
       
     
       
-        <a href="/en/articles/" class="text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400 ">
+        <div class="relative inline-block custom-menu-parent" id="menu-parent-1" style="padding-bottom: 10px; margin-bottom: -10px;">
+          <button class="flex items-center space-x-1 text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400" style="background: none; border: none; cursor: pointer;">
+            <span>Library</span>
+            <svg class="w-4 h-4 fill-current text-neutral-400" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+          </button>
           
-          Articles
-        </a>
+          <div id="menu-dropdown-1" class="rounded-md shadow-xl bg-neutral-100 dark:bg-neutral-800 custom-menu-dropdown" 
+               style="display: none; position: absolute; right: 0; top: 100%; z-index: 50; width: 200px; mt-1 border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);">
+            <div style="padding: 4px 0;">
+              
+                <a href="/en/articles/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Articles &amp; Essays
+                </a>
+              
+                <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Canonical I Ching Texts
+                </a>
+              
+                <a href="/en/articles/basic-iching-course/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Basic I Ching Course
+                </a>
+              
+            </div>
+          </div>
+        </div>
       
     
       
@@ -675,7 +696,7 @@
                 </a>
               
                 <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="custom-mobile-sublink">
-                  Advanced Table (64 rows)
+                  King Wen Sequence (64)
                 </a>
               
             </div>
@@ -683,10 +704,27 @@
         
       
         
-          <a href="/en/articles/" class="font-medium py-2 block custom-mobile-link ">
-            
-            Articles
-          </a>
+          <div class="flex flex-col space-y-1 custom-mobile-parent" id="mob-parent-1">
+            <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
+              <span>Library</span>
+              <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+            </button>
+            <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
+              
+                <a href="/en/articles/" class="custom-mobile-sublink">
+                  Articles &amp; Essays
+                </a>
+              
+                <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="custom-mobile-sublink">
+                  Canonical I Ching Texts
+                </a>
+              
+                <a href="/en/articles/basic-iching-course/" class="custom-mobile-sublink">
+                  Basic I Ching Course
+                </a>
+              
+            </div>
+          </div>
         
       
         
@@ -1093,7 +1131,7 @@
   
   <div class="width-patch"></div>
   <div
-    id="carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+    id="carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
     class="relative"
     style="container-type: inline-size;"
     data-twe-carousel-init
@@ -1107,7 +1145,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="0"
           data-twe-carousel-active aria-current="true"
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1116,7 +1154,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="1"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1125,7 +1163,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="2"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1134,7 +1172,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="3"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1143,7 +1181,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="4"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1152,7 +1190,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="5"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1161,7 +1199,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="6"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1170,7 +1208,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="7"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1179,7 +1217,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="8"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1188,7 +1226,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="9"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1197,7 +1235,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="10"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1206,7 +1244,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="11"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1215,7 +1253,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="12"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1224,7 +1262,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="13"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1233,7 +1271,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="14"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -1242,7 +1280,7 @@
       
         <button
           type="button"
-          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+          data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
           data-twe-slide-to="15"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2061,7 +2099,7 @@
       class="absolute top-0 left-0 z-2 flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+      data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
       data-twe-slide="prev">
       <span class="inline-block h-8 w-8">
         <svg
@@ -2084,7 +2122,7 @@
       class="absolute top-0 right-0 z-[1] flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797119649213579899"
+      data-twe-target="#carousel-94e21f99bef22e8a2fd68503daee1f10-1797196674694452808"
       data-twe-slide="next">
       <span class="inline-block h-8 w-8">
         <svg
@@ -2203,7 +2241,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
   
   <div class="width-patch"></div>
   <div
-    id="carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+    id="carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
     class="relative"
     style="container-type: inline-size;"
     data-twe-carousel-init
@@ -2217,7 +2255,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="0"
           data-twe-carousel-active aria-current="true"
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2226,7 +2264,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="1"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2235,7 +2273,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="2"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2244,7 +2282,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="3"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2253,7 +2291,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="4"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2262,7 +2300,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="5"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2271,7 +2309,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="6"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2280,7 +2318,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       
         <button
           type="button"
-          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+          data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
           data-twe-slide-to="7"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2699,7 +2737,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       class="absolute top-0 left-0 z-2 flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+      data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
       data-twe-slide="prev">
       <span class="inline-block h-8 w-8">
         <svg
@@ -2722,7 +2760,7 @@ I have a few more pieces to the puzzle. Here are seven additional pictures. Thre
       class="absolute top-0 right-0 z-[1] flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797119649217366732"
+      data-twe-target="#carousel-f39657d9e34ff64c2421054a5adb2e5b-1797196674699073566"
       data-twe-slide="next">
       <span class="inline-block h-8 w-8">
         <svg
@@ -2881,7 +2919,7 @@ I found another <a href="/en/articles/hexagram-1-why-el-ichingon-was-born/" >art
   
   <div class="width-patch"></div>
   <div
-    id="carousel-bd57e637dfb515fcedca531459865b32-1797119649219745568"
+    id="carousel-bd57e637dfb515fcedca531459865b32-1797196674701612817"
     class="relative"
     style="container-type: inline-size;"
     data-twe-carousel-init
@@ -2895,7 +2933,7 @@ I found another <a href="/en/articles/hexagram-1-why-el-ichingon-was-born/" >art
       
         <button
           type="button"
-          data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797119649219745568"
+          data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797196674701612817"
           data-twe-slide-to="0"
           data-twe-carousel-active aria-current="true"
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -2904,7 +2942,7 @@ I found another <a href="/en/articles/hexagram-1-why-el-ichingon-was-born/" >art
       
         <button
           type="button"
-          data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797119649219745568"
+          data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797196674701612817"
           data-twe-slide-to="1"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -3023,7 +3061,7 @@ I found another <a href="/en/articles/hexagram-1-why-el-ichingon-was-born/" >art
       class="absolute top-0 left-0 z-2 flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797119649219745568"
+      data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797196674701612817"
       data-twe-slide="prev">
       <span class="inline-block h-8 w-8">
         <svg
@@ -3046,7 +3084,7 @@ I found another <a href="/en/articles/hexagram-1-why-el-ichingon-was-born/" >art
       class="absolute top-0 right-0 z-[1] flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797119649219745568"
+      data-twe-target="#carousel-bd57e637dfb515fcedca531459865b32-1797196674701612817"
       data-twe-slide="next">
       <span class="inline-block h-8 w-8">
         <svg
@@ -3390,7 +3428,7 @@ The green silk tangzhuang woman is meant as an example of AI slop. These other o
   
   <div class="width-patch"></div>
   <div
-    id="carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797119649221610837"
+    id="carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797196674703475787"
     class="relative"
     style="container-type: inline-size;"
     data-twe-carousel-init
@@ -3404,7 +3442,7 @@ The green silk tangzhuang woman is meant as an example of AI slop. These other o
       
         <button
           type="button"
-          data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797119649221610837"
+          data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797196674703475787"
           data-twe-slide-to="0"
           data-twe-carousel-active aria-current="true"
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -3413,7 +3451,7 @@ The green silk tangzhuang woman is meant as an example of AI slop. These other o
       
         <button
           type="button"
-          data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797119649221610837"
+          data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797196674703475787"
           data-twe-slide-to="1"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -3532,7 +3570,7 @@ The green silk tangzhuang woman is meant as an example of AI slop. These other o
       class="absolute top-0 left-0 z-2 flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797119649221610837"
+      data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797196674703475787"
       data-twe-slide="prev">
       <span class="inline-block h-8 w-8">
         <svg
@@ -3555,7 +3593,7 @@ The green silk tangzhuang woman is meant as an example of AI slop. These other o
       class="absolute top-0 right-0 z-[1] flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797119649221610837"
+      data-twe-target="#carousel-c7299fde69bb2b09446a09b6b8ee90ac-1797196674703475787"
       data-twe-slide="next">
       <span class="inline-block h-8 w-8">
         <svg
@@ -3830,7 +3868,7 @@ I have more screen captures of that video. The new Dài Líng Nà is talking to 
   
   <div class="width-patch"></div>
   <div
-    id="carousel-b1ced14e1721d669ce973f798b5b1f46-1797119649223282218"
+    id="carousel-b1ced14e1721d669ce973f798b5b1f46-1797196674704659402"
     class="relative"
     style="container-type: inline-size;"
     data-twe-carousel-init
@@ -3844,7 +3882,7 @@ I have more screen captures of that video. The new Dài Líng Nà is talking to 
       
         <button
           type="button"
-          data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797119649223282218"
+          data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797196674704659402"
           data-twe-slide-to="0"
           data-twe-carousel-active aria-current="true"
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -3853,7 +3891,7 @@ I have more screen captures of that video. The new Dài Líng Nà is talking to 
       
         <button
           type="button"
-          data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797119649223282218"
+          data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797196674704659402"
           data-twe-slide-to="1"
           
           class="mx-[3px] box-content h-[3px] w-[30px] flex-initial cursor-pointer border-0 border-y-[10px] border-solid border-transparent bg-neutral bg-clip-padding p-0 -indent-[999px] opacity-50 transition-opacity duration-[600ms] ease-[cubic-bezier(0.25,0.1,0.25,1.0)] motion-reduce:transition-none"
@@ -3972,7 +4010,7 @@ I have more screen captures of that video. The new Dài Líng Nà is talking to 
       class="absolute top-0 left-0 z-2 flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797119649223282218"
+      data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797196674704659402"
       data-twe-slide="prev">
       <span class="inline-block h-8 w-8">
         <svg
@@ -3995,7 +4033,7 @@ I have more screen captures of that video. The new Dài Líng Nà is talking to 
       class="absolute top-0 right-0 z-[1] flex w-[15%] items-center justify-center border-0 bg-none p-0 text-center opacity-50 transition-opacity duration-150 ease-[cubic-bezier(0.25,0.1,0.25,1.0)] hover:no-underline hover:opacity-90 hover:outline-none focus:no-underline focus:opacity-90 focus:outline-none motion-reduce:transition-none"
       style="height: calc(100cqi * 9 / 16);"
       type="button"
-      data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797119649223282218"
+      data-twe-target="#carousel-b1ced14e1721d669ce973f798b5b1f46-1797196674704659402"
       data-twe-slide="next">
       <span class="inline-block h-8 w-8">
         <svg

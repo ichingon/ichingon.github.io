@@ -82,8 +82,3 @@ Mientras que en la “Tarea sobre lo dañado” (nº 18) se debe crear un punto 
 > La perseverancia trae Desventura.
 
 El conocimiento es suficientemente penetrante. Se rastrea a las influencias dañinas hasta los rincones más secretos. Pero ya no se tiene fuerza para combatirlas decisivamente. En este caso, todo intento de penetrar en los ámbitos personales de la oscuridad es solo perjudicial.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

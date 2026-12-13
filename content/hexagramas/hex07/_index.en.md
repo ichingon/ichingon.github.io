@@ -88,11 +88,3 @@ The game is in the field, meaning it has left its habitat in the forest and inva
 > Inferior people should not be employed.
 
 The war has ended in victory. With the triumph achieved, the king distributes fiefs and family estates among his loyal followers. However, it is crucial that inferior people are not allowed to attain power. If they have assisted, they may be compensated with money, but they must not be granted territories or sovereign rights, preventing any abuse of authority.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)
-
-[^1]: In ancient Chinese funeral customs and ancestral sacrifices, it was customary for a young boy from the family to represent the deceased. He sat in the place of the corpse and was honored in their stead. From this, the explanation infers that a "corpse-boy" sits in the wagon, meaning that authority does not originate from the designated commander but is instead usurped by others.

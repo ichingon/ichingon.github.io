@@ -89,9 +89,3 @@ This describes someone who deeply cares for the well-being of the people but is 
 > good fortune ensues.
 
 One is restricted by bonds that could actually be broken with ease. The oppression is nearing its end. Yet, the person remains hesitant, still influenced by the old state of mind, fearing that any action will bring regret. But as soon as they grasp the true situation, change their mental attitude, and form a firm resolve, they will successfully master the adversity.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

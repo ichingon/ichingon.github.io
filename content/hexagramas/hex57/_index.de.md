@@ -86,9 +86,3 @@ Während bei der "Arbeit am Verdorbenen" (Nr. 18) ein ganz neuer Ausgangspunkt g
 > Beharrlichkeit bringt Unheil.
 
 Die Erkenntnis ist eindringlich genug. Man dringt den schädlichen Einflüssen bis in die geheimsten Winkel nach. Aber man hat keine Kraft mehr, sie entscheidend zu bekämpfen. In diesem Fall ist jeder Versuch, in die persönlichen Gebiete der Finsternis einzudringen, nur vom Übel.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

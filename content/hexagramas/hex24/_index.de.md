@@ -85,9 +85,3 @@ Wenn die Zeit zur Umkehr da ist, dann soll man sich nicht hinter kleinliche Ausr
 > Zehn Jahre lang ist man nicht mehr imstande anzugreifen.
 
 Wenn man die rechte Zeit zur Umkehr versäumt, so kommt man ins Unheil. Das Unglück ist innerlich begründet durch die falsche Stellung zum Weltzusammenhang. Äußeres Unglück ist die Folge dieser falschen Stellung. Es ist die Verstockung und ihr Gericht, das gezeichnet wird.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -90,9 +90,3 @@ Das Warten ist vorüber: die Gefahr läßt sich nicht mehr abwenden. Man gerät 
 
 
 [^1]: In "Hermann und Dorotbea« ist diese Wahrheit so ausgedrückt: »Denn die Wünsche verhüllen uns selbst das Gewünschte; die Gaben kommen von oben herab in ihren eignen Gestalten"
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

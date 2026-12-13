@@ -97,9 +97,3 @@ Through such modesty, one finds the right man and is able to complete the extrao
 > This means disaster and injury.
 
 If one shoots past the mark, one cannot hit it. If the bird does not want to return to its nest but flies higher and higher, it eventually falls into the hunter's net. Anyone who, in extraordinary times, does not know how to stop in small things but restlessly presses on, invites misfortune from both gods and men because he distances himself from the natural order.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

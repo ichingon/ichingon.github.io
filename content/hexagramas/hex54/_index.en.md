@@ -94,9 +94,3 @@ We see here a maiden of noble birth who marries into modest circumstances and kn
 > Nothing that would be furthered.
 
 During ancestral sacrifices, the woman was required to present the fruits in a basket, while the man had to slaughter the sacrificial animal himself. Here, the rituals are fulfilled only superficially. The woman carries an empty basket, and the man stabs a sheep that has already been slaughtered, merely to keep up appearances. This irreverent, frivolous attitude promises no happiness for the marriage.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -266,3 +266,13 @@ footer a[href*="trustpilot.com"] {
     font-size: 0 !important; /* Desaparece el texto "Trustpilot" */
     color: transparent !important;
 }
+
+/* tamaño/fuente especial para los simbolos de los hexagramas en la tabla2 */
+
+.tabla-iching-avanzada .hex-symbol {
+  font-size: 2.2rem;
+  line-height: 1.1;
+  display: inline-block;
+  margin-top: 0.15rem;
+  font-weight: normal;
+}

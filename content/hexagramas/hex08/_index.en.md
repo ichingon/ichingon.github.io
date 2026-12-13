@@ -96,9 +96,3 @@ The head signifies the beginning. Without a proper beginning, there can be no pr
 
 
 [^1]: Compare the classic couplet: "Always strive for the whole, and if you cannot become a whole yourself, join yourself to a whole as a serving member."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

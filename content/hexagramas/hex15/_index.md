@@ -98,7 +98,3 @@ A quien va en serio con su modestia, debe cuidar de que se muestre en la realida
 [^1]: En este signo se observa una serie de paralelismos con la enseñanza profética y cristiana de la Biblia, por ejemplo: "Quien a sí mismo se enaltece, será humillado; quien a sí mismo se humilla, será enaltecido". "Todos los valles serán elevados, y todas las montañas y colinas serán humilladas; y lo desigual será igualado, y lo escabroso será allanado" (Isaías 40,4). "Dios resiste a los soberbios, pero a los humildes da su gracia". También el juicio mundial en la religión persa muestra rasgos similares. Y respecto a la última cita, habría que mencionar la concepción griega de la envidia de los dioses.
 
 [^2]: Existen pocos signos en el Libro de las Transformaciones en los que todas las líneas sean solo favorables, como en el signo de la Modestia. De ello se desprende cuán alto valora la sabiduría china esta virtud.
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

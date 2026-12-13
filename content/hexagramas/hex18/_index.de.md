@@ -84,9 +84,3 @@ Man sieht sich einem durch die Vernachlässigung früherer Zeiten entstandenen V
 Nicht jeder Mensch ist verpflichtet, sich in die Weltgeschäfte zu mischen. Es gibt auch solche, die innerlich schon so weit entwickelt sind, daß sie die Berechtigung haben, der Welt ihren Lauf zu lassen, ohne sich ins politische Leben reformierend einzumischen. Aber damit ist nicht gemeint, daß sie tatenlos oder bloß kritisch sich verhalten dürften. Nur die Arbeit an den höheren Zielen der Menschheit in der eigenen Person gibt die Berechtigung zu solcher Zurückgezogenheit. Denn wenn der Weise sich auch dem Tagesgetriebe fernhält, so schafft er doch unvergleichliche Menschheitswerte für die Zukunft.[^1]
 
 [^1]: In Europa ist die Stellung Goethes nach den Napoleonischen Kriegen ein Beispiel dieses Handelns.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

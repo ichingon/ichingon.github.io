@@ -87,9 +87,3 @@ True kindness does not calculate or question worthiness and gratitude; it flows 
 The meaning of the situation is that those above should increase those below through self-denial. By neglecting this duty and helping no one, you cut yourself off from the supportive influence of others and soon find yourself isolated. This invites attacks. A mindset that does not remain in harmony with the demands of the time will inevitably bring misfortune.
 
 Confucius says regarding this line: "The superior person brings peace to his person before moving; he composes his mind before speaking; he secures his relationships before asking for something. By putting these three matters in order, the superior person is in complete safety. If one is abrupt in his movements, people will not cooperate. If one is agitated in his words, they find no echo among the people. If one asks for something without prior relationships, people will not give it. If no one stands with him, those who cause harm will approach."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

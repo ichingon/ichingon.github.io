@@ -78,9 +78,3 @@ Eine dürre Pappel, die Blüten treibt, erschöpft dadurch ihre Kräfte und komm
 > Es geht über den Scheitel. Unheil. Kein Makel.
 
 Hier ist die Lage gezeichnet, daß das Außerordentliche aufs höchste gestiegen ist. Man ist mutig und will unter allen Umständen seine Aufgabe bewältigen. Dadurch kommt man in Gefahr. Das Wasser geht über einen weg. Das ist das Unheil. Aber das Leben zu lassen um der Durchsetzung des Guten und Rechten willen, das gibt keinen Makel. Es gibt Wichtigeres als das Leben.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

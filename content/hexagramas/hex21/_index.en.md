@@ -89,9 +89,3 @@ In contrast to the lowest line, this refers to an incorrigible person. He wears 
     "The inferior man is not ashamed of unkindness and does not shrink from injustice. If he sees no advantage, he does not move. If he is not intimidated, he does not reform. Yet, if he is corrected in small matters, he takes care in great ones. This is a piece of good fortune for the lesser man."
     Regarding "Nine at the top," Confucius remarks:
     "If good does not accumulate, it is not enough to make a man famous. If evil does not accumulate, it is not strong enough to destroy a man. Therefore, the inferior man thinks that small good deeds have no value and neglects them. He thinks that small sins do no harm and does not give them up. Thus his sins accumulate until they can no longer be concealed, and his guilt becomes so great that it can no longer be absolved."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

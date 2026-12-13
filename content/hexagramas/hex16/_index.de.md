@@ -98,9 +98,3 @@ Die Begeisterung wird hier verhindert. Man befindet sich unter dauerndem Druck, 
 > kommt, so ist das kein Makel.
 
 Wenn man sich von der Begeisterung verblenden läßt, so ist das von Übel. Aber wenn diese Verblendung auch schon vollendete Tatsache ist und man kann sich noch ändern, so wird man frei von Makel. Ernüchterung aus falscher Begeisterung ist sehr wohl möglich und ist sehr günstig.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

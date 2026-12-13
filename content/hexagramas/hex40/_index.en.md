@@ -86,9 +86,3 @@ Times of deliverance require inner resolve. Inferior people cannot be removed by
 The hawk on a high wall is the image of a powerful, inferior person in a high position who obstructs deliverance. He resists inner influences because he is hardened in his wickedness. He must be removed by force, which requires the appropriate means.
 
 Confucius says about this: "The hawk is the object of the hunt. Bow and arrow are the tools and means. The marksman is the man who must use the means properly to achieve the purpose. The superior man hides the means within his person. He awaits the right time and then acts. How could everything fail to go well? He acts and is free. Therefore, he only needs to go forth and he captures the prey. This is how it stands with a man who acts after preparing the means."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

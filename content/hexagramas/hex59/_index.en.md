@@ -83,9 +83,3 @@ In times of general dissolution and separation, a great idea serves as the focal
 > Departing, keeping at a distance, going out is without blame.
 
 Dissolving one's blood means dispersing whatever might lead to bloodshed and wounds, thereby avoiding danger. This does not imply that a person merely evades difficulties for their own sake. Rather, it means saving one's people - helping them depart before danger strikes, keeping them at a distance from an existing peril, and finding a way out of a crisis that has already engulfed them. In this manner, one does what is right.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

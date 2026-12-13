@@ -80,9 +80,3 @@ When making steady progress, it is crucial not to become intoxicated by success.
 Anyone who blindly presses upward is inwardly deluded. Such a person only knows how to advance, never how to retreat, eventually leading to total exhaustion. In such a situation, it is critical to remain mindfully aware that one must stay conscientious and consistent. Only through this awareness does one break free from the blind impulse that always leads to misfortune.
 
 [^1]: Cf.: "The occupation that never tires, / Which creates slowly, yet never destroys, / Which adds but grain of sand by grain of sand / To the vast structure of eternity, / Yet cancels minutes, days, and years / From the great debt of time."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

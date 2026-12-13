@@ -92,9 +92,3 @@ This does not describe a single shock, but a repeated one that leaves no time to
 When inner shock reaches its peak, it robs a person of presence of mind and clarity of vision. In such a state of agitation, it is naturally impossible to act prudently. The right course of action is to keep still until composure and clarity return.
 
 However, one can only do this as long as they haven't caught the panic themselves, even if the disastrous effects of this excitement can already be observed in the surroundings. By withdrawing from action in time, one remains free from error and harm. Yet, companions in their state of excitement, who refuse to be warned, will certainly be dissatisfied. But one must not pay any attention to that.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

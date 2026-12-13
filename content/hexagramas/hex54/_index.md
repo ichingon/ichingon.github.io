@@ -95,8 +95,3 @@ Vemos aquí a una muchacha de noble linaje que se casa en condiciones modestas y
 > Nada que sea propicio.
 
 En el sacrificio a los antepasados la mujer debía ofrecer los frutos en una cesta, el hombre personalmente degollar la víctima del sacrificio. Aquí las formas se cumplen sólo superficialmente. La mujer toma una cesta vacía, el hombre degüella una oveja ya sacrificada previamente, solo para mantener la forma. Pero esta actitud irreverente y frívola no augura ninguna felicidad para el matrimonio.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

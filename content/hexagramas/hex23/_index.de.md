@@ -79,9 +79,3 @@ Hier in unmittelbarer Nähe des oberen starken und lichten Prinzips wandelt sich
 > Dem Gemeinen zersplittert sein Haus.
 
 Hier ist das Ende der Zersplitterung erreicht. Wenn sich das Unheil ausgetobt hat, kommen wieder bessere Zeiten. Der Same des Guten ist noch übrig. Gerade wenn die Frucht zur Erde fällt, wächst aus ihrem Samen aufs neue das Gute hervor. Der Edle kommt wieder zu Einfluß und Wirksamkeit. Er wird getragen von der öffentlichen Meinung wie auf einem Wagen. Am Gemeinen aber rächt sich seine Bosheit. Sein Haus zersplittert. Darin liegt ein Naturgesetz. Das Böse ist nicht nur dem Guten verderblich, sondern es vernichtet in seinen letzten Konsequenzen sich selbst; denn das Böse, das nur von der Verneinung lebt, kann aus sich selbst nicht bestehen. Auch der Gemeine fährt am besten, wenn er von einem Edlen in Zucht gehalten wird.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

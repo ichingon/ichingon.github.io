@@ -92,9 +92,3 @@ Es ist hier nicht nur eine einmalige Erschütterung, sondern eine wiederholte. d
 Die innere Erschütterung raubt einem die Besinnung und Klarheit des Blickes, wenn sie aufs höchste gestiegen ist. In einer solchen Erschütterung ist es natürlich nicht möglich, besonnen zu handeln. Da ist es das richtige, sich stillzuhalten, bis die Ruhe und Klarheit sich wiedergefunden hat.
 
 Dazu ist man aber nur imstande, solange man selbst noch nicht von der Aufregung angesteckt ist, während man an der Umgebung schon die unheilvollen Wirkungen einer solchen Erregung beobachten kann. Zieht man sich nun rechtzeitig von der Handlung zurück, so bleibt man frei von Fehlern und Schaden. Aber die Genossen in ihrer Erregung, die sich nicht mehr warnen lassen, werden sicher mit einem unzufrieden sein. Allein darauf darf man keine Rücksicht nehmen.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

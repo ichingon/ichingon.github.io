@@ -99,9 +99,3 @@ Hier ist das Leben abgeschlossen. Das Werk liegt vollendet da. Hoch erhebt sich 
 Und wenn ihre Federn herunterfallen, so können sie zum Schmuck bei den heiligen Tempeltanzpantomimen verwendet werden.
 
 So ist das Leben eines vollendeten Menschen ein helles Licht für die Menschen der Erde. die zu ihm als Vorbild aufsehen.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

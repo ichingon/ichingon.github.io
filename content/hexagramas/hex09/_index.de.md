@@ -81,9 +81,3 @@ Die Treue führt zu fester Bindung, weil sie auf gegenseitiger Ergänzung beruht
 > Macht der Edle fort, so kommt Unheil.
 
 Der Erfolg ist da. Der Wind hat den Regen zusammengetrieben. Ein fester Standpunkt ist erreicht. Das ist zustande gekommen durch allmähliche Zusammenhäufung kleiner Wirkungen, die sich aus der Verehrung für einen überlegenen Charakter ergeben. Ein solcher Stück für Stück zusammengetragener Erfolg bedarf aber sehr der Vorsicht. Wollte man sich nun der Einbildung hingeben, daß man auf ihn pochen könnte, so wäre das gefährlich. Das Weibliche, Schwache, das den Sieg erlangt hat, darf sich nie hartnäckig darauf berufen. Das brächte Gefahr. Die schattige Kraft im Mond ist am stärksten, wenn er beinahe voll ist. Steht er als Vollmond der Sonne direkt gegenüber, so ist seine Abnahme unvermeidlich. In solchen Verhältnissen muß man sich mit dem Erreichten begnügen. Weiterschreiten, ehe die Zeit dazu gekommen ist, brächte Unheil.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

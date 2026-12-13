@@ -88,9 +88,3 @@ When people naturally gather around someone without that person seeking it out, 
 > Lamenting and sighing, floods of tears. No blame.
 
 It can happen that one genuinely wishes to join the community but their good intentions are misunderstood. This brings sadness and lamentation. Yet, this is the right path. For through this expression of grief, the other party may come to a point of self-reflection, allowing the seeker to finally achieve the connection they so painfully missed.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

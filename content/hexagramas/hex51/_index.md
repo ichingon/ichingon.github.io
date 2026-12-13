@@ -90,8 +90,3 @@ Aquí no se trata de una sacudida aislada, sino de una conmoción repetida que n
 La conmoción interna arrebata la presencia de ánimo y la claridad de la mirada cuando llega a su punto máximo. Bajo tal estado de agitación, resulta evidentemente imposible actuar con sensatez. Lo correcto en este caso es mantenerse tranquilo hasta recuperar la calma y el discernimiento.
 
 Sin embargo, uno solo es capaz de esto mientras no haya sido contagiado por la agitación, pudiendo observar los efectos funestos de dicha alteración en su entorno. Si uno se retira de la acción a tiempo, permanecerá libre de errores y daños. Aunque los compañeros, en medio de su excitación, se nieguen a escuchar advertencias y se muestren insatisfechos con esta retirada, pero no se debe prestar atención a eso.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

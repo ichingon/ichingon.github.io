@@ -92,9 +92,3 @@ Confucius says of this line:
 [^2]: One might think that Hexagram 8, Holding Together, is even more favorable, since there a strong ruler gathers five weak lines around him. Yet the judgment added here, "Supreme success," is much more favorable. This is because those held together by the strong ruler there are merely simple subjects, whereas here, all strong helpers stand by the side of the mild ruler.
 [^3]: The same principle regarding possession is expressed here as in the words: "Whosoever will save his life shall lose it: and whosoever will lose his life for my sake shall find it."
 [^4]: Another widely accepted translation would read: "He does not rely on his abundance. No blame." This would mean that one keeps free from blame by having as though one had not.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -84,9 +84,3 @@ Das Wild ist im Feld, d. h. es hat seinen Aufenthaltsort, den Wald, aufgegeben u
 > Gemeine Menschen soll man nicht benützen.
 
 Der Krieg ist siegreich beendet. Der Sieg ist gewonnen, der König verteilt unter seinen Getreuen Lehen und Familienbesitz. Dabei ist es aber wichtig, daß gemeine Menschen nicht zur Macht gelangen dürfen. Wenn sie mitgeholfen haben, so mag man sie mit Geld abfinden. Aber Landgebiete und Herrschaftsrechte darf man ihnen nicht verleihen, damit kein Mißbrauch vorkommt.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

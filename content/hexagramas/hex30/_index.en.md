@@ -80,9 +80,3 @@ Here is the peak of life. Without a warning, one would consume oneself like a fl
 > and capture the followers. No blame.
 
 The purpose of punishment is to establish discipline, not to mete out blind retribution. The goal is to cure the evil at its root. In governance, this means removing the ringleaders while sparing the followers. In self-cultivation, it means eradicating bad habits while tolerating harmless ones. Excessive asceticism, like overly harsh punishments, fails to achieve success.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

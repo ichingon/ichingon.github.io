@@ -81,9 +81,3 @@ Die Beschränkung muß in der richtigen Weise durchgeführt werden, um zu wirken
 > Reue schwindet.
 
 Wenn man zu streng ist in der Beschränkung, so halten es die Menschen nicht aus. Je konsequenter man in solcher S«enge ist, desto mehr ist es vom Übel; denn ein Rückschlag läßt sich auf die Dauer nicht vermeiden. So rächt sich auch der gequälte Körper, wenn man mit zu strenger Askese vorgehen will. Aber wenn diese rücksichtslose Strenge auch nicht etwas ist, das sich dauernd und regelmäßig anwenden ließe, so kann es doch Zeiten geben, da sie das einzige Mittel ist, sich vor Verschuldung und Reue zu wahren. Es sind das die Situationen, da Rücksichtslosigkeit gegen die eigene Person das einzige Mittel ist, die Seele zu retten, die sonst in Halbheit und Versuchung unterginge.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

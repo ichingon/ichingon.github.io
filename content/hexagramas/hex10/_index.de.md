@@ -82,9 +82,3 @@ Es handelt sich um den Herrn des ganzen Zeichens. Man sieht sich genötigt zu en
 > Ist alles vollkommen, so kommt erhabenes Heil.
 
 Das Werk ist zu Ende. Will man wissen, ob das Heil die Folge sein wird, so blicke man auf sein Auftreten zurück und auf die Folgen, die es gehabt. Sind die Wirkungen gut, so ist das Heil gewiß. Niemand kennt sich selbst. Nur aus den Folgen seines Tuns, aus den Früchten der Werke läßt sich ermessen, was man zu erwarten hat.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

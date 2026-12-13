@@ -85,9 +85,3 @@ Se trata del señor de todo el signo. Uno se ve obligado a un porte decidido. Pe
 > Si todo es perfecto, entonces viene una elevada ventura.
 
 La obra está terminada. Si se quiere saber si la ventura será la consecuencia, mírese hacia atrás sobre el propio porte y sobre las consecuencias que ha tenido. Si los efectos son buenos, la ventura es cierta. Nadie se conoce a sí mismo. Solo a partir de las consecuencias de sus actos, de los frutos de sus obras, se puede juzgar lo que uno debe esperar.
-
-
-## Enlaces de Consulta
-* [El texto original en Alemán](textoaleman/)
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

@@ -86,8 +86,3 @@ Antes de la consumación, en el límite de la nueva época, se está junto a los
 ## Observación
 
 Así como el signo "Después de la Consumación" representa la transición gradual desde la época de ascenso, pasando por la cima de la cultura, hasta el tiempo de estancamiento, así el signo "Antes de la Consumación" representa la transición desde el caos hacia el orden. Este signo se encuentra al final del Libro de las Mutaciones. Señala que en todo final yace un nuevo comienzo. Así da esperanza a los hombres. El Libro de las Mutaciones es un libro del futuro.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

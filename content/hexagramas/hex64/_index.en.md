@@ -85,9 +85,3 @@ The victory is won. The power of steadfastness has not been put to shame. Everyt
 Before completion, on the border of the new era, one is together with one's own in full mutual confidence, spending the time of waiting over wine. Since the new era is already directly at the door, this is no blame. One must only mind the right measure. If one pours wine over his own head in sheer high spirits, he loses the favorable position through intemperance.
 
 Note: Just as the hexagram "After Completion" represents the gradual transition from a time of ascent across the cultural peak to a period of stagnation, the hexagram "Before Completion" represents the transition from chaos to order. This sign stands at the end of the Book of Changes. It points out that within every end lies a new beginning. Thus, it gives hope to humanity. The Book of Changes is a book of the future.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

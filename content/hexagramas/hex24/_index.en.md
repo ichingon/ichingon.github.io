@@ -84,9 +84,3 @@ When the time for return arrives, one should not hide behind trivial excuses, bu
 > For ten years, one will be unable to attack.
 
 Missing the right moment for return leads to disaster. The internal misfortune is rooted in a misaligned position relative to the universal order, and external misfortune follows as a direct consequence of this structural error. This depicts absolute obstinacy and its inevitable judgment.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

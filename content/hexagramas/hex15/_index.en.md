@@ -88,9 +88,3 @@ Anyone who is truly earnest about their modesty must ensure that it manifests in
 
 [^1]: One notices in this hexagram a number of parallels to the prophetic and Christian teachings of the Bible, for example: "Whoever exalts himself will be humbled, and whoever humbles himself will be exalted." "Every valley shall be exalted, and every mountain and hill shall be made low; and the crooked shall be made straight, and the rough places plain." (Isa. 40:4) "God resists the proud, but gives grace to the humble." The Last Judgment in the Parsi religion also shows similar traits. Finally, regarding the last quoted proverb, the Greek concept of the envy of the gods should be mentioned.
 [^2]: There are few hexagrams in the Book of Changes where all lines are exclusively favorable, as is the case with the hexagram of Modesty. This demonstrates how highly Chinese wisdom values this virtue.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

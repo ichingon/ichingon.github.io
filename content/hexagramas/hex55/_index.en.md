@@ -85,9 +85,3 @@ The ruling man is modest and therefore receptive to the counsel of capable peopl
 > For three years he sees nothing. Misfortune!
 
 This line depicts a man who, through arrogance and self-will, achieves the exact opposite of what he desires. He seeks luxury and splendor for his dwelling, and insists on being absolute master in his own house. By doing so, he alienates his family, leaving him completely isolated in the end.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -76,8 +76,3 @@ En este punto, la domesticación del que avanza impetuosamente se logra de maner
 > Se alcanza el camino del cielo. Éxito.
 
 El tiempo de la obstrucción ha quedado atrás. La fuerza acumulada pacientemente durante la retención se abre paso con un éxito clamoroso. Se trata de un sabio honrado por el gobernante, cuyos principios finalmente se imponen y transforman el mundo.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

@@ -77,8 +77,3 @@ Los tiempos de liberación exigen una firme resolución interna. A los hombres v
 El halcón sobre el alto muro es la imagen de un hombre vulgar poderoso en un puesto elevado, que impide la liberación. Resiste a la influencia mediante influjos internos, pues está endurecido en su maldad. Debe ser eliminado por la fuerza; para ello se requieren los medios apropiados.
 
 Confucio dice al respecto: «El halcón es el objetivo de la cacería; el arco y la flecha son las herramientas y los medios; el tirador es el hombre que debe usar correctamente los medios para alcanzar el fin. El Noble guarda los medios en su persona. Aguarda el momento, y entonces actúa. ¿Cómo podría no salir todo bien? Actúa y es libre. Por eso solo necesita salir y derriba la presa. Así está el hombre que actúa después de haber preparado los medios».
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

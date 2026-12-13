@@ -101,7 +101,3 @@ Es gibt Menschen, denen werden die Anfangsschwierigkeiten zu schwer. Sie bleiben
     > War nicht der Räuber da, Der Freier käme ja.
     > Das Mädchen ist treu, verspricht nicht.
     > Zehn Jahre, dann verspricht sie sich.
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

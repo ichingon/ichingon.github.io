@@ -78,9 +78,3 @@ If an unexpected evil comes from without by chance, one that is not rooted in on
 > Nothing furthers.
 
 When one is in a situation where progress is no longer timely, the rule is to wait quietly and without ulterior motives. If one acts thoughtlessly to force one's way against fate, success will not be achieved.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

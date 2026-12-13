@@ -99,7 +99,3 @@ Some people find the initial difficulties too overwhelming. They get stuck and c
     > Were the robber not there, the wooer would surely come.
     > The maiden is faithful, she does not pledge herself.
     > Ten years, then she pledges herself.
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

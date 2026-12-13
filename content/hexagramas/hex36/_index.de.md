@@ -85,9 +85,3 @@ Hieraus ergibt sich die Lehre für diejenigen, die in Zeiten der Finsternis ihre
 > dann stürzte er in die Tiefen der Erde hinunter.
 
 Hier ist der Höhepunkt der Finsternis erreicht. Die finstere Macht war erst so hoch gestellt, daß sie alle Guten und Lichten verletzen konnte. Zum Schluß jedoch geht sie an ihrer eigenen Finsternis zugrunde, denn das Böse muß in dem Augenblick stürzen, da es das Gute vollkommen überwunden und damit die Kraft aufgezehrt hat, der es bisher seinen Bestand verdankte.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

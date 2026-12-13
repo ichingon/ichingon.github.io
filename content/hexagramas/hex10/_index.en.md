@@ -82,9 +82,3 @@ This refers to the ruler of the entire hexagram. One finds oneself compelled to 
 > If everything is complete, supreme good fortune comes.
 
 The work is completed. If one wishes to know whether good fortune will follow, one must look back at their past conduct and its consequences. If the effects are good, good fortune is certain. No one truly knows themselves completely; it is only by looking at the consequences of one's actions and the fruits of one's labor that one can gauge what to expect.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

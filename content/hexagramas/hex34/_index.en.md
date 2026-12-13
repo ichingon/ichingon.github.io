@@ -92,9 +92,3 @@ By venturing too far ahead, one reaches a deadlock where it is impossible to mov
     > Wings start to grow,
     > The bolt yields at last
     > To the eternal hall.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

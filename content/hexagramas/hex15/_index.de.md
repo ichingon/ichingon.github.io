@@ -92,9 +92,3 @@ Wem es wirklich mit seiner Bescheidenheit Ernst ist, der muß sorgen, daß sie i
     "Gott widerstrebt den Hoffärtigen, aber den Demütigen gibt er Gnade."
     Auch das Weltgericht in der parsischen Religion zeigt ähnliche Züge. Und zum letzt zitierten Spruch wäre die griechische Auffassung vom Neid der Götter zu erwähnen.
 [^2]: Es gibt wenige Zeichen im Buch der Wandlungen, denen alle Linien nur günstig sind. wie bei den, Zeichen Bescheidenheit. Daraus geht hervor, wie hoch die chinesische Weisheit diese Tugend wertet.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

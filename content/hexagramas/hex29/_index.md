@@ -94,10 +94,3 @@ El peligro brota cuando se pretende subir demasiado alto. El agua en la garganta
 > ¡Infortunio!
 
 Un hombre que, en el extremo del peligro, ha extraviado el camino correcto y se encuentra enredado de forma incurable en sus propios errores, carece de toda perspectiva de salir de la adversidad. Se asemeja a un criminal que yace encadenado tras los muros espinosos de una prisión.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
-
-[^1]: Se ha corregido la traducción habitual »dos tazones de arroz« basándose en comentarios chinos.

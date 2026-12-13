@@ -84,8 +84,3 @@ Aquí está la cima de la vida. Sin advertencia, uno se consumiría en esta posi
 > Sin error.
 
 El propósito del castigo es crear disciplina, no hacer justicia ciegamente. Se trata de curar el mal en la raíz. En la vida del Estado, se trata de eliminar a los cabecillas, pero perdonar a los seguidores. En la autoformación, se trata de erradicar las malas costumbres, pero tolerar las costumbres inofensivas. Pues un ascetismo demasiado estricto, al igual que una justicia demasiado severa, no conduce a ningún éxito.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

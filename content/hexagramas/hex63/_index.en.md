@@ -81,9 +81,3 @@ Religious attitudes are also influenced by the spiritual atmosphere of times aft
 > He gets his head in the water. Danger.
 
 A final warning is added here at the conclusion. After crossing a body of water, one can only get their head wet by turning back toward the water carelessly. As long as one moves forward without looking back, this danger is avoided. However, there is a tempting urge to stop and look back at the overcome danger. Such vain self-contemplation brings no luck. It leads directly into danger, and if one does not resolve to move forward relentlessly, they will fall victim to it.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

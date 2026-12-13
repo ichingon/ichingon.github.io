@@ -88,9 +88,3 @@ A man in a leading position, to whom others look up, must be constantly ready fo
 While the preceding line represents a man examining himself, here at the highest position, all personal, ego-driven references are eliminated. A sage is shown here who stands outside the turmoil of the world, free from the self, contemplating the laws of life. This is recognized as the supreme achievement, as it renders one entirely free from blame.
 
 [^1]: This difference in evaluating the behavior of men and women is not restricted to ancient China. The description of the housewife that Friedrich Schiller paints in his poem "Das Lied von der Glocke" ("The Song of the Bell") corresponds entirely to this sphere of ideas.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

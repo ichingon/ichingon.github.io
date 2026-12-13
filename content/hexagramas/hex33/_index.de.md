@@ -80,9 +80,3 @@ Die Lage ist unzweideutig. Die innere Loslösung ist eine feststehende Tatsache.
 
 [^1]: Es ist ein ähnlicher Gedanke in dem Zeichen ausgedrückt wie in dem Wort Jesu: " Ihr sollt nicht widerstreben dem Übel" (Math, 5, 39)
 [^2]: * Es ist ein Ähnlicher Gedanke angedeutet wie in dem nächtlichen Kampf Jakobs mit dem Gott von Pniel I. Mos. 32: " Ich lasse Dich nicht, du segnest mich denn"
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -89,8 +89,3 @@ En tales épocas es imperativo buscar ayudantes con quienes consumar la obra. A 
 > Esto significa desgracia y daño.
 
 Quien dispara más allá del blanco no logrará dar en él. Si el ave se niega a regresar a su nido y se empeña en subir cada vez más alto, terminará por caer en las redes del cazador. Aquel que en tiempos excepcionales no sabe detenerse en lo pequeño, sino que avanza inquieto y sin frenos hacia metas desmedidas, se acarrea la desgracia tanto de los dioses como de los hombres, pues se ha apartado del orden natural de las cosas.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

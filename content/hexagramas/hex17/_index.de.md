@@ -87,13 +87,3 @@ Jeder Mensch muß etwas haben, dem er nachfolgt, das ihm als Leitstern dient. We
 Es handelt sich um einen Menschen, der das Getriebe der Welt für seine Person schon hinter sich hat, einen erhabenen Weisen. Aber es findet sich ein Nachfolger, der ihn versteht und nicht von ihm läßt. So kommt er noch einmal in die Welt zurück und hilft jenem bei seinem Werk. So entsteht eine Verbindung ewiger Art.
 
 Das Gleichnis ist gewählt von der Dschoudynastie. Diese Dynastie ehrte verdiente Gehilfen dadurch, daß sie einen Platz bekamen im Ahnentempel der Herrscherfamilie auf dem Westberg. Dadurch wurde ein solcher Mann in den Schicksalsbereich des Herrscherhauses aufgenommen.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)
-
-[^1]: Vgl. den Spruch von Goethe:
-    > Noch ist es Tag, da rühre sich der Mann
-    > Die Nacht tritt ein, wo niemand wirken kann.

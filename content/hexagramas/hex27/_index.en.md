@@ -86,9 +86,3 @@ A person is conscious of a deficiency. They ought to provide nourishment for the
 > It is advantageous to cross the great water.
 
 This represents a sage of the highest order, the source of all influences that provide nourishment for others. Such a position carries heavy responsibility. If they remain deeply aware of this burden, they attain good fortune and can confidently undertake great and difficult tasks, such as crossing the great water. These actions bring widespread happiness for them and for everyone.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

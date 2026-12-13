@@ -88,9 +88,3 @@ This describes the ruler who holds everything together through the power of his 
 > Perseverance brings misfortune.
 
 The rooster is reliable. It crows when morning approaches. However, it cannot fly to heaven itself; it only crows. Similarly, one may attempt to arouse faith through empty words alone. This may succeed occasionally, but if pursued continuously, it leads to misfortune.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

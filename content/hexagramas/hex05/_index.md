@@ -93,7 +93,3 @@ Así sucede también en la vida pública: no se puede lograr todo de golpe. Cons
 La espera ha concluido: el peligro ya no se puede desviar. Se cae en el foso y es preciso resignarse ante lo inevitable. En ese instante todo parece haber sido en vano. No obstante, precisamente en medio de esta penuria se presenta un giro imprevisto. Desde el exterior, y sin intervención propia, ocurre una mediación de la cual uno al principio puede dudar respecto a su intención, ignorando si se avecina la salvación o la destrucción. En ese momento corresponde permanecer interiormente flexible. Lo correcto no es un encierro obstinado y esquivo, sino un recibimiento reverente del nuevo giro. Así se logra finalmente salir del peligro y todo marcha bien. También los giros afortunados se presentan a menudo bajo una apariencia que al principio nos resulta extraña.[^1]
 
 [^1]: En la obra *Hermann y Dorothea* de Goethe se expresa esta verdad con los siguientes versos: "Pues los deseos nos ocultan lo deseado; los dones vienen desde arriba en sus propias formas".
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

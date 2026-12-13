@@ -92,9 +92,3 @@ Wenn man sich zu weit vorwagt, so kommt man an einen toten Punkt, wo man weder v
     > Es wachsen Flügel,
     > Es hebt sich der Riegel
     > Zum ewigen Saal.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

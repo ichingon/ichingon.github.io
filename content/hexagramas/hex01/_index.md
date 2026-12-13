@@ -104,15 +104,8 @@ Si se quiere ascender tan alto que se pierde el contacto con los demás hombres,
 
 Cuando todas las líneas son Nueves, todo el Hexagrama entra en movimiento y se transforma en el Hexagrama Kun, Lo Receptivo, cuyo carácter es la entrega. La fuerza de Lo Creativo y la mansedumbre de Lo Receptivo se unen. La fuerza está indicada por la multitud de dragones; la mansedumbre, por la circunstancia de que sus cabezas están ocultas. Esto significa: la mansedumbre en el modo de actuar combinada con la fuerza de la decisión trae Ventura.
 
----
-
 [^1]: El Hexagrama está asignado al cuarto mes (mayo-junio), cuando la fuerza luminosa se encuentra en su apogeo, antes de que el solsticio comience el retroceso del año.
 
 [^2]: Compárese con Génesis cap. 2, 1 y ss., donde el desarrollo de los seres individuales también se atribuye a la caída de la lluvia.
 
 [^3]: Lo Creativo provoca el principio y la procreación de todos los seres. Por lo tanto, se le puede designar como Cielo, fuerza luminosa, Padre, Señor. Cabe preguntarse si Lo Creativo se concibe de manera personal en el pensamiento chino, como Zeus entre los griegos. La respuesta es que este problema no es en absoluto el más importante para el pensamiento chino. Lo Divino-Creativo es, por así decirlo, suprapersonal. Solo se hace sentir y notar a través de su actividad sobrepoderosa. Ciertamente tiene, por así decirlo, un exterior, que es el cielo. Y el cielo tiene, al igual que lo viviente, una autoconciencia anímica, que es Dios (el gobernante supremo). Sin embargo, de manera completamente objetiva, se habla de todo ello como de Lo Creativo.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

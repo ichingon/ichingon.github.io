@@ -80,8 +80,3 @@ A menudo surgen circunstancias que inducen a buscar la patria en el extranjero. 
 > Pierde su vaca por ligereza. Desdicha.
 
 La imagen del ave cuyo nido es devorado por el fuego muestra la pérdida del lugar de reposo. Si el pájaro fue imprudente y descuidado al construir su nido, puede sufrir esta desgracia. Así también al viajero. Si se abandona a bromas y risas y ya no piensa que es un viajero, más tarde tendrá que llorar y lamentarse. Pues si por ligereza se pierde la vaca, es decir, su modesta capacidad de adaptación, eso es algo malo.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

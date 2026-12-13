@@ -88,9 +88,3 @@ This depicts a situation where, in times of progress, one occupies a decisive po
 > Perseverance brings humiliation.
 
 Progressing with horns - meaning to proceed aggressively - should only be directed against the faults of one's own people during such times. One must remain fully aware that such an aggressive approach always carries risk. By maintaining this awareness, one avoids the errors that otherwise threaten, and one's intentions succeed. Conversely, a stubborn continuation of this overly aggressive attitude, particularly toward outsiders, will bring humiliation.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

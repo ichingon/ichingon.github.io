@@ -87,9 +87,3 @@ Wirkliche Güte rechnet und fragt nicht nach Würdigkeit und Dank, sondern sie w
 Der Sinn der Lage ist, daß die Oberen durch Verzicht die Unteren mehren sollen. Indem man diese Pflicht versäumt und niemand nützt, entzieht man sich auch dem fördernden Einfluß der andern und sieht sich bald vereinsamt. Dadurch zieht man sich Angriffe zu. Eine Gesinnung, die nicht dauernd im Einklang ist mit den Forderungen der Zeit, wird notwendig Unheil mit sich bringen.
 
 Konfuzius sagt über diese Linie: »Der Edle bringt seine Person in Ruhe, ehe er sich bewegt; er faßt sich in seinem Sinn, ehe er redet; er festigt seine Beziehungen, ehe er um etwas bittet. Indem der Edle diese drei Stücke in Ordnung bringt, ist er in völliger Sicherheit. Wenn man aber unvermittelt ist in seinen Bewegungen, so tun die Leute nicht mit. Wenn man aufgeregt ist in seinen Worten, so Enden sie keinen Widerhall bei den Leuten. Wenn man ohne vorherige Beziehungen etwas verlangt, so geben es einem die Leute nicht. Wenn niemand mit einem ist, so kommen die Schädiger herbei
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

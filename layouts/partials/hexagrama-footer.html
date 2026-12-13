@@ -1,0 +1,30 @@
+{{ $lang := .Site.Language.Lang }}
+<hr class="my-8" />
+
+<section class="hexagrama-footer">
+  {{ if eq $lang "es" }}
+    <h2>Enlaces de Consulta</h2>
+    <ul>
+      <li><a href='{{ relref . "/hexagramas/tabla-hexagramas" }}'>Tabla Básica de Hexagramas (8×8)</a></li>
+      <li><a href='{{ relref . "/hexagramas/tabla-hexagramas2" }}'>Los 64 Hexagramas (Secuencia del Rey Wen)</a></li>
+      <li><a href='{{ relref . "/articulos/curso-basico" }}'>Curso Básico y Práctico de I Ching (gratuito)</a></li>
+      <li><a href='{{ relref . "/consulta-iching" }}'>Realizar una consulta interactiva del I Ching</a></li>
+    </ul>
+  {{ else if eq $lang "en" }}
+    <h2>Reference Links</h2>
+    <ul>
+      <li><a href='{{ relref . "/hexagramas/tabla-hexagramas" }}'>Basic Hexagram Lookup Table (8×8)</a></li>
+      <li><a href='{{ relref . "/hexagramas/tabla-hexagramas2" }}'>The 64 Hexagrams (King Wen Sequence)</a></li>
+      <li><a href='{{ relref . "/articulos/curso-basico" }}'>Free Basic I Ching Course</a></li>
+      <li><a href='{{ relref . "/consulta-iching" }}'>Perform an interactive I Ching consultation</a></li>
+    </ul>
+  {{ else if eq $lang "de" }}
+    <h2>Referenzlinks</h2>
+    <ul>
+      <li><a href='{{ relref . "/hexagramas/tabla-hexagramas" }}'>Basistabelle der Hexagramme (8×8)</a></li>
+      <li><a href='{{ relref . "/hexagramas/tabla-hexagramas2" }}'>Die 64 Hexagramme (König-Wen-Folge)</a></li>
+      <li><a href='{{ relref . "/articulos/curso-basico" }}'>Kostenloser I-Ging-Grundkurs</a></li>
+      <li><a href='{{ relref . "/consulta-iching" }}'>Interaktive I-Ging-Befragung durchführen</a></li>
+    </ul>
+  {{ end }}
+</section>

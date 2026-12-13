@@ -86,9 +86,3 @@ Man ist sich eines Mangels bewußt. Man sollte für die Ernährung der Menschen 
 > Fördernd ist es, das große Wasser zu durchqueren.
 
 Es ist hier ein Weiser höchster Art, von dem alle Einflüsse ausgehen, die für die Ernährung der andern sorgen. Eine solche Stellung bringt schwere Verantwortung. Bleibt er sich deren bewußt, so hat er Heil und mag auch große und schwere Werke, wie das Durchqueren des großen Wassers, getrost unternehmen. Sie bringen allgemeines Glück für ihn und alle.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

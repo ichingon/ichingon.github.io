@@ -81,8 +81,3 @@ Un álamo marchito que llega a florecer agota con ello sus últimas energías, a
 > Infortunio. Sin error.
 
 Aquí se describe una situación donde lo extraordinario ha alcanzado su punto culminante. Uno se arma de valor y pretende resolver la tarea asignada bajo cualquier circunstancia, adentrándose así en el peligro absoluto. Las aguas sobrepasan la cabeza; ese es el infortunio. Sin embargo, entregar la vida por el triunfo de lo bueno y lo justo no deja mancha alguna sobre el carácter. Existen valores mucho más importantes que la mera supervivencia.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

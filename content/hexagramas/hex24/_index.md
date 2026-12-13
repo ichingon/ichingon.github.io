@@ -90,7 +90,3 @@ Cuando ha llegado el momento del retorno, entonces no hay que esconderse detrás
 Fracaso del retorno. Desventura. Desgracia desde fuera y desde dentro. Si así se hace marchar a los ejércitos, al final se sufrirá una gran derrota, de modo que será desventurado para el soberano del país. Por diez años no se estará en condiciones de atacar.
 
 Si se pierde el momento oportuno para el retorno, se cae en la desventura. La desgracia está fundada interiormente por la falsa relación con el contexto del mundo. La desgracia exterior es consecuencia de esta falsa relación. Es la obstinación y su juicio, el que queda señalado.
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

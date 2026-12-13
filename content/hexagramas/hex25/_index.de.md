@@ -80,9 +80,3 @@ Kommt von außen her, durch Zufall, ein unerwartetes übel, das nicht in der eig
 > Nichts ist fördernd.
 
 Wenn man in einer Lage ist, da kein Fortschritt mehr an der Zeit ist, da gilt es ruhig und ohne Hintergedanken zu warten. Wenn man unüberlegt handelt, um wider das Schicksal voranzukommen, so wird ein Erfolg nicht erreicht.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -89,8 +89,3 @@ Se trata de alguien que lleva en el corazón el bienestar de los hombres, pero s
 > y se pone en marcha, encuentra la ventura.
 
 El individuo se encuentra atado por ligaduras que en realidad son fáciles de romper. La opresión se aproxima a su término, pero él todavía se muestra vacilante. Se halla bajo la influencia del estado anterior y teme que cualquier movimiento le cause arrepentimiento. Sin embargo, tan pronto como recobre la lucidez, abandone esa actitud mental y adopte una resolución firme, logrará dominar la opresión por completo.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

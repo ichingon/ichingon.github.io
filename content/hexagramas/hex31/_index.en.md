@@ -84,9 +84,3 @@ The back of the neck is the least mobile part of the body. When influence manife
 > cheeks, and tongue.
 
 The most superficial way of trying to influence others is through mere chatter, without any reality backing the words. Such stimulation, produced solely by the movement of the vocal organs, inevitably remains insignificant. For this reason, nothing regarding good or bad fortune is added.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

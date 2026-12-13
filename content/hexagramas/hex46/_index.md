@@ -79,8 +79,3 @@ Quien empuja ciegamente hacia arriba está interiormente ofuscado. Solo conoce e
 ---
 
 [^1]: Véase al respecto: La ocupación que nunca se fatiga, que obra lentamente pero nunca destruye, que para la construcción de las eternidades ciertamente aporta grano de arena sobre grano de arena, pero que de la gran culpa de los tiempos borra minutos, días, años.
-
-## Enlaces de Consulta
-
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

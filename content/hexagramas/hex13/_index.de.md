@@ -90,9 +90,3 @@ Kungtse sagt darüber:
 Es fehlt hier der warme Anschluß des Herzens. Man steht eigentlich schon außerhalb der Gemeinschaft mit anderen. Aber man schließt sich an. Die Gemeinschaft umfaßt nicht alle, sondern nur die äußerlich beisammen Wohnenden. Der Anger ist die Weide vor der Stadt. Das letzte Ziel der Vereinigung der Menschheit ist hier noch nicht erreicht. Doch braucht man sich keine Vorwürfe zu machen. Man schließt sich der Gesellschaft an, ohne Sonderzwecke.
 
 [^1]: Das innere Zeichen bedeutet Klarheit, das äußere Stärke.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -96,9 +96,3 @@ Weeds always grow back and are difficult to eradicate. Likewise, the struggle ag
 > No alarm call! In the end, misfortune comes.
 
 Victory seems to have been won. Only a remnant of evil is left, and the time has come for its resolute eradication. Everything looks quite easy. But that is precisely where the danger lies. If one is not on guard, evil manages to escape by hiding, and once it has escaped, new misfortune arises from the remaining seeds; for evil does not die easily. One must also do a thorough job with the evil in one's own character. If one were to leave anything behind through carelessness, new trouble would grow from it.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

@@ -72,9 +72,3 @@ Even the best of people face dangerous influences. If one associates with them, 
 > Seductive joy.
 
 An inwardly vain person attracts the pleasures of diversion and suffers because of them (compare with Six in the third place). When someone is not inwardly anchored, the pleasures of the outside world, from which they do not withdraw, exert such a powerful influence that they are swept away. Here, there is no longer any talk of danger, good fortune, or misfortune. The guidance of life has been surrendered, and what becomes of the person depends entirely on chance and external influences.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

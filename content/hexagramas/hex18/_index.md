@@ -84,8 +84,3 @@ Uno se enfrenta a una decadencia originada por el abandono en épocas anteriores
 No todo ser humano está obligado a mezclarse en los asuntos del mundo. Existen también quienes han desarrollado su mundo interior a tal punto que tienen el legítimo derecho de dejar que el mundo siga su curso, sin intervenir políticamente para reformarlo. Pero esto no significa que deban adoptar una actitud pasiva o meramente crítica. Solo el trabajo en las metas más elevadas de la humanidad, realizado en la propia persona, justifica semejante retiro. Pues aunque el sabio se mantenga al margen del ajetreo cotidiano, crea valores humanos incomparables para el futuro.[^1]
 
 [^1]: En Europa, la postura de Goethe tras las guerras napoleónicas constituye un claro ejemplo de esta forma de actuar.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

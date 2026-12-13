@@ -118,8 +118,8 @@ Wir sehen uns an, wie das I Ging als Automat und binäres System funktioniert, d
     {{< youtube "Kcc7bbuM_Ms" >}}
 * Essay: „Die analytische Sprache des John Wilkins“ - ergänzende Lektüre
     Borges, J. L. (1974). *Die analytische Sprache des John Wilkins*. In *Gesammelte Werke*.
-* Artikel: [Das ABC des I Ging](https://elichingon.com/articulos/el-abc-del-i-ching/) - schriftliche Version zum obigen Video.
-* Artikel: [Das I Ging und das sich selbst berechnende Universum](https://elichingon.com/articulos/el_i_ching_y_el_universo_que_se_computa_a_si_mismo/) - in den ersten Abschnitten findest du eine ausführlichere Erklärung der Bausteine der „I-Ging-Sprache“.
+* Artikel: [Das ABC des I Ging]({{< relref "articulos/el-abc-del-i-ching/" >}}) - schriftliche Version zum obigen Video.
+* Artikel: [Das I Ging und das sich selbst berechnende Universum]({{< relref "articulos/el_i_ching_y_el_universo_que_se_computa_a_si_mismo/" >}}) - in den ersten Abschnitten findest du eine ausführlichere Erklärung der Bausteine der „I-Ging-Sprache“.
 
 #### Selbsttest
 
@@ -310,7 +310,7 @@ Wenn du jedoch eine Künstliche Intelligenz zur Deutung heranziehst, solltest du
 * **Die Schmeichelei-Falle:** Kommerzielle KI-Modelle sind oft übermäßig gefällig und anbiedernd; sie neigen dazu, dir recht zu geben und deine Vorurteile zu bestätigen, statt dir deine blinden Flecken zu zeigen (mehr dazu in meinem Artikel über [die Gefälligkeit der KI]({{< relref "/articulos/crisis-complacencia-ia" >}})).
 * **Datenschutzrisiken:** Wenn du eine intime Frage über das Internet sendest, laufen diese Daten über fremde Server und können gespeichert oder zum Training künftiger Modelle verwendet werden (ich gehe darauf näher in meinem Artikel zum [Datenschutz bei KI-Konsultationen]({{< relref "/articulos/privacidad" >}}) ein).
 
-Falls du digitale Unterstützung nutzen möchtest, ist meine [Konsultations-App]({{< relref "consulta-iching" >}}) gezielt darauf ausgelegt, beide Risiken zu minimieren - sowohl beim Schutz deiner Daten als auch durch eine hermeneutische Architektur, die algorithmische Gefälligkeit bremst -, wie ich in meinem [technischen Whitepaper]({{< relref "/articulos/i-chingon-whitepaper" >}}) ausführlich erkläre.
+Falls du digitale Unterstützung nutzen möchtest, ist meine [Konsultations-App]({{< relref "/consulta-iching" >}}) gezielt darauf ausgelegt, beide Risiken zu minimieren - sowohl beim Schutz deiner Daten als auch durch eine hermeneutische Architektur, die algorithmische Gefälligkeit bremst -, wie ich in meinem [technischen Whitepaper]({{< relref "/articulos/i-chingon-whitepaper" >}}) ausführlich erkläre.
 
 ##### 2. Ritual und innere Haltung: Der Berg und die unschuldige Hand
 
@@ -387,3 +387,13 @@ Jedes Ritual verlangt eine **notwendige Reibung**: Technologie kann Berechnungen
     *  D) Es bedeutet, dass nur Menschen ohne Vorkenntnisse des I Ging gültige Befragungen erhalten können.
     
     <details><summary><strong>🔽 Klicke hier, um die richtige Antwort anzuzeigen</strong></summary><strong>Richtige Antwort: C</strong><br /><br />Unschuld ist nicht Naivität, sondern Reinheit der Absicht und volle Aufmerksamkeit für die Frage, ohne eine vorab festgelegte Antwort zu erwarten. Der Versuch, das Werkzeug zu manipulieren, zerstört den Dialog und führt in die Stockung (Hexagramm 12).</details>
+
+---
+
+## Bereit für deine erste Befragung?
+
+Du kennst nun den Zweck des I Ging, seine binäre Struktur, wie man eine Ziehung notiert und wie man offene Fragen ohne Voreingenommenheit formuliert. Der nächste Schritt ist die Praxis:
+
+* Wenn du Münzen zur Hand hast, führe deine Ziehung auf Papier durch und schlage das Ergebnis in der [Tabelle der 64 Hexagramme]({{< relref "/hexagramas/tabla-hexagramas" >}}) nach.
+* Wenn du die Ziehung lieber am Bildschirm per **Kinästhetischer Entropie-Erfassung (KEG)** durchführen oder deine 6-stellige Zahlenfolge im manuellen Modus eingeben möchtest, um einen PDF-Bericht herunterzuladen, gehe direkt zur [I-Ging-Befragungs-App]({{< relref "/consulta-iching" >}}).
+* Während du deine Ziehungen machst und die Texte der Hexagramme liest, wirst du nach und nach mit der Sprache des I Ging vertraut. Wenn du zusätzlich eine zweite Perspektive möchtest, kannst du direkt in meiner [Befragungs-App]({{< relref "/consulta-iching" >}}) eine KI-Interpretation anfordern. Jeden Tag stehen **10 kostenlose Kontingente** für diese KI-Analyse zur Verfügung: Nutze sie!

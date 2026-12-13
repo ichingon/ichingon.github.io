@@ -92,9 +92,3 @@ In a dangerous situation, particularly when one is not equal to it, it is very e
 Here we find the completion of the effort to attain quiet. One is not quiet in a narrow, petty, or detailed way; instead, a general resignation as a whole brings quiet and good fortune to every single detail.
 
 [^1]: Cf. Goethe: "To quiet the longing for the distant and the future, occupy yourself here and now with what is efficient."
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

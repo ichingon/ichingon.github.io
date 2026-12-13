@@ -74,8 +74,3 @@ Un gobernante o líder debe poseer la sabiduría necesaria para rodearse de cola
 > Acercamiento magnánimo. Ventura. Sin tacha.
 
 Un sabio que ha superado las ambiciones mundanas y se encuentra en paz con la existencia puede, dadas las circunstancias, regresar temporalmente al ámbito de los asuntos prácticos para ofrecer su cercanía a los demás. Esta generosa condescendencia constituye una gran fortuna para quienes reciben su guía y auxilio, y no representa menoscabo alguno para la dignidad del propio sabio.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

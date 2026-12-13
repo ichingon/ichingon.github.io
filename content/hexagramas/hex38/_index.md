@@ -82,8 +82,3 @@ Se encuentra a una persona fiel, a la que al principio, en el extrañamiento gen
 > Al ir hacia él cae lluvia, entonces viene la ventura.
 
 Aquí el aislamiento está condicionado por malentendidos, no por las circunstancias externas, sino por estados interiores. Se desconocen a los mejores amigos, se les tiene por impuros como un cerdo sucio y por peligrosos como un carro lleno de demonios. Uno se coloca en posición defensiva. Pero finalmente reconoce su error, depone el arco y advierte que el otro viene con la mejor intención a la unión estrecha. Así se disuelve la tensión. La unión disuelve la oposición, como la lluvia que cae disuelve la bochorna antes de la tormenta. Todo va bien, porque la oposición justo en su culminación se trueca en su contrario.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

@@ -87,9 +87,3 @@ Das ist ein guter Brunnen, der auf seinem Grunde eine Quelle lebendigen Wassers 
 > Er ist zuverlässig. Erhabenes Heil !
 
 Der Brunnen ist für alle da. Kein Verbot hemmt die Schöpfenden. Aber so viele auch kommen, sie finden, was sie brauchen; denn der Brunnen ist zuverlässig. Er hat eine Quelle und versiegt nicht; darum ist er für das ganze Land ein großes Heil: so der wirklich große Mann, der unerschöpflich reich ist an innerem Gut. Je mehr Menschen aus ihm schöpfen, desto größer wird sein Reichtum.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

@@ -94,9 +94,3 @@ Es handelt sich hier im Unterschied zu der Anfangslinie um einen Menschen, der u
     Zu: »Oben eine Neun« bemerkt Kungtse:
     
     "Wenn das Gute sich nicht ansammelt, reicht es nicht aus, einen berühmt zu machen Wenn das Böse sich nicht ansammelt, ist es nicht stark genug, einen zu vernichten. Der Gemeine denkt deshalb. Gutes im Kleinen habe keinen Wert; darum unterläßt er es. Er denkt: Kleine Sünden schaden nichts. Darum gewöhnt er sie sich nicht ab. So sammeln sich seine Sünden an, bis sie sich nicht mehr bedecken lassen, und seine Schuld wird so groß, daß sie sich nicht mehr lösen läßt."
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

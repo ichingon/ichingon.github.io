@@ -80,8 +80,3 @@ El hombre gobernante es modesto, de modo que es accesible al consejo de los capa
 > Durante tres años no ve nada. ¡Desgracia!
 
 Aquí está dibujado un hombre que, por su soberbia y voluntad propia, alcanza lo opuesto de lo que busca. Busca abundancia y esplendor para su vivienda. Quiere ser absolutamente el señor en su casa. Pero con ello se enajena de su familia, hasta que finalmente se queda completamente aislado.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

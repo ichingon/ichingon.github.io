@@ -81,9 +81,3 @@ Auch die religiöse Haltung wird durch die seelische Stimmung in Zeiten nach der
 > Er kommt mit dem Haupt ins Wasser. Gefahr.
 
 Hier ist zum Schluß nochmals eine Warnung beigefügt. Nach dem Übergang über ein Wasser kann man nur dann mit dem Kopf ins Wasser kommen, wenn man sich leichtsinnig wieder dem Wasser zuwendet. Solange man vorwärts schreitet und nicht zurücksieht, entgeht man dieser Gefahr. Allein es liegt etwas Verlockendes darin, stehenzubleiben und auf die überwundene Gefahr zurückzublicken. Solche eitle Selbstbespiegelung bringt aber kein Glück. Man gerät dadurch in Gefahr, und wenn man sich nicht noch entschließt, unaufhaltsam fortzuschreiten, so fällt man dieser Gefahr zum Opfer.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

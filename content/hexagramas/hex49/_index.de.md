@@ -84,11 +84,3 @@ Ein Tigerfell mit seinen deutlich sichtbaren schwarzen Streifen auf gelbem Grund
 Nachdem die großen grundsätzlichen Fragen entschieden sind, sind noch Umgestaltungen im einzelnen und genauere Durchfahrungen notwendig. Diese sind zu vergleichen mit den ebenfalls deutlichen, aber kleineren Flecken des Pantherfells. Auch bei den Geringen findet infolge davon eine Änderung statt. Sie mausern sich ebenfalls der neuen Ordnung entsprechend. Freilich ist diese Mauserung nicht tiefgehend, aber das läßt sich auch nicht erwarten. Man muß sich mit dem Möglichen zufrieden geben. Wollte man zu weit gehen und zu viel erreichen wollen, so würde das zur Beunruhigung und zum Unheil ausschlagen. Denn was durch eine große Umwälzung erstrebt werden soll, sind klare, gefestigte Zustände, die eine allgemeine Beruhigung bei dem zur Zeit Möglichen gewähren.
 
 [^1]: Vergleiche dann in Goethes Märchen das dreimalige: "Es ist an der Zeit", ehe die große Umwälzung eintritt.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)
-
-[^1]: Vergleiche dann in Goethes Märchen das dreimalige: "Es ist an der Zeit", ehe die große Umwälzung eintritt.

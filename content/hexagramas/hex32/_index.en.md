@@ -86,7 +86,3 @@ Some people remain in constant, hurried motion without ever attaining inner peac
 ---
 
 [^1]: Laozi expresses a similar concept: "If you want to compress something, you must first let it expand properly."
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

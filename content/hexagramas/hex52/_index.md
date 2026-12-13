@@ -87,10 +87,3 @@ En una situación de peligro, sobre todo cuando no se está a la altura de las c
 > ¡Ventura!
 
 Aquí se presenta la consumación del esfuerzo por alcanzar la paz. No se trata de una calma calculada de forma minuciosa en los detalles particulares, sino de una actitud de renuncia generalizada que otorga paz y ventura a cada aspecto de la existencia.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
-
-[^1]: Compárese con las líneas de Goethe: «Para aplacar el ansia por lo lejano y el futuro, ocúpate aquí y hoy en lo valioso».

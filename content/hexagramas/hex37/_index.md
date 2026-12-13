@@ -86,7 +86,3 @@ El orden de la familia descansa en última instancia en la persona del cabeza de
 
 [^1]: Compárese: «A tiempo aprenda a servir la mujer según su destino».
 [^2]: Compárese: «el temor no está en el amor».
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

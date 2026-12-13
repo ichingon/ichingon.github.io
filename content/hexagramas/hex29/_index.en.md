@@ -90,9 +90,3 @@ Danger arises from aiming too high. Water in a ravine does not pile up; it rises
 > Misfortune!
 
 A person who has lost the right path in extreme danger and is incorrigibly entangled in his sins has no prospect of escaping the peril. He resembles a criminal sitting bound behind thorn-hedged prison walls.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

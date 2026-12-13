@@ -85,9 +85,3 @@ Die Ordnung der Familie beruht letzten Endes auf der Person des Hausherrn. Wenn 
 
 [^1]: Vgl.: "Dienen lerne beizeiten das Weib nach seiner Bestimmung"
 [^2]: Vgl.: "furcht ist nicht in der Liebe"
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

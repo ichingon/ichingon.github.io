@@ -121,8 +121,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.fea1753f3a1f151173c19e5d8bd74384c78bb25fab479be74a65c1c22ee6eab0baf12e559069623ad8f84a3de2335b22ff513747b4b10a586abab962b72f0524.css"
-    integrity="sha512-/qF1PzofFRFzwZ5di9dDhMeLsl&#43;rR5vnSmXBwi7m6rC68S5VkGliOtj4Sj3iM1si/1E3R7SxClhqurlity8FJA==">
+    href="/css/main.bundle.min.ba2df5bea309f2f9109b3fc0fe7f0146fb0fa58b03fecdd6e87e72d6683f287534ecf787e0f8b3ce15fcb03e1da40d6b6a8dc0b5b925cb9068d538676e63fe6c.css"
+    integrity="sha512-ui31vqMJ8vkQmz/A/n8BRvsPpYsD/s3W6H5y1mg/KHU07PeH4PizzhX8sD4dpA1rao3Atbkly5Bo1ThnbmP&#43;bA==">
 
   
   
@@ -254,7 +254,7 @@
       "@type": "WebPage",
       "@id": "https://elichingon.com/en/hexagrams/i-ching-lookup-chart/"
     },
-    "wordCount": "274"
+    "wordCount": "323"
   }]
   </script>
 
@@ -394,7 +394,7 @@
                 </a>
               
                 <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
-                  Advanced Table (64 rows)
+                  King Wen Sequence (64)
                 </a>
               
             </div>
@@ -403,10 +403,31 @@
       
     
       
-        <a href="/en/articles/" class="text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400 ">
+        <div class="relative inline-block custom-menu-parent" id="menu-parent-1" style="padding-bottom: 10px; margin-bottom: -10px;">
+          <button class="flex items-center space-x-1 text-sm font-medium hover:text-primary-600 dark:hover:text-primary-400" style="background: none; border: none; cursor: pointer;">
+            <span>Library</span>
+            <svg class="w-4 h-4 fill-current text-neutral-400" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+          </button>
           
-          Articles
-        </a>
+          <div id="menu-dropdown-1" class="rounded-md shadow-xl bg-neutral-100 dark:bg-neutral-800 custom-menu-dropdown" 
+               style="display: none; position: absolute; right: 0; top: 100%; z-index: 50; width: 200px; mt-1 border: 1px solid rgba(0,0,0,0.1); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);">
+            <div style="padding: 4px 0;">
+              
+                <a href="/en/articles/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Articles &amp; Essays
+                </a>
+              
+                <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Canonical I Ching Texts
+                </a>
+              
+                <a href="/en/articles/basic-iching-course/" class="block px-4 py-2 text-sm text-neutral-700 dark:text-neutral-300 hover:bg-neutral-200 dark:hover:bg-neutral-700" style="text-decoration: none; display: block; padding: 8px 14px; font-size: 0.85rem; line-height: 1.2;">
+                  Basic I Ching Course
+                </a>
+              
+            </div>
+          </div>
+        </div>
       
     
       
@@ -655,7 +676,7 @@
                 </a>
               
                 <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="custom-mobile-sublink">
-                  Advanced Table (64 rows)
+                  King Wen Sequence (64)
                 </a>
               
             </div>
@@ -663,10 +684,27 @@
         
       
         
-          <a href="/en/articles/" class="font-medium py-2 block custom-mobile-link ">
-            
-            Articles
-          </a>
+          <div class="flex flex-col space-y-1 custom-mobile-parent" id="mob-parent-1">
+            <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
+              <span>Library</span>
+              <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+            </button>
+            <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
+              
+                <a href="/en/articles/" class="custom-mobile-sublink">
+                  Articles &amp; Essays
+                </a>
+              
+                <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" class="custom-mobile-sublink">
+                  Canonical I Ching Texts
+                </a>
+              
+                <a href="/en/articles/basic-iching-course/" class="custom-mobile-sublink">
+                  Basic I Ching Course
+                </a>
+              
+            </div>
+          </div>
         
       
         
@@ -1034,21 +1072,21 @@
 </table>
 </div>
 <blockquote><p>📌 <strong>Navigation Note:</strong> The links on each hexagram number direct you to my English translation of <strong>Richard Wilhelm&rsquo;s</strong> traditional text (King Wen sequence, <strong>後天八卦 - Hòutiān Bāguà</strong>). The original German source text is also available for academic reference by switching to <strong>DE</strong> in the language selector.</p>
-</blockquote><blockquote><p>💡 <strong>Looking for deeper structural analysis?</strong> Explore our <strong><a href="/en/hexagrams/advanced-i-ching-correspondence-table/" >Advanced I Ching Hexagram Correspondence Table</a></strong> to access nuclear hexagrams (<em>Hu Gua</em>) and the geometric mapping to the Earlier Heaven sequence (<em>Xian Tian</em>).</p>
+</blockquote><blockquote><p>💡 <strong>Looking for the complete index or structural correspondences?</strong> Check <a href="/en/hexagrams/advanced-i-ching-correspondence-table/" >The 64 Hexagrams of the I Ching (King Wen Sequence)</a>, featuring the canonical texts, nuclear hexagrams (<em>Hu Gua</em>), Earlier Heaven (<em>Fu Xi</em>), opposites (<em>Cuò</em>), and inverted hexagrams (<em>Zōng</em>).</p>
 </blockquote><hr>
 
-<h3 class="relative group">Just cast a hexagram?
-    <div id="just-cast-a-hexagram" class="anchor"></div>
+<h3 class="relative group">Just Finished a Casting?
+    <div id="just-finished-a-casting" class="anchor"></div>
     
     <span
         class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#just-cast-a-hexagram" aria-label="Anchor">#</a>
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#just-finished-a-casting" aria-label="Anchor">#</a>
     </span>
     
 </h3>
 <ul>
-<li>If you need a refresher on building the six lines, read our step-by-step guide on <strong><a href="/en/articles/how-to-consult-the-i-ching-using-the-coin-toss-method/" >how to consult the I Ching using the coin toss method</a></strong>.</li>
-<li>If you want a private, AI-assisted consultation with no sign-ups and no sycophantic answers, try our <strong><a href="/en/iching-consultation/" >I Ching consultation app</a></strong> directly.</li>
+<li>If you are just getting started and want to learn the complete method (6-digit notation, changing lines, and how to frame questions), take my free <a href="/en/articles/basic-iching-course/" >Basic I Ching Course</a>, or check the quick guide on <a href="/en/articles/how-to-consult-the-i-ching-using-the-coin-toss-method/" >how to consult with coins</a>.</li>
+<li>If you prefer to skip the manual lookup, go to my <a href="/en/iching-consultation/" >I Ching consultation app</a>: you can cast directly on screen without coins, or enter your 6-digit sequence in manual mode to get Richard Wilhelm&rsquo;s texts in a free PDF report (plus <strong>10 free daily slots</strong> for AI interpretation).</li>
 </ul>
 <hr>
 
@@ -1108,7 +1146,7 @@
               class="flex text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
               href="/en/hexagrams/advanced-i-ching-correspondence-table/">
               <span class="leading-6">
-                <span class="inline-block rtl:rotate-180">&larr;</span>&ensp;Advanced I Ching Hexagram Correspondence Table
+                <span class="inline-block rtl:rotate-180">&larr;</span>&ensp;The 64 Hexagrams of the I Ching (King Wen Sequence)
               </span>
             </a>
             

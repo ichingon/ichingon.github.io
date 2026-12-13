@@ -85,9 +85,3 @@ This yields the lesson for those who cannot leave their posts in times of darkne
 > then he plunged into the depths of the earth.
 
 Here the climax of darkness is reached. The dark power was at first placed so high that it could wound all who were good and bright. In the end, however, it perishes from its own darkness, for evil must fall at the exact moment it has completely overcome the good, thereby consuming the very strength to which it owed its existence.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

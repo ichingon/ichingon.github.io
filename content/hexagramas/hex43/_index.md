@@ -93,8 +93,3 @@ La mala hierba vuelve a crecer una y otra vez y es difícil de erradicar. Así, 
 > Finalmente viene la desventura.
 
 La victoria parece haber sido alcanzada. Solo queda un resto de lo malo, cuya extirpación decidida es apremiante. Todo parece muy fácil. Pero ahí radica precisamente el peligro. Si no se está en guardia, lo malo consigue escapar ocultándose, y una vez que ha escapado, surge una nueva desventura a partir de los gérmenes que quedaron, pues lo malo no muere fácilmente. También en lo malo del propio carácter hay que hacer un trabajo minucioso. Si por negligencia se dejara algo sin eliminar, de ello surgiría un nuevo mal.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

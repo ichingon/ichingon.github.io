@@ -118,8 +118,8 @@ We explore how the I Ching operates as an automaton and binary system that fasci
     {{< youtube "Kcc7bbuM_Ms" >}}
 * Essay: "The Analytical Language of John Wilkins" – complementary reading
     Borges, J. L. (1974). *The Analytical Language of John Wilkins*. In *Complete Works*. Emecé Editores.
-* Article: [The ABC of the I Ching](https://elichingon.com/articulos/el-abc-del-i-ching/) – written version of the video above.
-* Article: [The I Ching and the Self-Computing Universe](https://elichingon.com/articulos/el_i_ching_y_el_universo_que_se_computa_a_si_mismo/) – a deeper breakdown of the building blocks of the "I Ching language."
+* Article: [The ABC of the I Ching]({{< relref "articulos/el-abc-del-i-ching/" >}}) – written version of the video above.
+* Article: [The I Ching and the Self-Computing Universe]({{< relref "articulos/el_i_ching_y_el_universo_que_se_computa_a_si_mismo/" >}}) – a deeper breakdown of the building blocks of the "I Ching language."
 
 #### Self-Assessment
 
@@ -310,7 +310,7 @@ If you decide to use Artificial Intelligence to help interpret a reading, howeve
 * **The sycophancy bias:** Commercial AI models tend to be overly accommodating and flattering; they lean toward agreeing with you and validating your biases instead of exposing your blind spots (read more in my article on [AI sycophancy]({{< relref "/articulos/crisis-complacencia-ia" >}})).
 * **Privacy risks:** When you send a personal question over the internet, it travels through external servers where it may be logged or used to train future models (I cover this in detail in my article on [privacy when consulting with AI]({{< relref "/articulos/privacidad" >}})).
 
-If you do choose digital support, my [consultation app]({{< relref "consulta-iching" >}}) is specifically designed to minimize both risks - protecting your data while using a hermeneutic architecture that reins in algorithmic flattery - as I explain in my [technical whitepaper]({{< relref "/articulos/i-chingon-whitepaper" >}}).
+If you do choose digital support, my [consultation app]({{< relref "/consulta-iching" >}}) is specifically designed to minimize both risks - protecting your data while using a hermeneutic architecture that reins in algorithmic flattery - as I explain in my [technical whitepaper]({{< relref "/articulos/i-chingon-whitepaper" >}}).
 
 ##### 2. Ritual and Mindset: The Mountain and the Innocent Hand
 
@@ -387,3 +387,13 @@ Every ritual involves **necessary friction**: technology can automate calculatio
     *  D) It means only people with no prior knowledge of the I Ching can get valid readings.
     
     <details><summary><strong>🔽 Click here to see the correct answer</strong></summary><strong>Correct Answer: C</strong><br /><br />Innocence isn't naivety - it is purity of intent and full focus on the question without expecting a predetermined answer. Trying to steer the tool breaks the dialogue and leads to Standstill (Hexagram 12).</details>
+
+---
+
+## Ready for Your First Consultation?
+
+You now know the purpose of the I Ching, its binary structure, how to record a casting, and how to frame open-ended questions without bias. The next step is to put it into practice:
+
+* If you have coins on hand, do your casting on paper and look up the result in the [64 hexagrams lookup table]({{< relref "/hexagramas/tabla-hexagramas" >}}).
+* If you prefer to cast on screen using **Kinesthetic Entropy Capture (KEG)** or enter your 6-digit sequence in manual mode to download a PDF report, go directly to the [I Ching consultation app]({{< relref "/consulta-iching" >}}).
+* As you do your castings and read the hexagram texts, you will gradually become familiar with the language of the I Ching. If you also want a second perspective, you can request an AI interpretation directly from my [consultation app]({{< relref "/consulta-iching" >}}). Every day there are **10 free slots** available for this AI analysis: take advantage of them!

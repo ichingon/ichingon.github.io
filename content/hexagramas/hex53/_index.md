@@ -99,8 +99,3 @@ La cumbre representa una posición elevada. En un lugar alto se cae fácilmente 
 > ¡Ventura!
 
 Aquí la vida ha alcanzado su plenitud y la obra yace completamente terminada. Su trayectoria se eleva hacia el cielo, como el vuelo de las ocas silvestres cuando han abandonado todo suelo terrestre. Allí vuelan y mantienen el orden de su formación, trazando figuras de líneas estrictas. Y cuando sus plumas caen, pueden ser usadas como adorno en las danzas pantomímicas sagradas del templo.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

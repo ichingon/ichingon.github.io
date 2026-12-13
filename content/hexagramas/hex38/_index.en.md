@@ -92,9 +92,3 @@ One finds a loyal person who was initially misjudged amid the general estrangeme
 > As one goes, rain falls; then comes good fortune.
 
 Here, the isolation is caused by misunderstandings, rooted not in external circumstances but in internal states. One misjudges his best friends, holding them to be as unclean as a dirty pig and as dangerous as a wagon full of devils. One assumes a defensive posture. But finally, the error is recognized; the bow is laid aside, realizing that the other approaches with the best intentions for a close alliance. Thus the tension dissolves. The union resolves the opposition, just as falling rain relieves the sultry atmospheric tension before a thunderstorm. All ends well, because opposition turns into its exact opposite precisely at its peak.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

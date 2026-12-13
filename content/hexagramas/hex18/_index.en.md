@@ -84,9 +84,3 @@ One faces decay resulting from the neglect of earlier times. Alone, one lacks th
 Not every individual is obligated to involve themselves in the affairs of the world. There are those who have already developed inwardly to such an extent that they are justified in letting the world take its course without intervening politically to reform it. Yet this does not mean they may remain idle or purely critical. Only the active cultivation of humanity's higher goals within one's own person justifies such retirement. For even if the sage keeps distant from the daily turmoil, they still create incomparable values for the future of mankind.[^1]
 
 [^1]: In Europe, Goethe's position after the Napoleonic Wars provides an example of this kind of action.
-
----
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

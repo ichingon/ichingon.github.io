@@ -97,9 +97,3 @@ Durch solche Bescheidenheit Endet man den rechten Mann und vermag das außerorde
 > Das bedeutet Unglück und Schaden.
 
 Wenn man über das Ziel hinausschießt, So kann man es nicht treffen. Wenn der Vogel nicht in sein Nest will, sondern immer höher hinaus, so fällt er schließlich dem Jäger ins Netz. Wer in Zeiten des Außerordentlichen im Kleinen nicht haltzumachen weiß, sondern unruhig immer weiter will, der zieht sich Unheil durch Götter und Menschen zu, weil er sich von der Naturordnung entfernt.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/hexagramas/buscador-hexagramam-i-ching/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

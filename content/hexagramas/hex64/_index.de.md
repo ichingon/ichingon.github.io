@@ -85,9 +85,3 @@ Der Sieg ist errungen. Die Kraft der Beständigkeit ist nicht zuschanden geworde
 Vor der Vollendung an der Grenze der neuen Zeit ist man im vollen gegenseitigen Vertrauen mit den Seinen zusammen und verbringt die Zeit des Wartens beim Wein. Da die neue Zeit schon unmittelbar vor der Tür steht, ist das kein Makel. Nur muß man dabei auf das rechte Maß bedacht sein. Wenn man sich den Kopf im Übermut begießt, so verliert man die günstige Läge durch Unmäßigkeit.
 
 Bemerkung: Wie das Zeichen "Nach der Vollendung" den al1mählichen Übergang aus der Zeit des Aufstiegs über die Kulturhöhe zur Stockungszeit darstellt, so stellt das Zeichen "Vor der Vollendung" den Übergang aus dem Chaos zur Ordnung dar. Dieses Zeichen steht am Ende des Buchs der Wandlungen. Es weist darauf hin, daß in jedem Ende ein neuer Anfang liegt. So gibt es den Menschen Hoffnung. Das Buch der Wandlungen ist ein Buch der Zukunft.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

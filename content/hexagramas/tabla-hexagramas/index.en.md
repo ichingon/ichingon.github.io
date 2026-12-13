@@ -31,14 +31,14 @@ Cross the **upper trigram** (top 3 lines, in the columns) with the **lower trigr
 
 > 📌 **Navigation Note:** The links on each hexagram number direct you to my English translation of **Richard Wilhelm's** traditional text (King Wen sequence, **後天八卦 - Hòutiān Bāguà**). The original German source text is also available for academic reference by switching to **DE** in the language selector.
 
-> 💡 **Looking for deeper structural analysis?** Explore our **[Advanced I Ching Hexagram Correspondence Table](/en/hexagrams/advanced-i-ching-correspondence-table/)** to access nuclear hexagrams (*Hu Gua*) and the geometric mapping to the Earlier Heaven sequence (*Xian Tian*).
+> 💡 **Looking for the complete index or structural correspondences?** Check [The 64 Hexagrams of the I Ching (King Wen Sequence)]({{< relref "/hexagramas/tabla-hexagramas2" >}}), featuring the canonical texts, nuclear hexagrams (*Hu Gua*), Earlier Heaven (*Fu Xi*), opposites (*Cuò*), and inverted hexagrams (*Zōng*).
 
 ---
 
-### Just cast a hexagram?
+### Just Finished a Casting?
 
-* If you need a refresher on building the six lines, read our step-by-step guide on **[how to consult the I Ching using the coin toss method](/en/articles/how-to-consult-the-i-ching-using-the-coin-toss-method/)**.
-* If you want a private, AI-assisted consultation with no sign-ups and no sycophantic answers, try our **[I Ching consultation app]({{< relref "consulta-iching" >}})** directly.
+* If you are just getting started and want to learn the complete method (6-digit notation, changing lines, and how to frame questions), take my free [Basic I Ching Course]({{< relref "/articulos/curso-basico" >}}), or check the quick guide on [how to consult with coins]({{< relref "/articulos/como-consultar-el-iching-con-las-monedas" >}}).
+* If you prefer to skip the manual lookup, go to my [I Ching consultation app]({{< relref "/consulta-iching" >}}): you can cast directly on screen without coins, or enter your 6-digit sequence in manual mode to get Richard Wilhelm's texts in a free PDF report (plus **10 free daily slots** for AI interpretation).
 
 ---
 

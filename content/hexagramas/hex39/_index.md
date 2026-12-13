@@ -73,8 +73,3 @@ Aquí vemos al hombre que está llamado a poner remedio a la necesidad. No debe 
 > Es propicio ver al Gran Hombre.
 
 Aquí se dibuja a alguien que ya ha dejado atrás el mundo y su devenir. Cuando llega para el mundo el tiempo de los obstáculos, podría parecer que lo más sencillo para él sería dejar el mundo atrás y huir al más allá. Pero este camino le está vedado. No debe alcanzar la beatitud solo y abandonar al mundo a su necesidad. Al contrario, su deber lo llama de vuelta al devenir del mundo. Justamente su experiencia y libertad interior le permiten entonces crear algo grande y maduro que trae la ventura. Y es propicio ver al Gran Hombre, con quien se puede consumar la obra de la salvación.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

@@ -80,9 +80,3 @@ Wenn man' immer weiter vorankommt, so ist es wichtig, daß man sich am Erfolg ni
 Wer blindlings empordringt, der ist innerlich betört. Er kennt nur den Fortschritt, nicht den Rückzug. Dabei erschöpft man sich aber. Wichtig ist es, in solchem Falle unablässig darauf bedacht zu sein, daß man gewissenhaft und konsequent sein und bleiben muß. Nur dadurch wird man von blindem Drange frei, der stets vom Übel ist.
 
 [^1]: Vgl.: dazu: "Die Beschäftigung, die nie ermattet, Die langsam schafft, doch nie zerstört, Die zu dem Bau der Ewigkeiten zwar Sandkorn nur für Sandkorn reicht, Doch von der Großen Schuld der Zeiten Minuten, Tage, Jahre streicht."
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

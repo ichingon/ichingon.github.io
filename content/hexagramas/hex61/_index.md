@@ -84,8 +84,3 @@ Aquí está descrito el señor que mantiene todo unido mediante la fuerza de su 
 > La perseverancia trae desventura.
 
 El gallo es fiable. Él canta cuando llega la mañana. Pero no puede volar por sí mismo hacia el cielo. Solo cacarea. Así se pretende despertar la fe mediante meras palabras. Eso tiene éxito ocasionalmente. Pero si se practica permanentemente, es malo.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

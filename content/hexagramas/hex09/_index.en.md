@@ -85,7 +85,3 @@ Success has been achieved. The wind has finally gathered the rain, and a firm st
 ---
 
 [^1]: King Wen originated from the west but was at that time in the east at the court of the grand king, the tyrant Zhou Xin.
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

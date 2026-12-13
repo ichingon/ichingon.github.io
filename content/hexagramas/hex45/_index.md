@@ -88,8 +88,3 @@ Cuando las personas se agrupan en torno a uno de forma espontánea y debido a la
 > Ninguna mácula.
 
 Puede suceder que las intenciones de alguien sean completamente nobles y busque sinceramente la unión, pero que sus propósitos sean malinterpretados o rechazados por los demás. Esto genera tristeza y un profundo dolor. No obstante, expresar este sufrimiento es el camino adecuado, pues el dolor manifiesto puede conmover el corazón del otro, llevándolo a la reflexión y permitiendo alcanzar finalmente esa unión que se creía perdida.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)

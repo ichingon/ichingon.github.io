@@ -73,9 +73,3 @@ Auch dem besten Menschen nahen sich gefährliche Elemente. Wenn man sich mit die
 > Verführende Heiterkeit.
 
 Wenn man innerlich eitel ist, so lockt man die Freuden der Zerstreuung an und hat unter ihnen zu leiden (vgl. Sechs auf drittem Platz). Wenn man innerlich nicht gefestigt ist, so wirken die Freuden der Außenwelt, denen man sich nicht entzieht, so stark auf einen ein, daß man mitgerissen wird. Hier ist von Gefahr, von Heil oder Unheil nicht mehr die Rede. Man hat die Steuerung des Lebens aus der Hand gegeben, und es hängt vom Zufall und äußeren Einflüssen ab, was aus einem wird.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

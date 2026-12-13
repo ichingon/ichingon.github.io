@@ -80,9 +80,3 @@ Hier ist der Höhepunkt des Lebens. Ohne Warnung würde man in dieser Position s
 > und die Nachläufer gefangenzunehmen. Kein Makel.
 
 Der Zweck der Züchtigung ist, Zucht zu schaffen, nicht blindlings Strafe walten zu lassen. Es gilt, das Übel an der Wurzel zu heilen. Im Staatsleben gilt es, die Rädelsführer zu beseitigen, aber die Mitläufer zu schonen. Bei der Selbstbildung gilt es, schlechte Gewohnheiten auszurotten, aber harmlose Gewohnheiten zu dulden. Denn allzu strenge Askese führt wie allzu strenge Strafgerichte zu keinem Erfolg.
-
----
-
-## Referenzlinks
-* [Zurück zur Hexagramm-Suchtabelle](/de/hexagramme/i-ging-nachschlagetabelle/)
-* [Erweiterte Entsprechungen anzeigen](/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/)

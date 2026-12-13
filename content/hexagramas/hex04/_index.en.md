@@ -102,7 +102,3 @@ This applies both to education and to governmental measures against a population
 
 [^1]: In the social context of the historical text, this emphasizes the leader's capacity to integrate and protect vulnerable elements of society with dignity, avoiding coercion or harshness.
 [^2]: This passage reflects the classic balance in ancient statecraft, where punishment is viewed strictly as a corrective measure to restore natural and social harmony rather than a tool for personal retribution.
-
-## Reference links
-* [Hexagram look-up table](/en/hexagrams/i-ching-lookup-chart/)
-* [Advanced hexagram correspondence table](/en/hexagrams/advanced-i-ching-correspondence-table/)

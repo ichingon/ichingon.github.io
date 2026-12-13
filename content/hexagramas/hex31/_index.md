@@ -87,8 +87,3 @@ La nuca es la parte más rígida e inmóvil del cuerpo. Cuando la influencia se 
 > las mejillas y la lengua.
 
 La forma más superficial de intentar ganar influencia sobre los demás consiste en la mera palabrería, el discurso vacuo desprovisto de un sustrato real y sincero. Semejante estímulo, nacido exclusivamente del movimiento de los órganos del habla, carece por completo de trascendencia. Por esta razón, el texto omitió añadir cualquier augurio de fortuna o desgracia.
-
-
-## Enlaces de Consulta
-* [Volver a la Tabla de Hexagramas](/hexagramas/buscador-hexagramas-i-ching/)
-* [Ver Correspondencias Avanzadas](/hexagramas/tabla-avanzada-correspondencias-i-ching/)
