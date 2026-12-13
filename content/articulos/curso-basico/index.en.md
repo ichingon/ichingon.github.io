@@ -14,6 +14,8 @@ summary: "Want to learn what the I Ching is and how to use it to guide important
 images: ["curso-basico.en.jpg"]
 slug: "basic-iching-course"
 math: false
+isCourse: true
+courseWorkload: "PT4H" # Tiempo estimado total (4 horas en formato ISO 8601)
 ---
 
 ## Course Description

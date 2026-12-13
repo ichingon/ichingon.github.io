@@ -13,6 +13,8 @@ description: "¿Quieres aprender qué es el I Ching y cómo puedes utilizarlo pa
 summary: "¿Quieres aprender qué es el I Ching y cómo puedes utilizarlo para orientar decisiones importantes en tu vida? En este curso, que incluye material audiovisual en mi canal de Youtube, aprenderás cómo."
 images: ["curso-basico.jpg"]
 math: false
+isCourse: true
+courseWorkload: "PT4H" # Tiempo estimado total (4 horas en formato ISO 8601)
 ---
 
 ## Descripción del Curso

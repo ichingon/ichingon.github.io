@@ -453,6 +453,81 @@
   }
   </script>
 
+{{ else if .Params.isCourse -}}
+  {{- $img := "" -}}
+  {{- with .Params.images -}}
+    {{- $first := index . 0 -}}
+    {{- $res := $.Resources.GetMatch $first -}}
+    {{- if $res -}}
+      {{- $img = $res.Permalink -}}
+    {{- else -}}
+      {{- $img = $first | absURL -}}
+    {{- end -}}
+  {{- end -}}
+  <script type="application/ld+json">
+  [{
+    "@context": "https://schema.org",
+    "@type": "Course",
+    "@id": {{ printf "%s#course" .Permalink | safeURL }},
+    "name": "{{ .Title | safeJS }}",
+    "description": "{{ .Description | safeJS }}",
+    "url": {{ .Permalink }},
+    "inLanguage": "{{ .Site.Language.Locale }}",
+    {{- if $img }}
+    "image": [{{ $img | jsonify }}],
+    {{- end }}
+    "isAccessibleForFree": true,
+    "educationalLevel": "Beginner",
+    "provider": {
+      "@type": "Organization",
+      "@id": {{ $orgId | safeURL }},
+      "name": "El I Chingón",
+      "sameAs": "https://elichingon.com"
+    },
+    "offers": {
+      "@type": "Offer",
+      "category": "Free",
+      "price": 0,
+      "priceCurrency": "USD"
+    },
+    "hasCourseInstance": {
+      "@type": "CourseInstance",
+      "courseMode": "online",
+      "courseWorkload": {{ (.Params.courseWorkload | default "PT3H") | jsonify }},
+      "instructor": {
+        "@type": "Person",
+        "@id": {{ $authorId | safeURL }},
+        "name": "Dài Líng Nà (黛灵娜)"
+      }
+    }
+  }{{ if site.Params.enableStructuredBreadcrumbs | default false }},
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {{- $position := 0 -}}
+      {{- range .Ancestors -}}
+        {{- if not .IsHome -}}
+          {{- $position = add $position 1 -}}
+          {
+            "@type": "ListItem",
+            "position": {{ $position }},
+            "name": "{{ .Title | safeJS }}",
+            "item": {{ .Permalink }}
+          },
+        {{- end -}}
+      {{- end -}}
+      {{- $position = add $position 1 -}}
+      {
+        "@type": "ListItem",
+        "position": {{ $position }},
+        "name": "{{ .Title | safeJS }}",
+        "item": {{ .Permalink }}
+      }
+    ]
+  }{{ end }}]
+  </script>
+
 {{ else -}}
   {{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
   <script type="application/ld+json">

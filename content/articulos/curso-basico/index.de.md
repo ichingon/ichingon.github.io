@@ -14,6 +14,8 @@ summary: "Möchtest du lernen, was das I Ging ist und wie du es nutzen kannst, u
 images: ["curso-basico.de.jpg"]
 slug: "i-ging-grundkurs"
 math: false
+isCourse: true
+courseWorkload: "PT4H" # Tiempo estimado total (4 horas en formato ISO 8601)
 ---
 
 ## Kursbeschreibung
