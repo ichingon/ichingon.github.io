@@ -47,5 +47,23 @@
       </section>
     {{ end }}
   {{ end }}
+
+{{ with .Params.bottom_video_id }}
+    <div style="margin-top: 3rem; display: flex; flex-direction: column; align-items: center;">
+      {{ with $.Params.bottom_video_title }}
+        <p class="text-sm opacity-75 mb-3 text-center">{{ . }}</p>
+      {{ end }}
+      <div style="width: 100%; max-width: 315px; aspect-ratio: 9 / 16; border-radius: 0.75rem; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);">
+        <iframe
+          style="width: 100%; height: 100%; border: 0;"
+          src="https://www.youtube-nocookie.com/embed/{{ . }}"
+          title="{{ $.Params.bottom_video_title | default "YouTube Short" }}"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  {{ end }}
 </main>
 {{ end }}

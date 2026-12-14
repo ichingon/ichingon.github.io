@@ -48,6 +48,8 @@ Nota cómo la pantalla de la aplicación presenta un cuadrado y un círculo, ref
 
 Cuando se genera suficiente aleatoriedad, se habilita el botón para la primera línea (Línea 1). Al presionarlo, generas la primera línea o línea inferior. Luego repites el proceso hasta llegar a la sexta línea.
 
+{{< youtube-short "02fAjybj5ns" "Generación de hexagramas con tus movimientos (y sin monedas)" >}}
+
 Una vez generada la sexta línea, presionas el botón Continuar. La aplicación te indicará el número del hexagrama resultante y el número del hexagrama futuro, así como las líneas móviles, si es que las hay. Desde esa pantalla, puedes solicitar el informe gratuito en PDF o una interpretación con Inteligencia Artificial de tu tirada. Ten en cuenta que para acceder a la interpretación con IA, debes ingresar un código de cupón prepagado. Todos los días, mi sitio emite 10 códigos de cupones gratuitos: uno por usuario/computadora. Si hay alguno disponible, puedes solicitarlo presionando el botón correspondiente. Al solicitar tu interpretación con IA, es muy importante que indiques el contexto completo en el cuadro de texto. Esta es tu pregunta original con todo su trasfondo, la cual requiere la IA para interpretar tu lectura del oráculo correctamente.
 
 ## Ingresando Tiradas Pasadas o Físicas

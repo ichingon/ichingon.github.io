@@ -48,6 +48,8 @@ Notice how the app screen features a square and a circle, mirroring the ancient 
 
 When enough randomness is generated, the button for the first line (Line 1) is enabled. If you press it, you generate the first or bottom line. Then you repeat the process all the way up to the sixth line.
 
+{{< youtube-short "02fAjybj5ns" "Generating hexagrams with your movements (and without coins)" >}}
+
 Once the sixth line is generated, you press the Continue button. The app will indicate the resulting hexagram number and the future hexagram number as well as the moving lines, if there are any. From that screen, you can either request the free pdf report or an AI interpretation of your casting. Note that to access your AI interpretation, you have to enter a pre-paid voucher code. Every day, my site issues 10 free voucher codes- one per user/computer. If there are any available, you may request your free voucher code by pressing the button. When requesting your AI interpretation, it is very important that you indicate the full context in the respective text box. This is your original question with the full context, which the AI requires to interpret your oracle reading correctly.
 
 ## Entering Past or Physical Castings

@@ -48,6 +48,8 @@ Beachte, wie der App-Bildschirm ein Quadrat und einen Kreis aufweist, die die al
 
 Wenn genügend Zufälligkeit erzeugt wurde, wird die Schaltfläche für die erste Linie (Linie 1) aktiviert. Wenn du sie drückst, generierst du die erste oder unterste Linie. Diesen Vorgang wiederholst du bis zur sechsten Linie.
 
+{{< youtube-short "02fAjybj5ns" "Hexagramme mit deinen Bewegungen erzeugen (und ohne Münzen)" >}}
+
 Sobald die sechste Linie generiert ist, drückst du die Schaltfläche Weiter. Die App zeigt dir dann die resultierende Hexagrammnummer, die zukünftige Hexagrammnummer sowie die wandelnden Linien an (falls vorhanden). Auf diesem Bildschirm kannst du entweder den kostenlosen PDF-Bericht oder eine KI-Interpretation deines Wurfs anfordern. Beachte, dass du für den Zugriff auf die KI-Interpretation einen Prepaid-Gutscheincode eingeben musst. Jeden Tag gibt meine Seite 10 kostenlose Gutscheincodes heraus – einen pro Benutzer/Computer. Wenn noch welche verfügbar sind, kannst du deinen kostenlosen Gutscheincode anfordern, indem du auf die entsprechende Schaltfläche klickst. Wenn du deine KI-Interpretation anforderst, ist es sehr wichtig, dass du den vollständigen Kontext in das Textfeld eingibst. Dies ist deine ursprüngliche Frage mit allen Hintergründen, die die KI benötigt, um deine Orakellesung richtig zu interpretieren.
 
 ## Vergangene Oder Physische Würfe Eingeben

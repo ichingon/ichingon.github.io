@@ -1,12 +1,12 @@
 ---
-title: "El I Chingón: Inteligencia Aumentada sin alucinaciones"
+title: "El I Chingón: I Ching con Inteligencia Aumentada"
 description: "Explora tu presente con la sabiduría del I Ching llevada al siglo XXI. Una herramienta de Inteligencia Aumentada para potenciar el pensamiento lateral y la toma de decisiones con claridad."
 layout: "main"
 translationKey: "homepage"
 showAuthor: false
 ---
 
-Construido bajo el protocolo [CSHC]({{< relref "/articulos/i-chingon-whitepaper" >}}), este sistema combina el azar generado por tus propios movimientos, la estructura simbólica del I Ching y la interpretación asistida por IA acotada a los textos clásicos. Con [privacidad]({{< relref "/articulos/privacidad" >}}) y sin registros de cuentas ni rastreos.
+En este sitio puedes hacer tu consulta completa del I Ching gratis y recibir una interpretación profunda asistida por IA - sin adulación, sin respuestas genéricas y sin alucinaciones. Los chatbots convencionales de IA suelen equivocarse al calcular el hexagrama, inventar pasajes y decirte lo que quieres oír. En cambio, elichingon.com calcula tus hexagramas, líneas móviles y tablas en tu navegador y la IA interpreta tu consulta a partir de los textos clásicos exactos. Sin registros, sin rastreo, sin guardar tu historial ni usar tus preguntas para entrenar ninguna IA, todo bajo estrictos estándares de [privacidad]({{< relref "/articulos/privacidad" >}}) de tus datos - ese es el protocolo [CSHC]({{< relref "/articulos/i-chingon-whitepaper" >}}).
 
 Más allá de la consulta interactiva, el sitio reúne los [textos canónicos]({{< relref "/hexagramas/tabla-hexagramas2" >}}) completos de la traducción del I Ching de Richard Wilhelm para su estudio directo y una colección de [ensayos originales y tutoriales]({{< relref "/articulos/" >}}) sobre el I Ching.
 
@@ -14,14 +14,16 @@ Más allá de la consulta interactiva, el sitio reúne los [textos canónicos]({
 
 > **¿Es tu primera vez con el I Ching?** Antes de lanzar tu primera consulta, puedes tomar mi [Curso Básico y Práctico de I Ching]({{< relref "/articulos/curso-basico" >}}) gratuito (4 unidades con videos y autoevaluaciones) para entender cómo funciona realmente, cómo hacer una tirada y cómo formular buenas preguntas.
 
+> **¿Ya practicas el I Ching?** Puedes introducir manualmente tiradas hechas con monedas o tallos físicos, usar el módulo de Liu Yao o explorar las correspondencias estructurales (Nuclear, Inverso, Volteado y Cielo Anterior) en la [tabla de textos canónicos]({{< relref "/hexagramas/tabla-hexagramas2" >}}).
+
 {{< contador-ia >}}
 
-[ Realizar consulta oracular gratis ](/consulta-oraculo/)
+[ Realizar consulta oracular gratis ]({{< relref "/consulta-oraculo" >}})
 
 ---
 
 ### Respuestas profundas, no predicciones genéricas
 
-> La mayoría de las herramientas en red entregan interpretaciones banales por IA de un párrafo y poco adaptadas a tu pregunta. El motor genera un informe en PDF analítico estructurado de varias páginas que hace un diagnóstico de tu situación actual, cómo se generó, puntos especiales donde debes prestar atención (las líneas móviles) y su posible evolución.
+> La mayoría de las herramientas en red entregan interpretaciones banales por IA de un párrafo y poco adaptadas a tu pregunta. El motor genera un informe en PDF estructurado de varias páginas en dos versiones: una gratuita con los datos de tu tirada y los textos canónicos completos, y una versión con análisis asistido por IA que diagnostica tu situación actual, cómo se generó, las líneas móviles y su posible evolución.
 
 * **[ 📄 Descargar Dossier de Muestra en PDF ](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.es.pdf)** *(Muestra real de un análisis de situación)*

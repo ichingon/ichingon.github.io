@@ -10,7 +10,13 @@
       "@type": "WebSite",
       "@id": {{ printf "%s#website" site.Home.Permalink | safeURL }},
       "name": "{{ .Site.Title | safeJS }}",
-      {{ with .Site.Params.description }}"description": "{{ . | safeJS }}",{{ end }}
+      {{- if eq $lang "es" }}
+      "description": "Plataforma de consulta del I Ching y Liu Yao con cálculo determinista en el cliente, IA constreñida sin adulación ni rastreo, y repositorio completo de los 64 hexagramas de Richard Wilhelm y ensayos originales.",
+      {{- else if eq $lang "de" }}
+      "description": "Plattform für I-Ging- und Liu-Yao-Konsultationen mit clientseitiger deterministischer Berechnung, eingeschränkter KI ohne Schmeichelei oder Tracking sowie vollständigem Repository der 64 Hexagramme nach Richard Wilhelm und eigenen Essays.",
+      {{- else }}
+      "description": "I Ching and Liu Yao consultation platform with client-side deterministic calculation, constrained anti-sycophancy AI, zero-tracking privacy, and a complete study repository of Richard Wilhelm's 64 hexagrams and original essays.",
+      {{- end }}
       {{ with .Site.Language.Locale }}"inLanguage": "{{ . }}",{{ end }}
       "url": {{ site.Home.Permalink | safeURL }},
       "publisher": {
@@ -37,43 +43,47 @@
         "name": "Dài Líng Nà (黛灵娜)"
       },
       {{- if eq $lang "es" }}
-      "description": "Plataforma de consulta del I Ching con privacidad estricta y repositorio de estudio y ensayos. El protocolo CSHC previene estructuralmente la complacencia y las alucinaciones de la IA mediante entropía cinestésica y textos canónicos de Richard Wilhelm.",
-      "disambiguatingDescription": "Proyecto digital de consulta del I Ching y repositorio de estudio bajo el protocolo CSHC, sin relación con restaurantes ni cantantes.",
+      "description": "Plataforma de consulta del I Ching y repositorio de estudio clásico con privacidad estricta sin cuentas ni rastreo. Todos los cálculos deterministas se ejecutan en el cliente fuera de la IA y los textos canónicos de Richard Wilhelm se inyectan antes de cada lectura para evitar alucinaciones y complacencia (protocolo CSHC).",
+      "disambiguatingDescription": "Proyecto digital de consulta del I Ching y repositorio de estudio clásico, sin relación con restaurantes ni cantantes.",
       "keywords": [
         "I Ching",
         "El I Chingón",
         "consulta del I Ching",
-        "protocolo CSHC",
+        "cálculo determinista I Ching",
+        "IA sin complacencia",
         "Richard Wilhelm",
+        "protocolo CSHC",
         "Dài Líng Nà",
-        "privacidad",
-        "sin complacencia IA"
+        "privacidad"
       ]
       {{- else if eq $lang "de" }}
-      "description": "Plattform für I-Ging-Konsultationen mit strikter Privatsphäre sowie Repository für Studium und Essays. Das CSHC-Protokoll verhindert strukturell KI-Schmeichelei und Halluzinationen durch kinästhetische Entropie und kanonische Texte von Richard Wilhelm.",
-      "disambiguatingDescription": "Digitales I-Ging-Konsultations- und Studienprojekt unter dem CSHC-Protokoll, ohne Bezug zu Restaurants oder Musikern.",
+      "description": "Plattform für I-Ging-Konsultationen und klassisches Studien-Repository mit strikter Privatsphäre ohne Konto oder Tracking. Alle deterministischen Berechnungen laufen clientseitig außerhalb der KI, und die kanonischen Texte von Richard Wilhelm werden vor jeder Deutung eingespeist, um Halluzinationen und Schmeichelei zu verhindern (CSHC-Protokoll).",
+      "disambiguatingDescription": "Digitales I-Ging-Konsultations- und Studienprojekt, ohne Bezug zu Restaurants oder Musikern.",
       "keywords": [
         "I Ging",
         "I Ching",
         "El I Chingón",
         "I Ging Konsultation",
-        "CSHC-Protokoll",
+        "deterministische I Ging Berechnung",
+        "KI ohne Schmeichelei",
         "Richard Wilhelm",
+        "CSHC-Protokoll",
         "Dài Líng Nà",
         "Datenschutz"
       ]
       {{- else }}
-      "description": "Private I Ching consultation platform and study and essay repository. The CSHC protocol structurally prevents AI sycophancy and hallucinations using kinesthetic entropy capture and Richard Wilhelm's canonical translations.",
-      "disambiguatingDescription": "Digital I Ching consultation platform and study repository under the CSHC protocol, unrelated to restaurants or musicians.",
+      "description": "Private I Ching consultation platform and classical study repository with zero logins or tracking. All deterministic calculations run client-side outside the LLM and Richard Wilhelm's canonical texts are injected prior to each reading to prevent hallucinations and sycophancy (the CSHC protocol).",
+      "disambiguatingDescription": "Digital I Ching consultation platform and classical study repository, unrelated to restaurants or musicians.",
       "keywords": [
         "I Ching",
         "El I Chingón",
         "I Ching consultation",
-        "CSHC protocol",
+        "deterministic I Ching calculation",
+        "anti-sycophancy AI",
         "Richard Wilhelm",
+        "CSHC protocol",
         "Dài Líng Nà",
-        "privacy",
-        "anti-sycophancy AI"
+        "privacy"
       ]
       {{- end }},
       "sameAs": [
@@ -94,59 +104,65 @@
       "operatingSystem": "Web, PWA",
       "applicationCategory": "LifestyleApplication",
       {{- if eq $lang "es" }}
-      "description": "Herramienta de consulta del I Ching bajo el protocolo CSHC para evitar respuestas complacientes o alucinaciones, con entropía cinestésica generada en el dispositivo del usuario, privacidad sin cuentas ni rastreo y acceso a los textos canónicos de Richard Wilhelm y ensayos originales.",
+      "description": "Herramienta de consulta del I Ching y Liu Yao con cálculo determinista en el cliente fuera de la IA, inyección previa de textos canónicos de Richard Wilhelm e interpretación por IA constreñida sin adulación (protocolo CSHC), con entropía cinestésica o entrada manual, informes multipágina en PDF, privacidad sin cuentas ni rastreo y repositorio completo de estudio.",
       "keywords": [
         "I Ching",
         "app I Ching",
         "consulta oracular I Ching",
-        "protocolo CSHC",
+        "Liu Yao",
         "entropía cinestésica",
         "Richard Wilhelm",
+        "protocolo CSHC",
         "El I Chingón"
       ],
       "featureList": [
-        "Protocolo CSHC contra complacencia y alucinaciones",
-        "Captura de Entropía Cinestésica (KEC) en el cliente",
+        "Cálculo determinista en el cliente de hexagramas, líneas móviles y tablas Liu Yao fuera de la IA",
+        "Inyección previa de los textos canónicos de Richard Wilhelm e IA constreñida anti-complacencia (protocolo CSHC)",
+        "Captura de Entropía Cinestésica (KEC) y entrada manual de tiradas físicas",
+        "Informe descargable en PDF de varias páginas en dos versiones: gratuita (datos y textos) y completa (con interpretación de IA)",
         "Privacidad estricta sin inicio de sesión, cookies ni rastreo",
-        "Repositorio completo de los 64 hexagramas (traducción de Richard Wilhelm)",
-        "Ensayos originales, tutoriales e informes analíticos en PDF"
+        "Repositorio completo de los 64 hexagramas, tabla de correspondencias estructurales y ensayos originales"
       ]
       {{- else if eq $lang "de" }}
-      "description": "I-Ging-Konsultationswerkzeug nach dem CSHC-Protokoll zur Vermeidung von Schmeichelei und Halluzinationen, mit kinästhetischer Entropieerfassung auf dem Gerät, Privatsphäre ohne Konto oder Tracking sowie Zugang zu Richard Wilhelms kanonischen Texten und Essays.",
+      "description": "I-Ging- und Liu-Yao-Konsultationswerkzeug mit clientseitiger deterministischer Berechnung außerhalb der KI, vorab eingespeisten kanonischen Texten von Richard Wilhelm und eingeschränkter KI-Deutung ohne Schmeichelei (CSHC-Protokoll), mit kinästhetischer Entropie oder manueller Eingabe, mehrseitigen PDF-Berichten, Privatsphäre ohne Konto oder Tracking sowie vollständigem Studien-Repository.",
       "keywords": [
         "I Ging",
         "I Ching",
         "I Ging App",
         "I Ging Orakel",
-        "CSHC-Protokoll",
+        "Liu Yao",
         "kinästhetische Entropie",
         "Richard Wilhelm",
+        "CSHC-Protokoll",
         "El I Chingón"
       ],
       "featureList": [
-        "CSHC-Protokoll gegen Schmeichelei und Halluzinationen",
-        "Clientseitige kinästhetische Entropieerfassung (KEC)",
+        "Clientseitige deterministische Berechnung von Hexagrammen, beweglichen Linien und Liu-Yao-Tabellen außerhalb der KI",
+        "Vorab-Einspeisung der kanonischen Texte von Richard Wilhelm und eingeschränkte Anti-Schmeichelei-KI (CSHC-Protokoll)",
+        "Kinästhetische Entropieerfassung (KEC) und manuelle Eingabe physischer Würfe",
+        "Mehrseitiger PDF-Bericht in zwei Versionen: kostenlos (Ziehungsdaten und Texte) und vollständig (mit KI-Deutung)",
         "Strikte Privatsphäre ohne Login, Cookies oder Tracking",
-        "Vollständiges Repository der 64 Hexagramme (Übersetzung von Richard Wilhelm)",
-        "Eigene Essays, Anleitungen und strukturierte PDF-Berichte"
+        "Vollständiges Repository der 64 Hexagramme, strukturelle Korrespondenztabelle und eigene Essays"
       ]
       {{- else }}
-      "description": "I Ching consultation tool under the CSHC protocol designed to prevent sycophancy and hallucinations, using client-side kinesthetic entropy capture, zero-login/zero-tracking privacy, and access to Richard Wilhelm's canonical translations and original essays.",
+      "description": "I Ching and Liu Yao consultation tool with client-side deterministic calculation outside the LLM, pre-resolved injection of Richard Wilhelm's canonical texts, and constrained anti-sycophancy AI interpretation (CSHC protocol), featuring kinesthetic entropy or manual input, multi-page PDF reports, zero-login/zero-tracking privacy, and a complete study repository.",
       "keywords": [
         "I Ching",
         "I Ching app",
         "I Ching oracle",
-        "CSHC protocol",
+        "Liu Yao",
         "kinesthetic entropy",
         "Richard Wilhelm",
+        "CSHC protocol",
         "El I Chingón"
       ],
       "featureList": [
-        "CSHC Protocol preventing AI sycophancy and hallucinations",
-        "Client-side Kinesthetic Entropy Capture (KEC)",
+        "Client-side deterministic calculation of hexagrams, moving lines, and Liu Yao tables outside the LLM",
+        "Pre-resolved injection of Richard Wilhelm's canonical texts and constrained anti-sycophancy AI (CSHC protocol)",
+        "Kinesthetic Entropy Capture (KEC) and manual input for physical casts",
+        "Multi-page downloadable PDF report in two versions: free (cast data and canonical texts) and full (with AI interpretation)",
         "Strict privacy with no logins, cookies, or tracking",
-        "Full repository of the 64 hexagrams (Richard Wilhelm translation)",
-        "Original essays, guides, and structured PDF reports"
+        "Full repository of the 64 hexagrams, structural correspondence table, and original essays"
       ]
       {{- end }},
       "url": {{ site.Home.Permalink | safeURL }},
@@ -243,51 +259,54 @@
     {{- if eq $lang "es" }}
     "offers": {
       "@type": "Offer",
-      "name": "Consulta clásica gratuita y lectura IA opcional",
+      "name": "Informe clásico gratuito en PDF y lectura IA opcional",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Generación de hexagrama e informe clásico en PDF gratuitos, más 10 lecturas diarias gratuitas por IA y opción de vales prepagos sin registro.",
+      "description": "Generación de hexagrama e informe multipágina gratuito en PDF (datos de la tirada y textos canónicos), más hasta 10 lecturas diarias gratuitas con interpretación de IA en PDF y vales prepagos opcionales sin registro.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
-      "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC)",
-      "Entrada manual para tiradas con monedas físicas o tallos de milenrama",
-      "Informe clásico gratuito en PDF con textos canónicos de Richard Wilhelm",
-      "Interpretación profunda opcional asistida por IA bajo protocolo CSHC",
+      "Cálculo determinista en el cliente de hexagramas, líneas móviles y correspondencias fuera de la IA",
+      "Inyección previa de los textos canónicos exactos (Richard Wilhelm) para evitar alucinaciones de cálculo y de texto",
+      "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC) o entrada manual de monedas físicas y tallos de milenrama",
+      "Informe descargable en PDF de varias páginas en dos versiones: gratuita (datos de la tirada y textos) y completa (con interpretación asistida por IA)",
+      "Interpretación opcional por IA constreñida anti-complacencia (protocolo CSHC)",
       "Sin registro de cuenta, sin rastreo ni cookies",
       "PWA instalable y código abierto"
     ]
     {{- else if eq $lang "de" }}
     "offers": {
       "@type": "Offer",
-      "name": "Kostenlose klassische Ziehung und optionale KI-Deutung",
+      "name": "Kostenloser klassischer PDF-Bericht und optionale KI-Deutung",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Kostenlose Hexagramm-Erstellung und klassischer PDF-Bericht, plus 10 kostenlose KI-Deutungen pro Tag sowie optionale Gutscheine ohne Konto.",
+      "description": "Kostenlose Hexagramm-Erstellung und mehrseitiger kostenloser PDF-Bericht (Ziehungsdaten und kanonische Texte), plus bis zu 10 kostenlose KI-Deutungen pro Tag als PDF sowie optionale Gutscheine ohne Konto.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
-      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC)",
-      "Manuelle Eingabe für eigene Münzen oder Schafgarbenstängel",
-      "Kostenloser klassischer PDF-Bericht mit kanonischen Texten von Richard Wilhelm",
-      "Optionale KI-gestützte Deutung nach dem CSHC-Protokoll",
+      "Clientseitige deterministische Berechnung von Hexagrammen, beweglichen Linien und Zuordnungen außerhalb der KI",
+      "Vorab-Einspeisung der exakten kanonischen Texte (Richard Wilhelm) zur Vermeidung von Rechen- und Texthalluzinationen",
+      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC) oder manuelle Eingabe eigener Münzen und Schafgarbenstängel",
+      "Mehrseitiger herunterladbarer PDF-Bericht in zwei Versionen: kostenlos (Ziehungsdaten und Texte) und vollständig (mit KI-gestützter Deutung)",
+      "Optionale Deutung durch eingeschränkte Anti-Schmeichelei-KI (CSHC-Protokoll)",
       "Kein Login, kein Tracking und keine Cookies",
       "Installierbare PWA und Open Source"
     ]
     {{- else }}
     "offers": {
       "@type": "Offer",
-      "name": "Free Classic Consultation and Optional AI Reading",
+      "name": "Free Classic PDF Report and Optional AI Reading",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free hexagram casting and classic PDF report, plus 10 free AI-assisted readings per day and optional prepaid vouchers without sign-up.",
+      "description": "Free hexagram casting and multi-page free PDF report (cast data and canonical texts), plus up to 10 free AI-assisted PDF readings per day and optional prepaid vouchers without sign-up.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
-      "Coinless casting via Kinesthetic Entropy Capture (KEC)",
-      "Manual input for physical coins or yarrow stalks",
-      "Free classic PDF report with Richard Wilhelm canonical translations",
-      "Optional AI-assisted interpretation under the CSHC protocol",
+      "Client-side deterministic calculation of hexagrams, moving lines, and mappings outside the LLM",
+      "Pre-resolved injection of exact canonical texts (Richard Wilhelm) to prevent calculation and text hallucinations",
+      "Coinless casting via Kinesthetic Entropy Capture (KEC) or manual input for physical coins and yarrow stalks",
+      "Multi-page downloadable PDF report in two versions: free (cast data and canonical texts) and full (with AI-assisted interpretation)",
+      "Optional interpretation by constrained anti-sycophancy AI (CSHC protocol)",
       "No login required, no tracking or cookies",
       "Installable PWA and open source"
     ]
@@ -360,54 +379,54 @@
     {{- if eq $lang "es" }}
     "offers": {
       "@type": "Offer",
-      "name": "Tabla técnica gratuita y lectura IA opcional",
+      "name": "Tabla técnica gratuita en PDF y lectura IA opcional",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Tabla de seis líneas e informe base gratuitos en PDF, más 10 lecturas diarias gratuitas de Liu Yao por IA y vales prepagos opcionales sin registro.",
+      "description": "Tabla completa de seis líneas e informe multipágina gratuito en PDF, más hasta 10 lecturas diarias gratuitas de Liu Yao con interpretación de IA en PDF y vales prepagos opcionales sin registro.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
-      "Método Liu Yao (Wen Wang Gua) para objetos perdidos",
-      "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC)",
-      "Entrada manual para monedas propias o tiradas previas",
-      "Tabla de seis líneas descargable en PDF gratuita",
-      "Interpretación opcional asistida por IA",
+      "Método Liu Yao (Wen Wang Gua) para búsqueda de objetos perdidos",
+      "Cálculo determinista previo de toda la tabla de correspondencias Liu Yao fuera de la IA para evitar alucinaciones de cálculo",
+      "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC) o entrada manual para monedas propias y tiradas previas",
+      "Informe descargable en PDF de varias páginas en dos versiones: gratuita (datos de la tirada y tabla Liu Yao) y completa (con interpretación asistida por IA)",
+      "Interpretación opcional por IA constreñida bajo el protocolo CSHC",
       "Sin registro de cuenta, sin rastreo ni cookies",
       "PWA instalable y código abierto"
     ]
     {{- else if eq $lang "de" }}
     "offers": {
       "@type": "Offer",
-      "name": "Kostenlose Linientabelle und optionale KI-Deutung",
+      "name": "Kostenlose Linientabelle als PDF und optionale KI-Deutung",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Kostenlose Sechs-Linien-Tabelle als PDF, plus 10 kostenlose KI-gestützte Liu-Yao-Deutungen pro Tag und optionale Gutscheine ohne Konto.",
+      "description": "Kostenlose vollständige Sechs-Linien-Tabelle als mehrseitiges PDF, plus bis zu 10 kostenlose KI-gestützte Liu-Yao-Deutungen pro Tag als PDF und optionale Gutscheine ohne Konto.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
-      "Liu-Yao-Methode (Wen Wang Gua) für verlorene Gegenstände",
-      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC)",
-      "Manuelle Eingabe für eigene Münzen oder frühere Würfe",
-      "Kostenloser PDF-Bericht der sechs Linien",
-      "Optionale KI-gestützte Deutung",
+      "Liu-Yao-Methode (Wen Wang Gua) zur Suche nach verlorenen Gegenständen",
+      "Vorab deterministisch berechnete vollständige Liu-Yao-Zuordnungstabelle außerhalb der KI zur Vermeidung von Rechenhalluzinationen",
+      "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC) oder manuelle Eingabe für eigene Münzen und frühere Würfe",
+      "Mehrseitiger herunterladbarer PDF-Bericht in zwei Versionen: kostenlos (Ziehungsdaten und Liu-Yao-Tabelle) und vollständig (mit KI-gestützter Deutung)",
+      "Optionale Deutung durch eingeschränkte KI nach der CSHC-Protokoll",
       "Kein Login, kein Tracking und keine Cookies",
       "Installierbare PWA und Open Source"
     ]
     {{- else }}
     "offers": {
       "@type": "Offer",
-      "name": "Free Line Table and Optional AI Reading",
+      "name": "Free Line Table PDF and Optional AI Reading",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free six-line hexagram table in PDF, plus 10 free AI-assisted Liu Yao readings per day and optional prepaid vouchers without sign-up.",
+      "description": "Free complete six-line hexagram table in a multi-page PDF, plus up to 10 free AI-assisted Liu Yao PDF readings per day and optional prepaid vouchers without sign-up.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
-      "Liu Yao (Wen Wang Gua) method for lost objects",
-      "Coinless casting via Kinesthetic Entropy Capture (KEC)",
-      "Manual input for physical coins or previous casts",
-      "Free downloadable six-line PDF report",
-      "Optional AI-assisted interpretation",
+      "Liu Yao (Wen Wang Gua) method for lost object searches",
+      "Pre-computed deterministic generation of the full Liu Yao correspondence table outside the LLM to prevent calculation hallucinations",
+      "Coinless casting via Kinesthetic Entropy Capture (KEC) or manual input for physical coins and previous casts",
+      "Multi-page downloadable PDF report in two versions: free (cast data and Liu Yao table) and full (with AI-assisted interpretation)",
+      "Optional interpretation by constrained AI under the CSHC protocol",
       "No login required, no tracking or cookies",
       "Installable PWA and open source"
     ]
