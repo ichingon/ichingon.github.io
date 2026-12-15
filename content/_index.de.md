@@ -6,7 +6,11 @@ translationKey: "homepage"
 showAuthor: false
 ---
 
-Auf dieser Website kannst du kostenlos eine vollständige I-Ging-Konsultation durchführen und eine tiefgehende, KI-gestützte Deutung erhalten - ohne Schmeichelei, Standardfloskeln oder Halluzinationen. Herkömmliche KI-Chatbots berechnen Hexagramme oft falsch, erfinden Textstellen und reden dir nach dem Mund. Stattdessen berechnet elichingon.com deine Hexagramme, beweglichen Linien und Tabellen direkt in deinem Browser, und die KI deutet deine Anfrage ausschließlich auf Basis der exakten klassischen Texte. Keine Anmeldung, kein Tracking, kein gespeicherter Verlauf und keine Verwendung deiner Fragen zum Trainieren irgendeiner KI, alles nach strengen [Datenschutz]({{< relref "/articulos/privacidad" >}})-Standards - das ist das [CSHC-Protokoll]({{< relref "/articulos/i-chingon-whitepaper" >}}).
+Führe deine vollständige I-Ging-Befragung kostenlos durch und erhalte eine tiefgehende, KI-gestützte Interpretation – ohne Schmeichelei, ohne allgemeine Floskeln und ohne Halluzinationen. Sie arbeitet nach dem [CSHC]({{< relref "/articulos/i-chingon-whitepaper" >}})-Protokoll:
+
+- **Exakte lokale Berechnung:** KI-Chatbots verrechnen sich oft bei den Hexagrammen deines Wurfs. Stattdessen berechnet elichingon.com deine Hexagramme, wandelnden Linien und Tabellen direkt in deinem Browser.
+- **Texttreue:** Die KI interpretiert deine Frage auf Grundlage der exakten klassischen Texte (Übersetzung von Richard Wilhelm), ohne Füllmaterial oder Auslassungen.
+- **Echter Datenschutz:** Keine Registrierung, kein Tracking, keine Speicherung deines Verlaufs und keine Nutzung deiner Fragen zum Training irgendeiner KI – alles nach strengen Standards für den [Datenschutz]({{< relref "/articulos/privacidad" >}}) deiner Daten.
 
 Über die interaktive Konsultation hinaus bündelt die Website die vollständigen [kanonischen Texte]({{< relref "/hexagramas/tabla-hexagramas2" >}}) aus Richard Wilhelms I-Ging-Übersetzung zum direkten Studium sowie eine Sammlung [eigener Essays und Anleitungen]({{< relref "/articulos/" >}}) zum I Ging.
 
@@ -24,6 +28,6 @@ Auf dieser Website kannst du kostenlos eine vollständige I-Ging-Konsultation du
 
 ### Tiefe Antworten, keine generischen Vorhersagen
 
-> Die meisten Online-Tools liefern banale KI-Interpretationen in einem Absatz, die kaum auf deine Frage eingehen. Die Engine erstellt einen strukturierten, mehrseitigen PDF-Bericht in zwei Versionen: eine kostenlose Ausgabe mit deinen Ziehungsdaten und den vollständigen kanonischen Texten sowie eine KI-gestützte Analyse, die deine aktuelle Situation, ihre Entstehung, die beweglichen Linien und ihre mögliche Entwicklung beleuchtet.
+> Die meisten Online-Tools liefern banale KI-Interpretationen in einem Absatz, die kaum auf deine Frage eingehen. Die Engine erstellt einen strukturierten, mehrseitigen PDF-Bericht in zwei Versionen: eine dauerhaft kostenlose und unbegrenzte Version mit deinen Wurfdaten und den vollständigen kanonischen Texten sowie eine Version mit KI-gestützter Analyse (im täglichen kostenlosen Kontingent enthalten), die zusätzlich eine Diagnose deiner aktuellen Situation, deren Entstehung, die wandelnden Linien und ihre mögliche Entwicklung enthält.
 
 * **[ 📄 Muster-Dossier als PDF herunterladen ](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.de.pdf)** *(Echtes Beispiel einer Situationsanalyse)*

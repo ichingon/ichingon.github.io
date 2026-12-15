@@ -1,0 +1,19 @@
+{{- $lang := .Site.Language.Lang -}}
+{{- $url := "https://www.google.com/preferences/favorites?q=elichingon.com" -}}
+
+<div class="mt-8 mb-6 pt-4 border-t border-neutral-200 dark:border-neutral-700 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 print:hidden">
+  <p class="m-0 text-sm text-neutral-600 dark:text-neutral-400">
+    {{- if eq $lang "es" -}}
+      ¿Te resultó valioso este contenido? Me ayudas a difundirlo añadiendo elichingon.com en Google:
+    {{- else if eq $lang "de" -}}
+      Fandest du diesen Inhalt wertvoll? Du hilfst mir, ihn weiterzuverbreiten, indem du elichingon.com bei Google hinzufügst:
+    {{- else -}}
+      Found this content valuable? You can help me share it by adding elichingon.com on Google:
+    {{- end -}}
+  </p>
+
+  <a href="{{ $url }}" target="_blank" rel="noopener noreferrer" class="shrink-0 no-underline">
+    <img src="/img/favorites.svg" alt="Add elichingon.com to favorites on Google" class="h-10 w-auto m-0 block dark:hidden" loading="lazy" />
+    <img src="/img/dark-favorites.svg" alt="Add elichingon.com to favorites on Google" class="h-10 w-auto m-0 hidden dark:block" loading="lazy" />
+  </a>
+</div>

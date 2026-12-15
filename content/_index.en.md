@@ -6,7 +6,11 @@ translationKey: "homepage"
 showAuthor: false
 ---
 
-On this site you can run a complete I Ching consultation for free and receive an in-depth, AI-assisted interpretation - without flattery, generic answers, or hallucinations. Conventional AI chatbots often miscalculate hexagrams, invent passages, and tell you what you want to hear. Instead, elichingon.com calculates your hexagrams, moving lines, and tables in your browser, and the AI interprets your query strictly from the exact classical texts. No sign-ups, no tracking, no stored history, and never using your questions to train any AI, all under strict data [privacy]({{< relref "/articulos/privacidad" >}}) standards - that is the [CSHC]({{< relref "/articulos/i-chingon-whitepaper" >}}) protocol.
+Run your complete I Ching consultation for free and receive a deep, AI-assisted interpretation—without flattery, generic answers, or hallucinations. It operates under the [CSHC]({{< relref "/articulos/i-chingon-whitepaper" >}}) protocol:
+
+- **Exact local calculation:** AI chatbots often miscalculate the hexagrams in your casting. Instead, elichingon.com computes your hexagrams, changing lines, and tables directly in your browser.
+- **Textual fidelity:** The AI interprets your query strictly from the exact canonical texts (Richard Wilhelm's translation), with no filler or omissions.
+- **True privacy:** No accounts, no tracking, no stored history, and your questions are never used to train any AI - all under strict data [privacy]({{< relref "/articulos/privacidad" >}}) standards.
 
 Beyond interactive consultation, the site brings together the complete [canonical texts]({{< relref "/hexagramas/tabla-hexagramas2" >}}) of Richard Wilhelm's I Ching translation for direct study and a collection of [original essays and tutorials]({{< relref "/articulos/" >}}) on the I Ching.
 
@@ -24,6 +28,6 @@ Beyond interactive consultation, the site brings together the complete [canonica
 
 ### Deep answers, not generic predictions
 
-> Most online tools deliver one-paragraph AI interpretations that are trite and barely adapted to your question. The engine generates a structured, multi-page PDF report in two versions: a free version with your cast data and full canonical texts, and an AI-interpreted version that diagnoses your current situation, how it was generated, the moving lines, and its possible evolution.
+> Most online tools deliver one-paragraph AI interpretations that are trite and barely adapted to your question. The engine generates a structured, multi-page PDF report in two versions: an always-free, unlimited version with your casting data and the complete canonical texts, and an AI-assisted analysis version (included within the daily free quota) that additionally includes a diagnosis of your current situation, how it developed, the changing lines, and its possible evolution.
 
 * **[ 📄 Download Sample Dossier in PDF ](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.en.pdf)** *(Real sample of a situation analysis)*

@@ -6,7 +6,11 @@ translationKey: "homepage"
 showAuthor: false
 ---
 
-En este sitio puedes hacer tu consulta completa del I Ching gratis y recibir una interpretación profunda asistida por IA - sin adulación, sin respuestas genéricas y sin alucinaciones. Los chatbots convencionales de IA suelen equivocarse al calcular el hexagrama, inventar pasajes y decirte lo que quieres oír. En cambio, elichingon.com calcula tus hexagramas, líneas móviles y tablas en tu navegador y la IA interpreta tu consulta a partir de los textos clásicos exactos. Sin registros, sin rastreo, sin guardar tu historial ni usar tus preguntas para entrenar ninguna IA, todo bajo estrictos estándares de [privacidad]({{< relref "/articulos/privacidad" >}}) de tus datos - ese es el protocolo [CSHC]({{< relref "/articulos/i-chingon-whitepaper" >}}).
+Haz tu consulta completa del I Ching gratis y recibe una interpretación profunda asistida por IA - sin adulación, sin respuestas genéricas y sin alucinaciones. Funciona bajo el protocolo [CSHC]({{< relref "/articulos/i-chingon-whitepaper" >}}):
+
+* **Cálculo local exacto:**  Los chatbots de IA suelen equivocarse al calcular los hexagramas de tu tirada. En cambio, elichingon.com calcula tus hexagramas, líneas móviles y tablas en tu navegador.
+* **Fidelidad textual:** La IA interpreta tu consulta a partir de los textos clásicos exactos (traducción de Richard Wilhelm), sin rellenos ni omisiones.
+* **Privacidad real:** Sin registros, sin rastreo, sin guardar tu historial ni usar tus preguntas para entrenar ninguna IA, todo bajo estrictos estándares de [privacidad]({{< relref "/articulos/privacidad" >}}) de tus datos.
 
 Más allá de la consulta interactiva, el sitio reúne los [textos canónicos]({{< relref "/hexagramas/tabla-hexagramas2" >}}) completos de la traducción del I Ching de Richard Wilhelm para su estudio directo y una colección de [ensayos originales y tutoriales]({{< relref "/articulos/" >}}) sobre el I Ching.
 
@@ -24,6 +28,6 @@ Más allá de la consulta interactiva, el sitio reúne los [textos canónicos]({
 
 ### Respuestas profundas, no predicciones genéricas
 
-> La mayoría de las herramientas en red entregan interpretaciones banales por IA de un párrafo y poco adaptadas a tu pregunta. El motor genera un informe en PDF estructurado de varias páginas en dos versiones: una gratuita con los datos de tu tirada y los textos canónicos completos, y una versión con análisis asistido por IA que diagnostica tu situación actual, cómo se generó, las líneas móviles y su posible evolución.
+> La mayoría de las herramientas en red entregan interpretaciones banales por IA de un párrafo y poco adaptadas a tu pregunta. El motor genera un informe en PDF estructurado de varias páginas en dos versiones: una siempre gratuita e ilimitada con los datos de tu tirada y los textos canónicos completos, y una versión con análisis asistido por IA (incluida dentro del cupo diario gratuito) que además incluye un diagnóstico de tu situación actual, cómo se generó, las líneas móviles y su posible evolución.
 
 * **[ 📄 Descargar Dossier de Muestra en PDF ](/pdf/ElIChingon-Report-2026-09-19-Hex25-IA.es.pdf)** *(Muestra real de un análisis de situación)*
