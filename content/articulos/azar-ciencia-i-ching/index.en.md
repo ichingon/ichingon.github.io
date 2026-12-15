@@ -7,7 +7,9 @@ showAuthorBottom: true
 tags: ["Philosophy, Science, and Technology"]
 description: "What do the I Ching, quantum mechanics, and chaos theory have in common? Discover where the Western bias against randomness comes from - and how that view is changing."
 summary: "Can randomness be a tool for knowledge? This essay connects the I Ching with quantum mechanics, chaos theory, Gödel's incompleteness theorems, and statistical bootstrapping to show how randomness - far from being an obstacle - filters out our subjectivity and opens access to deeper patterns of order."
-slug: "randomness-science-and-the-i-ching"
+slug: "chance-science-i-ching"
+aliases:
+    - /articles/chance-science-i-ching/
 ---
 
 {{< math >}}
