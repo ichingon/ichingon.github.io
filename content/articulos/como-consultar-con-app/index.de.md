@@ -19,7 +19,7 @@ Wenn Leute an das I Ging denken, stellen sie sich meist drei chinesische Münzen
 
 Himmel und Erde, Yin und Yang, sind die beiden komplementären Gegensätze, aus denen alles andere im System fließt. Wenn du also das I Ging konsultierst, steht eine Seite jeder der drei Münzen (normalerweise Kopf) für Yang, während die andere Seite (Zahl) für Yin steht. Auf dieser Website habe ich einen ausführlichen Artikel darüber geschrieben, [wie man das I Ging mit drei Münzen konsultiert]({{< relref "articulos/como-consultar-el-iching-con-las-monedas">}}). Dort wird im Detail erklärt, wie du die 6 Linien für deinen I Ging-Wurf erhältst.
 
-## Die Ursprüngliche Methode: Schafgarbenstängel
+## Die Ursprüngliche Methode: Schafgarbenstängel{#milenrama}
 
 Es gibt noch eine weitere Methode, um das I Ging zu werfen: die Schafgarbenstängel-Methode. Dies war die ursprünglich im alten China verwendete Methode, bei der 50 Stängel der Schafgarbenpflanze verwendet werden. Diese wuchs häufig an heiligen Stätten, und man glaubte, dass sie die Energien dieser Orte in sich trug. Diese Methode der I Ging-Konsultation war jedoch erheblich mühsamer, weshalb die Münzmethode beliebter wurde.
 
@@ -33,6 +33,15 @@ Abgesehen von dem größeren Aufwand gibt es noch einen weiteren Unterschied zwi
 | 7 ━━━━━━━ | \(\frac{5}{16}\) |
 | 8 ━━╸ ╺━━ | \(\frac{7}{16}\) |
 | 9 ━━━o━━━ | \(\frac{3}{16}\) |
+
+Andererseits lautet die Wahrscheinlichkeitsverteilung mit der Methode der drei Münzen:
+
+| Linienwert | Wahrscheinlichkeit |
+| :--- | :--- |
+| 6 ━━━x━━━ | \(\frac{1}{8}\) |
+| 7 ━━━━━━━ | \(\frac{3}{8}\) |
+| 8 ━━╸ ╺━━ | \(\frac{3}{8}\) |
+| 9 ━━━o━━━ | \(\frac{1}{8}\) |
 
 ## Eine Digitale Alternative: Kinetische Entropie
 

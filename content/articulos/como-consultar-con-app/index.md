@@ -19,7 +19,7 @@ Cuando la gente piensa en el I Ching, normalmente imagina tres monedas chinas co
 
 El Cielo y la Tierra, el Yin y el Yang, son los dos opuestos complementarios de los que fluye todo lo demás en el sistema, de modo que cuando consultas el I Ching, una cara de cada una de las tres monedas, por lo general la cara, será Yang, mientras que la otra, la cruz, será Yin. En este sitio web, tengo un artículo completo sobre [cómo consultar el I Ching con tres monedas]({{< relref "articulos/como-consultar-el-iching-con-las-monedas">}}). Allí se desglosa en detalle cómo obtener las 6 líneas para tu tirada del I Ching.
 
-## El Método Original: Tallos de Milenrama
+## El Método Original: Tallos de Milenrama{#milenrama}
 
 Existe otro método para consultar el I Ching: el método de los tallos de milenrama (aquilea). Era el método utilizado originalmente en la antigua China y consiste en usar 50 tallos de la planta de milenrama, que solía crecer alrededor de los lugares sagrados y se creía que contenía las energías de esos sitios. Sin embargo, este método para consultar el I Ching era considerablemente más laborioso, por lo que el método de las monedas se hizo más popular.
 
@@ -33,6 +33,15 @@ Además de ser más laborioso para obtener una tirada del I Ching, existe otra d
 | 7 ━━━━━━━ | \(\frac{5}{16}\) |
 | 8 ━━╸ ╺━━ | \(\frac{7}{16}\) |
 | 9 ━━━o━━━ | \(\frac{3}{16}\) |
+
+En contraposición, la distribución de probabilidades de estos valores con el método de las monedas está dada por:
+
+| Valor de la línea | Probabilidad |
+| :--- | :--- |
+| 6 ━━━x━━━ | \(\frac{1}{8}\) |
+| 7 ━━━━━━━ | \(\frac{3}{8}\) |
+| 8 ━━╸ ╺━━ | \(\frac{3}{8}\) |
+| 9 ━━━o━━━ | \(\frac{1}{8}\) |
 
 ## Una Alternativa Digital: Entropía Cinética
 

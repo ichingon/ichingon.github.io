@@ -19,7 +19,7 @@ When people think about the I Ching, they usually think of three chinese coins w
 
 Heaven and Earth, Yin and Yang, are the two complementary opposites from which everything else in the system flows, so that when you are consulting the I Ching, one side of each of the three coins, usually heads, will be Yang, while the other, tails, will be Yin. In this website, I have a whole article on [how to consult the I Ching with three coins]({{< relref "articulos/como-consultar-el-iching-con-las-monedas">}}). It breaks down in detail how to obtain the 6 lines for your I Ching casting.
 
-## The Original Method: Yarrow Stalks
+## The Original Method: Yarrow Stalks{#milenrama}
 
 There's another method for casting the I Ching - the yarrow stalk method. It was the method originally used in ancient China, and involves using 50 stalks of yarrow plant, which commonly grew around sacred sites and was believed to contain the energies of those places. This method of consulting the I Ching, however, was considerably more laborious and the coin method became more popular.
 
@@ -33,6 +33,15 @@ Besides being more laborious to obtain an I Ching casting through this method, t
 | 7 ━━━━━━━ | \(\frac{5}{16}\) |
 | 8 ━━╸ ╺━━ | \(\frac{7}{16}\) |
 | 9 ━━━o━━━ | \(\frac{3}{16}\) |
+
+On the other hand, the probability distribution using the three coins method is:
+
+| Line value | Probability |
+| :--- | :--- |
+| 6 ━━━x━━━ | \(\frac{1}{8}\) |
+| 7 ━━━━━━━ | \(\frac{3}{8}\) |
+| 8 ━━╸ ╺━━ | \(\frac{3}{8}\) |
+| 9 ━━━o━━━ | \(\frac{1}{8}\) |
 
 ## A Digital Alternative: Kinetic Entropy
 

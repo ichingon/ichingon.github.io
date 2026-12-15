@@ -6,17 +6,21 @@ showAuthor: true
 showAuthorBottom: true
 tags: ["Filosofía, Ciencia y Tecnología"]
 description: "¿Qué tiene en común el I Ching con la mecánica cuántica y la teoría del caos? Descubre de dónde viene el prejuicio occidental hacia el azar y cómo eso está cambiando."
-summary: "¿Es el azar una herramienta de conocimiento? Este artículo conecta el I Ching con la mecánica cuántica, la teoría del caos, los teoremas de Gödel y el bootstrapping para mostrar cómo el azar, lejos de ser un obstáculo, más bién filtra nuestra subjetividad y nos permite acceder a órdenes más profundos."
+summary: "¿Es el azar una herramienta de conocimiento? Este artículo conecta el I Ching con la mecánica cuántica, la teoría del caos, los teoremas de Gödel y el bootstrapping para mostrar cómo el azar, lejos de ser un obstáculo, más bien filtra nuestra subjetividad y nos permite acceder a órdenes más profundos."
 ---
 
 {{< math >}}
+> **Resumen:** Este ensayo explora cómo la idea del azar - visto durante siglos en Occidente con recelo frente a un supuesto orden ideal e inmutable - ha ganado peso en la ciencia y la estadística contemporáneas, y qué paralelismos tiene con el *I Ching*. A partir de la tensión entre Heráclito y Parménides y del uso práctico del sorteo en el *kleroterion* ateniense, se examina cómo un mecanismo aleatorio puede actuar como filtro del ego y vehículo de sentido, conectando esta intuición con la sincronicidad de Jung, los límites formales y físicos del siglo XX (Gödel, caos, mecánica cuántica) y enfoques estadísticos como el *bootstrapping* o los cambios de estado. No pretende "validar" científicamente el oráculo, sino leer una convergencia en cómo se entiende la incertidumbre.
+
+![](featured.jpg "")
+
 ## Introducción: el azar como método de conocimiento, no como renuncia a la explicación{#falsabilidad}
 
-El I Ching, o Libro de los Cambios, es quizás el oráculo más antiguo y sofisticado de la humanidad. Su procedimiento -lanzar varillas o monedas para generar un hexagrama- se le antoja a muchas personas como un simple juego de azar, una práctica supersticiosa cuyas respuestas serían pertinentes solo por casualidad. Quienes lo consultan, sin embargo, suelen maravillarse ante la pertinencia pasmosa de sus respuestas: ¿cómo es posible que un mecanismo aparentemente aleatorio arroje consejos tan ajustados a la situación presente?
+El I Ching, o Libro de los Cambios, es quizás el oráculo más antiguo y sofisticado de la humanidad. Su procedimiento -lanzar varillas o monedas para generar un hexagrama- se le antoja a muchas personas como un simple juego de azar, una [práctica supersticiosa cuyas respuestas serían pertinentes solo por casualidad]({{< relref "articulos/i-ching-para-escepticos" >}}). Quienes lo consultan, sin embargo, suelen maravillarse ante la pertinencia pasmosa de sus respuestas: ¿cómo es posible que un mecanismo aparentemente aleatorio arroje consejos tan ajustados a la situación presente?
 
-Esta paradoja -que el azar pueda ser vehículo de sentido- es el punto de partida de nuestro recorrido. Lejos de ser una anomalía, esta intuición resuena con los desarrollos más avanzados de la ciencia contemporánea. El siglo XX nos ha enseñado que la separación tajante entre un "orden ideal" (conocible por la razón pura) y un "desorden sensible" (mera imperfección) es insostenible. En campos tan diversos como la lógica matemática, la física cuántica, la teoría del caos o la estadística computacional, el azar deja de ser un obstáculo para el conocimiento y se revela como una dimensión constitutiva de la realidad y como una herramienta epistemológica poderosa.
+Esta paradoja - que el azar pueda ser vehículo de sentido - es el punto de partida de nuestro recorrido. Lejos de ser una anomalía, esta intuición resuena con los desarrollos más avanzados de la ciencia contemporánea. El siglo XX nos ha enseñado que la separación tajante entre un "orden ideal" (conocible por la razón pura) y un "desorden sensible" (mera imperfección) es insostenible. En campos tan diversos como la lógica matemática, la física cuántica, la teoría del caos o la estadística computacional, el azar deja de ser un obstáculo para el conocimiento y se revela como una dimensión constitutiva de la realidad y como una herramienta epistemológica poderosa.
 
-Este artículo no pretende "validar" el I Ching con la ciencia -una operación que no procede epistemológicamente, porque la ciencia no valida hipótesis, solo puede falsearlas (Popper, 2002). Más bien, se pretende mostrar que existe una profunda convergencia entre la visión del cambio que encarna el oráculo y las formas más avanzadas de entender la realidad que hoy nos ofrece la ciencia. Ambas tradiciones, la china milenaria y la occidental contemporánea, coinciden en un mismo gesto: aprender a leer el orden en la aparente contingencia.
+Este artículo no pretende "validar" el I Ching con la ciencia - una operación que no procede epistemológicamente, porque la ciencia no valida hipótesis, solo puede falsearlas (Popper, 2002). Más bien, se pretende mostrar que existe una profunda convergencia entre la visión del cambio que encarna el oráculo y las formas más avanzadas de entender la realidad que hoy nos ofrece la ciencia. Ambas tradiciones, la china milenaria y la occidental contemporánea, coinciden en un mismo gesto: aprender a leer el orden en la aparente contingencia.
 
 ---
 
@@ -24,7 +28,7 @@ Este artículo no pretende "validar" el I Ching con la ciencia -una operación q
 
 Para comprender por qué el azar fue durante siglos marginado como fuente de conocimiento, es necesario remontarse a la oposición fundacional entre Parménides y Heráclito.
 
-Heráclito de Éfeso (c. 535-475 a.C.) sostenía que el cambio es la esencia de la realidad: "todo fluye" (*panta rhei*). El mundo es un devenir perpetuo, un juego de opuestos que se transforman el uno en el otro. Para Heráclito, la tensión y la lucha son la madre de todas las cosas, y el orden (*logos*) no es una estructura estática, sino la ley inmanente que rige el cambio mismo. La visión de Heráclito de hecho es muy similar a la del I Ching, que no por nada se nombra como el libro de los cambios.
+Heráclito de Éfeso (c. 535-475 a.C.) sostenía que el cambio es la esencia de la realidad: "todo fluye" (*panta rhei*). El mundo es un devenir perpetuo, un juego de opuestos que se transforman el uno en el otro. Para Heráclito, la tensión y la lucha son la madre de todas las cosas, y el orden (*logos*) no es una estructura estática, sino la ley inmanente que rige el cambio mismo. La [visión de Heráclito de hecho es muy similar a la del I Ching]({{< relref "articulos/el-abc-del-i-ching" >}}), que no por nada se nombra como el libro de los cambios.
 
 Parménides de Elea (c. 515-450 a.C.) postuló exactamente lo contrario: el cambio es una ilusión de los sentidos; el verdadero ser es uno, inmutable, eterno e indivisible. Solo lo que es puede ser pensado; el no-ser (el cambio, la multiplicidad) es impensable. Su poema *Sobre la naturaleza* estableció las bases de la ontología occidental: el ser es, el no-ser no es.
 
@@ -75,7 +79,7 @@ Esta paradoja es fundamental: **los griegos relegaban teóricamente el azar al m
 
 El paralelismo con el I Ching es aquí notable. En la consulta del oráculo, el procedimiento de sorteo (con varillas de milenrama o monedas) cumple exactamente la misma función que el *kleroterion*: neutraliza la interferencia de la voluntad consciente, los deseos y los miedos del consultante. Si la respuesta dependiera de la interpretación directa sin un mediador aleatorio, sería imposible distinguir entre lo que el oráculo "dice" y lo que el consultante quiere oír.
 
-El I Ching parte de la premisa de que el cambio (*yi*) tiene una estructura dinámica, pero que para acceder a ella necesitamos un procedimiento que suspenda temporalmente nuestra subjetividad. El sorteo no es un recurso al "azar ciego", sino una tecnología de des-centramiento que permite que la configuración del momento se manifieste sin ser corrompida por el ego. Así como los atenienses confiaban al *kleroterion* la selección de los magistrados porque el azar no podía ser sobornado, el I Ching confía al sorteo la generación del hexagrama porque la contingencia no obedece a nuestras preferences.
+El I Ching parte de la premisa de que el cambio (*yi*) tiene una estructura dinámica, pero que para acceder a ella necesitamos un procedimiento que suspenda temporalmente nuestra subjetividad. El sorteo no es un recurso al "azar ciego", sino una tecnología de des-centramiento que permite que la configuración del momento se manifieste sin ser corrompida por el ego, siempre y cuando sea utilizado con la [actitud correcta]({{< relref "articulos/actitud-correcta-iching" >}}). Así como los atenienses confiaban al *kleroterion* la selección de los magistrados porque el azar no podía ser sobornado, el I Ching confía al sorteo la generación del hexagrama porque la contingencia no obedece a nuestras preferencias.
 
 Este uso del azar como filtro explica por qué, a pesar de su aparente aleatoriedad, los consultantes experimentan una pertinencia asombrosa en las respuestas. Al entregarse al azar -en lugar de huir de él- se accede a una estructura que no puede ser capturada por la mente consciente cuando está atrapada en sus propias expectativas. Es lo que los chinos llaman *wu wei*: actuar sin forzar, dejar que el curso natural se despliegue.
 
@@ -128,12 +132,16 @@ El *bootstrapping* es un método de remuestreo que consiste en extraer repetidam
 Filosóficamente, el *bootstrapping* abandona la pretensión de acceder a una "población verdadera" externa. En lugar de ello, toma la muestra como su propio universo de exploración, y mediante la repetición generativa mapea las posibilidades implícitas. Es un ejemplo perfecto de lo que llamamos **auto-muestreo**: conocer lo que no puede ser conocido desde fuera aprendiendo a leer, una y otra vez, el interior de lo que ya se tiene.
 
 ### Modelos de cambio de régimen
+
 En series temporales, los modelos *Markov switching* o de umbral reconocen que los parámetros pueden cambiar a lo largo del tiempo. Los modelos de Markov en general capturan la idea de estados, cada uno con su dinámica particular y estructura particular de transiciones hacia otros estados.
 
-Esto nos recuerda a los hexagramas del I Ching y sus líneas móviles. De hecho, el I Ching podría ser visto como una cadena de Markov de 64 estados y, según el método de muestreo que utilicemos -monedas o tallos de milenrama-, tendremos probabilidades de transición diferentes entre esos estados. La estructura no es inmutable; muta, como los hexagramas se transforman por el movimiento de sus líneas. Estos modelos incorporan la variabilidad no como ruido, sino como parte de la dinámica del sistema.
+Esto nos recuerda a los hexagramas del I Ching y sus líneas móviles. De hecho, el I Ching podría ser visto como una cadena de Markov de 64 estados y, según el método de muestreo que utilicemos -monedas o tallos de milenrama-, tendremos probabilidades de transición diferentes entre esos estados[^1]. La estructura no es inmutable; muta, como los hexagramas se transforman por el movimiento de sus líneas, una perspectiva sistémica que desarrollo en [El I Ching y el universo que se computa a sí mismo]({{< relref "articulos/el_i_ching_y_el_universo_que_se_computa_a_si_mismo" >}}). Estos modelos incorporan la variabilidad no como ruido, sino como parte de la dinámica del sistema.
+
+[^1]: Ver mi otro artículo sobre la [comparación de las distribuciones de probabilidad según cada método]({{< relref "/articulos/como-consultar-con-app#milenrama" >}}).
 
 ### Modelos no paramétricos y aprendizaje automático: flexibilidad frente a interpretabilidad
-Los métodos de aprendizaje automático como árboles de decisión, bosques aleatorios, redes neuronales o máquinas de soporte vectorial (SVM) comparten una característica fundamental: no imponen una forma funcional paramétrica predefinida ni suposiciones fuertes sobre la distribución del error. A diferencia de la regresión lineal clásica -que asume una estructura lineal con errores normales, independientes y homocedásticos-, estos modelos "aperden" la estructura a partir de los datos, permitiendo interacciones complejas, no linealidades y efectos locales.
+
+Los métodos de aprendizaje automático como árboles de decisión, bosques aleatorios, redes neuronales o máquinas de soporte vectorial (SVM) comparten una característica fundamental: no imponen una forma funcional paramétrica predefinida ni suposiciones fuertes sobre la distribución del error. A diferencia de la regresión lineal clásica -que asume una estructura lineal con errores normales, independientes y homocedásticos-, estos modelos "aprenden" la estructura a partir de los datos, permitiendo interacciones complejas, no linealidades y efectos locales.
 
 Esta flexibilidad tiene un costo: la interpretabilidad. Mientras que un modelo lineal ofrece coeficientes que pueden ser leídos como "efectos parciales" de cada variable, un bosque aleatorio o una red neuronal profunda actúan como cajas negras: su capacidad predictiva es alta, pero no entregan una descripción sencilla de las relaciones subyacentes.
 
@@ -157,9 +165,11 @@ El I Ching opera exactamente bajo esa lógica: no ofrece una "verdad eterna" que
 El hilo que conecta todos estos puntos es el siguiente: tanto el I Ching como ciertas prácticas griegas (el *kleroterion*) y los desarrollos científicos contemporáneos comparten una comprensión de que el azar no es un obstáculo para el conocimiento, sino un mecanismo que, bien utilizado, puede neutralizar los sesgos del observador y revelar órdenes que de otro modo quedarían ocultos.
 
 *   En el **kleroterion**, el azar filtra la corrupción y el favoritismo, haciendo posible una democracia más justa.
-*   En el **I Ching**, el sorteo filtra las interferencias del ego, permitiendo que la configuración del cambio emerja sin distorsión.
+*   En el **I Ching**, el sorteo filtra las interferencias del ego, permitiendo que la configuración del cambio emerja sin distorsión[^2].
 *   En el **bootstrapping**, el remuestreo filtra los supuestos paramétricos, dejando que la variabilidad de los datos hable por sí misma.
 *   En la **mecánica cuántica**, la indeterminación radical nos obliga a aceptar que el observador no es externo, sino parte de la realidad que describe.
+
+[^2]: Para el diseño de mi app de consulta del I Ching, partí justamente de una reflexión sobre cómo lograr que el sorteo filtre las interferencias del ego y permita que la configuración del momento emerja sin distorsión, tratando de incorporar el azar generado por los movimientos del consultante en vez de recurrir a generadores de números pseudoaleatorios, como hacen la mayoría de las aplicaciones de I Ching. El resultado fue el [documento técnico, o whitepaper de mi aplicación]({{< relref "articulos/i-chingon-whitepaper" >}}).
 
 En todos estos casos, la separación tajante entre un "orden ideal" (conocible por la razón pura) y un "desorden sensible" (mera imperfección) se desmorona. El orden se manifiesta en procesos dinámicos, sensibles al contexto y co-determinados por la intervención del observador.
 
@@ -175,20 +185,13 @@ Como escribí en otro lugar: *"para conocer lo que no puede ser conocido desde f
 
 ---
 
-### Cómo citar este artículo (Normas APA 7)
-
-Si deseas utilizar o citar este trabajo en tus investigaciones o publicaciones académicas, puedes emplear la siguiente referencia:
-
-> Dài Líng Nà. (2026, 25 de marzo). *El azar, la ciencia y el I Ching: una convergencia en la comprensión del orden y la incertidumbre*. El IChingón. https://elichingon.com/articulos/azar-ciencia-i-ching/
-
----
-
 ## Referencias
 
 *   Aspect, A., Clauser, J. F., & Zeilinger, A. (2022). Experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science. *Nobel Prize in Physics 2022*. https://www.nobelprize.org/
 *   Aspect, A., Grangier, P., & Roger, G. (1982). Experimental realization of Einstein-Podolsky-Rosen-Bohm Gedankenexperiment: A new violation of Bell's inequalities. *Physical Review Letters*, *49*(2), 91–94. https://doi.org/10.1103/PhysRevLett.49.91
 *   Box, G. E. P., & Draper, N. R. (1987). *Empirical model-building and response surfaces*. John Wiley & Sons.
 *   Capra, F. (1975). *The Tao of physics*. Shambhala Publications.
+*   Dài Líng Nà (黛灵娜). (2026). *Computación Hermenéutica Estocástica Constreñida: Un Protocolo de I Ching Cinestésico-Entrópico*. Zenodo. https://doi.org/10.5281/zenodo.24483432
 *   Efron, B. (1979). Bootstrap methods: Another look at the jackknife. *The Annals of Statistics*, *7*(1), 1–26. https://www.jstor.org/stable/2958830
 *   Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme [Sobre proposiciones formalmente indecidibles de Principia Mathematica y sistemas relacionados]. *Monatshefte für Mathematik und Physik*, *38*, 173–198. https://doi.org/10.1007/BF01700692
 *   Hansen, M. H. (1991). *The Athenian democracy in the age of Demosthenes*. Blackwell.

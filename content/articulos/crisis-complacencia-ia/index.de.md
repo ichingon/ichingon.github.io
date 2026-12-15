@@ -128,6 +128,8 @@ Eine alte Katze macht sich keinen Stress wegen des Marktes und bettelt niemanden
 
 * Cheng, M., Lee, C., Khadpe, P., Yu, S., Han, D., & Jurafsky, D. (2026). *Sycophantic AI decreases prosocial intentions and promotes dependence*. Science, *391*(6792). https://doi.org/10.1126/science.aec8352 
 
+* Dài Líng Nà (黛灵娜). (2026). *Eingeschränktes stochastisches hermeneutisches Rechnen: Ein kinästhetisch-entropisches I-Ging-Protokoll*. Zenodo. https://doi.org/10.5281/zenodo.24483432
+
 * Moore, J., et al. (2026). AI's 'Delusional Spirals' (and What to Do About Them). Stanford HAI. https://hai.stanford.edu/news/ais-delusional-spirals-and-what-to-do-about-them
 
 * OpenAI. (2025, 28. April). *Sycophancy in GPT-4o: What happened and what we’re doing about it*. https://openai.com/index/sycophancy-in-gpt-4o/

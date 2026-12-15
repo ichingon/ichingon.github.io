@@ -128,6 +128,8 @@ Una gata vieja no se estresa por el mercado ni mendiga la atención de nadie. Si
 
 * Cheng, M., Lee, C., Khadpe, P., Yu, S., Han, D., & Jurafsky, D. (2026). *Sycophantic AI decreases prosocial intentions and promotes dependence*. Science, *391*(6792). https://doi.org/10.1126/science.aec8352 
 
+* Dài Líng Nà (黛灵娜). (2026). *Computación Hermenéutica Estocástica Constreñida: Un Protocolo de I Ching Cinestésico-Entrópico*. Zenodo. https://doi.org/10.5281/zenodo.24483432
+
 * Moore, J., et al. (2026). AI's 'Delusional Spirals' (and What to Do About Them). Stanford HAI. https://hai.stanford.edu/news/ais-delusional-spirals-and-what-to-do-about-them
 
 * OpenAI. (2025, 28 de abril). *Sycophancy in GPT-4o: What happened and what we’re doing about it*. https://openai.com/index/sycophancy-in-gpt-4o/
