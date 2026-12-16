@@ -15,7 +15,7 @@ aliases:
 {{< math >}}
 > **Abstract:** This essay explores how the concept of randomness - long viewed in the West with suspicion in contrast to an assumed ideal and immutable order - has gained epistemological ground in contemporary science and statistics, and how it parallels the *I Ching*. Tracing the tension between Heraclitus and Parmenides alongside the practical use of sortition in the Athenian *kleroterion*, it examines how a random mechanism can act as an ego-filter and a vehicle for meaning. It then connects this intuition to Jung’s synchronicity, 20th-century formal and physical limits (Gödel, chaos theory, quantum mechanics), and modern statistical approaches such as bootstrapping and regime-switching models. Rather than attempting to scientifically "validate" the oracle, this work highlights a striking convergence in how we understand uncertainty.
 
-![](featured.jpg "")
+![Ordo ab chao ... et chaos ab ordine](featured.jpg "Ordo ab chao ... et chaos ab ordine")
 
 ## Introduction: Randomness as a Method of Inquiry, Not an Abandonment of Explanation {#falsabilidad}
 
@@ -23,7 +23,7 @@ The *I Ching*, or *Book of Changes*, is arguably humanity’s oldest and most so
 
 This paradox - that randomness can serve as a vehicle for meaning - is the starting point of our inquiry. Far from being an anomaly, this intuition resonates deeply with major developments in modern science. The twentieth century taught us that a rigid divide between an "ideal order" (accessible through pure reason) and "sensible disorder" (dismissed as mere imperfection) is unsustainable. Across fields as diverse as mathematical logic, quantum physics, chaos theory, and computational statistics, randomness ceases to be an obstacle to knowledge and reveals itself as a constitutive dimension of reality - and a powerful epistemological tool.
 
-This essay does not seek to "validate" the *I Ching* through science - an operation that makes no epistemological sense, since science does not verify hypotheses; it can only falsify them (Popper, 2002). Rather, it aims to show a profound convergence between the vision of change embodied by the oracle and the most advanced frameworks contemporary science offers for understanding reality. Both traditions - ancient Chinese and modern Western - meet in a shared gesture: learning to read order within apparent contingency.
+This essay does not seek to "validate" the *I Ching* through science - an operation that makes no epistemological sense, since science does not verify hypotheses; it can only falsify them (Popper, 2002). Rather, it aims to show a profound convergence between the vision of change embodied by the oracle and the most advanced frameworks contemporary science offers for understanding reality (Capra, 1975). Both traditions - ancient Chinese and modern Western - meet in a shared gesture: learning to read order within apparent contingency.
 
 ---
 
@@ -70,7 +70,7 @@ Still, the Greek relationship with chance was never purely dismissive. Alongside
 
 Even more revealing is how the Greeks, despite their theoretical rationalism, deployed randomness as an instrument of civic justice: the *kleroterion*. This allotment machine - a stone slab carved with slots for citizens' identification tokens - was used to randomly select public officials and jurors in Athenian democracy (Hansen, 1991).
 
-{{< youtube-short "ONPAHMuSEDQ" "Kleroterion e I Ching: cuando el azar gobernaba" >}}
+{{< youtube-short "GPkrfZLKy6c" "The Kleroterion and the I Ching: when chance ruled" >}}
 
 Why would Athenians, so devoted to *logos* and suspicious of *doxa*, entrust the selection of magistrates and judges to chance? Because they understood that elections by vote or influence were easily corrupted: wealth, fame, and rhetoric could bend outcomes. Sortition (*klerosis*), by contrast, ensured that no private interest could rig the process. Randomness thus became a filter against subjectivity - a safeguard preventing ego, ambition, or power from tipping the scales.
 
@@ -183,6 +183,8 @@ The skepticism that dismisses the *I Ching* as mere superstition rests on a deep
 In this new landscape, the *I Ching* no longer looks like a pre-scientific relic; it emerges as a navigational technology that, through its own symbolic grammar, embodies a dynamic, participatory epistemology. Its casting is not an appeal to empty chance, but an act of symbolic self-sampling that reads the configuration of the moment while filtering out the ego’s interference - much as the Athenian *kleroterion* filtered corruption out of democratic governance.
 
 As I have written elsewhere: *"to know what cannot be known from the outside, one must learn to read, again and again, the interior of what one already has."* The *I Ching* does this with stalks and hexagrams; contemporary science does it with resampling, simulations, and adaptive models. Both invite us to let go of the dream of absolute certainty and embrace a form of knowledge that is situated, recursive, and perpetually open to change.
+
+**Permanent DOI Record:** [10.5281/zenodo.25305367](https://doi.org/10.5281/zenodo.25305367) *(Archival PDF versions in English, Spanish, and German available via Zenodo).*
 
 ---
 

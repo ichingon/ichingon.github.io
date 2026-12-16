@@ -12,7 +12,7 @@ summary: "¿Es el azar una herramienta de conocimiento? Este artículo conecta e
 {{< math >}}
 > **Resumen:** Este ensayo explora cómo la idea del azar - visto durante siglos en Occidente con recelo frente a un supuesto orden ideal e inmutable - ha ganado peso en la ciencia y la estadística contemporáneas, y qué paralelismos tiene con el *I Ching*. A partir de la tensión entre Heráclito y Parménides y del uso práctico del sorteo en el *kleroterion* ateniense, se examina cómo un mecanismo aleatorio puede actuar como filtro del ego y vehículo de sentido, conectando esta intuición con la sincronicidad de Jung, los límites formales y físicos del siglo XX (Gödel, caos, mecánica cuántica) y enfoques estadísticos como el *bootstrapping* o los cambios de estado. No pretende "validar" científicamente el oráculo, sino leer una convergencia en cómo se entiende la incertidumbre.
 
-![](featured.jpg "")
+![Ordo ab chao ... et chaos ab ordine](featured.jpg "Ordo ab chao ... et chaos ab ordine")
 
 ## Introducción: el azar como método de conocimiento, no como renuncia a la explicación{#falsabilidad}
 
@@ -20,7 +20,7 @@ El I Ching, o Libro de los Cambios, es quizás el oráculo más antiguo y sofist
 
 Esta paradoja - que el azar pueda ser vehículo de sentido - es el punto de partida de nuestro recorrido. Lejos de ser una anomalía, esta intuición resuena con los desarrollos más avanzados de la ciencia contemporánea. El siglo XX nos ha enseñado que la separación tajante entre un "orden ideal" (conocible por la razón pura) y un "desorden sensible" (mera imperfección) es insostenible. En campos tan diversos como la lógica matemática, la física cuántica, la teoría del caos o la estadística computacional, el azar deja de ser un obstáculo para el conocimiento y se revela como una dimensión constitutiva de la realidad y como una herramienta epistemológica poderosa.
 
-Este artículo no pretende "validar" el I Ching con la ciencia - una operación que no procede epistemológicamente, porque la ciencia no valida hipótesis, solo puede falsearlas (Popper, 2002). Más bien, se pretende mostrar que existe una profunda convergencia entre la visión del cambio que encarna el oráculo y las formas más avanzadas de entender la realidad que hoy nos ofrece la ciencia. Ambas tradiciones, la china milenaria y la occidental contemporánea, coinciden en un mismo gesto: aprender a leer el orden en la aparente contingencia.
+Este artículo no pretende "validar" el I Ching con la ciencia - una operación que no procede epistemológicamente, porque la ciencia no valida hipótesis, solo puede falsearlas (Popper, 2002). Más bien, se pretende mostrar que existe una profunda convergencia entre la visión del cambio que encarna el oráculo y las formas más avanzadas de entender la realidad que hoy nos ofrece la ciencia (Capra, 1975). Ambas tradiciones, la china milenaria y la occidental contemporánea, coinciden en un mismo gesto: aprender a leer el orden en la aparente contingencia.
 
 ---
 
@@ -122,7 +122,7 @@ La mecánica cuántica no permite un observador externo que contemple pasivament
 
 ---
 
-## La estadística cambista: aprender de la variabilidad
+## La estadística del cambio: aprender de la variabilidad
 
 Frente a estos quiebres, la estadística y el aprendizaje automático han desarrollado enfoques que ya no tratan el azar como un simple estorbo.
 
@@ -182,6 +182,8 @@ El escepticismo que tilda al I Ching de mera superstición parte de una idea muy
 En este nuevo paisaje, el I Ching deja de ser un residuo precientífico y se revela como una tecnología de navegación que, con sus propios medios, encarna una epistemología participativa y dinámica. Su sorteo no es un recurso a la casualidad vacía, sino un acto de auto-muestreo simbólico que permite leer la configuración del momento, filtrando las interferencias del ego de manera análoga a como el *kleroterion* ateniense filtraba la corrupción en la democracia.
 
 Como escribí en otro lugar: *"para conocer lo que no puede ser conocido desde fuera, hay que aprender a leer, una y otra vez, el interior de lo que ya se tiene"*. El I Ching lo hace con varillas y hexagramas; la ciencia contemporánea lo hace con remuestreos, simulaciones y modelos flexibles. Ambas prácticas nos invitan a abandonar el sueño de una verdad absoluta, para abrazar un conocimiento que es situado, recursivo y siempre abierto al cambio.
+
+**Registro DOI Permanente:** [10.5281/zenodo.25305367](https://doi.org/10.5281/zenodo.25305367) *(Versiones archivadas en PDF en español, inglés y alemán en Zenodo).*
 
 ---
 

@@ -13,7 +13,7 @@ slug: "zufall-wissenschaft-und-i-ging"
 {{< math >}}
 > **Zusammenfassung:** Dieser Essay untersucht, wie der Begriff des Zufalls - im Westen über Jahrhunderte hinweg mit Skepsis gegenüber einer vermeintlich idealen, unveränderlichen Ordnung betrachtet - in der gegenwärtigen Wissenschaft und Statistik an Gewicht gewonnen hat und welche Parallelen zum *I Ging* bestehen. Ausgehend vom Spannungsverhältnis zwischen Heraklit und Parmenides sowie dem praktischen Einsatz des Losverfahrens im athenischen *Kleroterion* wird beleuchtet, wie ein Zufallsmechanismus als Filter des Egos und als Träger von Sinn wirken kann. Diese Intuition wird mit C. G. Jungs Synchronizität, den formalen und physikalischen Grenzen des 20. Jahrhunderts (Gödel, Chaostheorie, Quantenmechanik) sowie statistischen Verfahren wie dem *Bootstrapping* und Regime-Switching-Modellen verknüpft. Dabei geht es nicht darum, das Orakel wissenschaftlich zu „validieren“, sondern eine bemerkenswerte Konvergenz im Umgang mit Ungewissheit aufzuzeigen.
 
-![](featured.jpg "")
+![Ordo ab chao ... et chaos ab ordine](featured.jpg "Ordo ab chao ... et chaos ab ordine")
 
 ## Einleitung: Der Zufall als Erkenntnismethode, nicht als Verzicht auf Erklärung {#falsabilidad}
 
@@ -21,7 +21,7 @@ Das *I Ging*, das *Buch der Wandlungen*, ist wohl das älteste und vielschichtig
 
 Dieses Paradoxon - dass der Zufall zum Träger von Sinn werden kann - bildet den Ausgangspunkt unserer Überlegungen. Weit davon entfernt, eine bloße Anomalie zu sein, steht diese Intuition im Einklang mit zentralen Entwicklungen der modernen Wissenschaft. Das 20. Jahrhundert hat uns gelehrt, dass eine strikte Trennung zwischen einer „idealen Ordnung“ (die durch reine Vernunft erkennbar wäre) und einer „sinnlichen Unordnung“ (als bloße Unvollkommenheit abgetan) unhaltbar ist. In so unterschiedlichen Disziplinen wie der mathematischen Logik, der Quantenphysik, der Chaostheorie oder der Computerstatistik erweist sich der Zufall nicht länger als Erkenntnishindernis, sondern als konstitutive Dimension der Wirklichkeit und als wirkungsvolles epistemologisches Werkzeug.
 
-Dieser Beitrag erhebt nicht den Anspruch, das *I Ging* durch die Wissenschaft zu „bestätigen“ - ein Unterfangen, das epistemologisch verfehlt wäre, da Wissenschaft Hypothesen nicht verifiziert, sondern lediglich falsifizieren kann (Popper, 2002). Vielmehr soll gezeigt werden, dass zwischen dem Verständnis des Wandels, wie es das Orakel verkörpert, und den fortschrittlichsten wissenschaftlichen Modellen der Gegenwart eine tiefe Konvergenz besteht. Beide Traditionen - die jahrtausendealte chinesische und die moderne westliche - begegnen sich in derselben Geste: darin, Ordnung in der scheinbaren Kontingenz lesen zu lernen.
+Dieser Beitrag erhebt nicht den Anspruch, das *I Ging* durch die Wissenschaft zu „bestätigen“ - ein Unterfangen, das epistemologisch verfehlt wäre, da Wissenschaft Hypothesen nicht verifiziert, sondern lediglich falsifizieren kann (Popper, 2002). Vielmehr soll gezeigt werden, dass zwischen dem Verständnis des Wandels, wie es das Orakel verkörpert, und den fortschrittlichsten wissenschaftlichen Modellen der Gegenwart eine tiefe Konvergenz besteht (Capra, 1975). Beide Traditionen - die jahrtausendealte chinesische und die moderne westliche - begegnen sich in derselben Geste: darin, Ordnung in der scheinbaren Kontingenz lesen zu lernen.
 
 ---
 
@@ -68,7 +68,7 @@ Dennoch war das Verhältnis der Griechen zum Zufall keineswegs eindimensional. N
 
 Noch aufschlussreicher ist jedoch ein Beispiel dafür, wie die Griechen allen theoretischen Vorbehalten zum Trotz den Zufall als Werkzeug der Gerechtigkeit einsetzten: das *Kleroterion*. Dabei handelte es sich um eine Losmaschine - eine Steinplatte mit Schlitzen, in die die Namenstäfelchen der Bürger eingeführt wurden. Mithilfe eines Mechanismus wurden daraus per Zufall jene Personen bestimmt, die in der athenischen Demokratie öffentliche Ämter bekleiden oder den Volksgerichten angehören sollten (Hansen, 1991).
 
-{{< youtube-short "ONPAHMuSEDQ" "Kleroterion e I Ching: cuando el azar gobernaba" >}}
+{{< youtube-short "GPkrfZLKy6c" "Kleroterion: Demokratie per Los" >}}
 
 Warum vertrauten ausgerechnet die Athener - so bedacht auf den *Logos* und so misstrauisch gegenüber der *Doxa* - die Auswahl ihrer Amtsträger und Richter dem Zufall an? Weil sie erkannt hatten, dass Wahlen oder persönliche Einflussnahme leicht korrumpierbar waren: Geld, Ruhm und Rhetorik konnten Entscheidungen verzerren. Das Losverfahren (*Klerosis*) hingegen stellte sicher, dass kein Partikularinteresse den Prozess manipulieren konnte. So wurde der Zufall zu einem Filter der Subjektivität - zu einem Mechanismus, der verhinderte, dass Ego, Ehrgeiz oder Macht die Waagschale neigten.
 
@@ -181,6 +181,9 @@ Die Skepsis, die das *I Ging* als bloßen Aberglauben abtut, wurzelt in einer ti
 In dieser veränderten Landschaft erscheint das *I Ging* nicht mehr als vorwissenschaftliches Relikt, sondern als eine Navigationstechnologie, die mit ihren eigenen symbolischen Mitteln eine partizipative und dynamische Epistemologie verkörpert. Sein Losverfahren ist kein Rückgriff auf leere Beliebigkeit, sondern ein Akt symbolischer Selbst-Stichprobenziehung, der es erlaubt, die Konstellation des Augenblicks zu lesen und zugleich die Störungen des Egos herauszufiltern - ganz ähnlich, wie das athenische *Kleroterion* Korruption aus der demokratischen Entscheidungsfindung fernhielt.
 
 Wie ich an anderer Stelle geschrieben habe: *„Um zu erkennen, was sich von außen nicht erkennen lässt, muss man lernen, immer wieder neu das Innere dessen zu lesen, was man bereits hat.“* Das *I Ging* tut dies mit Schafgarbenstängeln und Hexagrammen; die moderne Wissenschaft tut es mit Resampling, Simulationen und flexiblen Modellen. Beide Praktiken laden uns dazu ein, den Traum einer absoluten Gewissheit loszulassen und eine Form des Wissens anzunehmen, die situiert, rekursiv und stets offen für den Wandel ist.
+
+
+**Dauerhafter DOI-Eintrag:** [10.5281/zenodo.25305367](https://doi.org/10.5281/zenodo.25305367) *(Archivierte PDF-Versionen auf Deutsch, Englisch und Spanisch über Zenodo verfügbar).*
 
 ---
 
