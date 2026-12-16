@@ -8,6 +8,7 @@ tags: ["Philosophie, Wissenschaft und Technologie"]
 description: "Was haben das I Ging, die Quantenmechanik und die Chaostheorie gemeinsam? Erfahren Sie, woher das westliche Vorurteil gegenüber dem Zufall stammt - und wie sich dieses Bild wandelt."
 summary: "Kann der Zufall ein Erkenntnisinstrument sein? Dieser Essay verbindet das I Ging mit der Quantenmechanik, der Chaostheorie, den Gödelschen Unvollständigkeitssätzen und dem statistischen Bootstrapping, um zu zeigen, wie der Zufall - weit davon entfernt, ein Hindernis zu sein - unsere Subjektivität filtert und uns Zugang zu tieferen Ordnungen eröffnet."
 slug: "zufall-wissenschaft-und-i-ging"
+doi: "https://doi.org/10.5281/zenodo.25305367"
 ---
 
 {{< math >}}

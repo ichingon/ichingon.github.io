@@ -10,6 +10,7 @@ summary: "Este libro blanco describe la Computación Hermenéutica Estocástica 
 keywords: ["I Ching", "Computación Hermenéutica Estocástica Constreñida", "CSHC", "Captura de Entropía Cinestésica", "IA de Borde", "Hermenéutica", "Mitigación de la complacencia"]
 draft: false
 slug: "i-chingon-whitepaper"
+doi: "https://doi.org/10.5281/zenodo.24483432"
 ---
 
 {{< math >}}

@@ -10,6 +10,7 @@ description: "Recent studies show that current AI suffers from structural sycoph
 summary: "Modern AI doesn't tell you the truth; it tells you what you want to hear. In this article, I explore the crisis of algorithmic sycophancy, why it is a structural problem of LLMs, and how I designed an app that prefers cognitive friction over flattery."
 draft: false
 slug: "ai-sycophancy-crisis"
+doi: "https://doi.org/10.5281/zenodo.24958754"
 ---
 
 ## "Something is not right with these devices"

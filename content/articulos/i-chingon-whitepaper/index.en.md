@@ -10,6 +10,7 @@ summary: "This white paper outlines Constrained Stochastic Hermeneutical Computi
 keywords: ["I Ching", "Constrained Stochastic Hermeneutical Computing", "CSHC", "Kinesthetic Entropy Capture", "Edge AI", "Hermeneutics", "Sycophancy mitigation"]
 draft: false
 slug: "i-chingon-whitepaper"
+doi: "https://doi.org/10.5281/zenodo.24483432"
 ---
 
 {{< math >}}

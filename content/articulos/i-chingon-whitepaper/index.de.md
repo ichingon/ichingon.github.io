@@ -10,6 +10,7 @@ summary: "Dieses Whitepaper skizziert das Constrained Stochastic Hermeneutical C
 keywords: ["I Ging", "Constrained Stochastic Hermeneutical Computing", "CSHC", "Kinästhetische Entropieerfassung", "Edge-KI", "Hermeneutik", "Minderung von Schmeichelei"]
 draft: false
 slug: "i-chingon-whitepaper"
+doi: "https://doi.org/10.5281/zenodo.24483432"
 ---
 
 {{< math >}}

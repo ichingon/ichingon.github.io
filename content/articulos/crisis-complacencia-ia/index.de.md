@@ -10,6 +10,7 @@ description: "Neuere Studien zeigen, dass die aktuelle KI unter struktureller Sc
 summary: "Moderne KI sagt dir nicht die Wahrheit, sie sagt dir, was du hören willst. In diesem Artikel untersuche ich die Krise der algorithmischen Schmeichelei, warum sie ein strukturelles Problem von LLMs ist und wie ich eine App entworfen habe, die kognitive Reibung der Schmeichelei vorzieht."
 draft: false
 slug: "ki-schmeichelei-krise"
+doi: "https://doi.org/10.5281/zenodo.24958754"
 ---
 
 ## "Etwas stimmt nicht mit diesen Geräten"

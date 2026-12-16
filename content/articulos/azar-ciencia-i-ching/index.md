@@ -7,6 +7,7 @@ showAuthorBottom: true
 tags: ["Filosofía, Ciencia y Tecnología"]
 description: "¿Qué tiene en común el I Ching con la mecánica cuántica y la teoría del caos? Descubre de dónde viene el prejuicio occidental hacia el azar y cómo eso está cambiando."
 summary: "¿Es el azar una herramienta de conocimiento? Este artículo conecta el I Ching con la mecánica cuántica, la teoría del caos, los teoremas de Gödel y el bootstrapping para mostrar cómo el azar, lejos de ser un obstáculo, más bien filtra nuestra subjetividad y nos permite acceder a órdenes más profundos."
+doi: "https://doi.org/10.5281/zenodo.25305367"
 ---
 
 {{< math >}}

@@ -10,6 +10,7 @@ summary: "Can randomness be a tool for knowledge? This essay connects the I Chin
 slug: "chance-science-i-ching"
 aliases:
     - /articles/chance-science-i-ching/
+doi: "https://doi.org/10.5281/zenodo.25305367"
 ---
 
 {{< math >}}

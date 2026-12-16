@@ -10,6 +10,7 @@ description: "Los estudios recientes demuestran que la IA actual sufre de compla
 summary: "La IA moderna no te dice la verdad, te dice lo que quieres oír. En este artículo exploro la crisis de la complacencia algorítmica, por qué es un problema estructural de los LLMs, y cómo diseñé una app que prefiere la fricción cognitiva a la adulación."
 draft: false
 slug: "crisis-complacencia-ia"
+doi: "https://doi.org/10.5281/zenodo.24958754"
 ---
 
 ## "Algo no está bien con estos aparatos"

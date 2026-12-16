@@ -1,6 +1,6 @@
 {{- $lang := .Site.Language.Lang -}}
-{{- $orgId := printf "%s#organization" site.Home.Permalink -}}
-{{- $authorId := printf "%s#dailingna" site.Home.Permalink -}}
+{{- $orgId := "https://elichingon.com/#organization" -}}
+{{- $authorId := "https://elichingon.com/#dailingna" -}}
 
 {{ if .IsHome -}}
   <script type="application/ld+json">
@@ -36,7 +36,7 @@
         "elichingon.com"
       ],
       "url": {{ site.Home.Permalink | safeURL }},
-      "logo": "https://elichingon.com/img/dailingna/dailingna.webp",
+      "logo": "https://elichingon.com/img/logo.png",
       "founder": {
         "@type": "Person",
         "@id": {{ $authorId | safeURL }},
@@ -94,11 +94,7 @@
         "https://www.trustpilot.com/review/elichingon.com",
         "https://github.com/ichingon/ichingon.github.io",
         "https://t.me/ElIChingon",
-        "https://www.reddit.com/user/El_I_Chingon/",
-        "https://www.pinterest.com/dailingnaiching/",
-        "https://doi.org/10.5281/zenodo.24483432",
-        "https://doi.org/10.5281/zenodo.24958754",
-        "https://doi.org/10.5281/zenodo.25305367"
+        "https://www.reddit.com/user/El_I_Chingon/"
       ]
     },
     {
@@ -524,13 +520,9 @@
       "Radical privacy"
     ],
     "sameAs": [
-      "https://www.youtube.com/@ElIChingon",
-      "https://www.trustpilot.com/review/elichingon.com",
-      "https://github.com/ichingon/ichingon.github.io",
-      "https://t.me/ElIChingon",
-      "https://www.reddit.com/user/El_I_Chingon/",
       "https://www.pinterest.com/dailingnaiching/",
-      "https://independent.academia.edu/D%C3%A0iL%C3%ADngN%C3%A0"
+      "https://independent.academia.edu/D%C3%A0iL%C3%ADngN%C3%A0",
+      "https://orcid.org/0009-0009-3198-4413"
     ]
   }
   </script>
@@ -564,7 +556,7 @@
       "@type": "Organization",
       "@id": {{ $orgId | safeURL }},
       "name": "El I Chingón",
-      "sameAs": "https://elichingon.com"
+      "url": "https://elichingon.com/"
     },
     "offers": {
       "@type": "Offer",
@@ -626,6 +618,10 @@
     {{ with .Description }}"description": "{{ . | safeJS }}",{{ end }}
     "inLanguage": "{{ .Site.Language.Locale }}",
     "url": {{ .Permalink }},
+    {{- with .Params.doi }}
+    "sameAs": "{{ . }}",
+    "identifier": "{{ . }}",
+    {{- end }}
     "author": {
       "@type": "Person",
       "@id": {{ $authorId | safeURL }},
