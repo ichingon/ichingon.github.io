@@ -1,0 +1,466 @@
+<style>
+  #ichingon-offline-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.25rem 0.6rem;
+    margin-left: 0.5rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    background: rgba(15, 23, 42, 0.55);
+    color: inherit;
+    transition: border-color 0.2s, background-color 0.2s;
+    white-space: nowrap;
+  }
+  #ichingon-offline-pill:hover {
+    border-color: rgba(245, 158, 11, 0.7);
+  }
+  #ichingon-offline-pill .dot {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 9999px;
+    background: #94a3b8;
+  }
+  #ichingon-offline-pill.is-active .dot {
+    background: #10b981;
+    box-shadow: 0 0 6px rgba(16, 185, 129, 0.7);
+  }
+  #ichingon-offline-card {
+    margin-top: 2.25rem;
+    margin-bottom: 1.5rem;
+    padding: 1.15rem 1.25rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    background: rgba(15, 23, 42, 0.45);
+    font-size: 0.92rem;
+  }
+  #ichingon-offline-card h4 {
+    margin: 0 0 0.4rem 0;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  #ichingon-offline-card p {
+    margin: 0 0 0.9rem 0;
+    opacity: 0.88;
+    line-height: 1.45;
+  }
+  .ichingon-offline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  .ichingon-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: 0.5rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    background: rgba(30, 41, 59, 0.85);
+    color: inherit;
+    transition: opacity 0.2s, border-color 0.2s;
+  }
+  .ichingon-btn:hover {
+    border-color: rgba(245, 158, 11, 0.8);
+  }
+  .ichingon-btn-primary {
+    background: #d97706;
+    border-color: #d97706;
+    color: #ffffff;
+  }
+  .ichingon-btn-primary:hover {
+    opacity: 0.92;
+  }
+  .ichingon-btn-danger {
+    border-color: rgba(239, 68, 68, 0.45);
+    color: #fca5a5;
+  }
+  .ichingon-progress-wrap {
+    width: 100%;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: rgba(148, 163, 184, 0.2);
+    overflow: hidden;
+    margin-bottom: 0.5rem;
+  }
+  .ichingon-progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #10b981;
+    transition: width 0.2s ease;
+  }
+  .ichingon-ios-box {
+    margin-top: 0.85rem;
+    padding: 0.75rem 0.9rem;
+    border-radius: 0.5rem;
+    background: rgba(30, 41, 59, 0.75);
+    border: 1px dashed rgba(148, 163, 184, 0.4);
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+  #ichingon-offline-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: rgba(2, 6, 23, 0.75);
+  }
+  #ichingon-offline-modal.is-open {
+    display: flex;
+  }
+  #ichingon-offline-modal-inner {
+    width: 100%;
+    max-width: 32rem;
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    background: #0f172a;
+    border: 1px solid rgba(148, 163, 184, 0.35);
+    color: #f8fafc;
+  }
+</style>
+
+<script>
+(function () {
+  const CACHE_PREFIX = 'elichingon-';
+  const lang = (document.documentElement.lang || 'es').slice(0, 2).toLowerCase();
+
+  const I18N = {
+    es: {
+      pillOff: 'Offline: Off',
+      pillOn: 'Offline',
+      idleTitle: 'Consulta y estudio sin conexión (Opcional)',
+      idleDesc: 'Guarda los 64 hexagramas de Wilhelm (ES/EN/DE), las tablas y el oráculo local en tu dispositivo para usarlos en modo avión (~24 MB).',
+      btnDownload: 'Descargar biblioteca offline (~24 MB)',
+      btnInstall: 'Instalar App',
+      dlTitle: 'Guardando biblioteca offline...',
+      dlDesc: 'Mantén esta pestaña abierta unos segundos hasta completar la descarga.',
+      activeTitle: 'Modo sin conexión activo',
+      activeDesc: 'Tienes disponibles el oráculo, el generador PDF, las tablas y los 192 textos de hexagramas sin necesidad de internet.',
+      btnUpdate: 'Actualizar textos',
+      btnClear: 'Borrar datos offline',
+      iosGuide: '1. Toca el botón <strong>Compartir</strong> (cuadrado con flecha hacia arriba) en Safari.<br>2. Selecciona <strong>"Añadir a pantalla de inicio"</strong>.',
+      close: 'Cerrar'
+    },
+    en: {
+      pillOff: 'Offline: Off',
+      pillOn: 'Offline',
+      idleTitle: 'Offline Consultation & Study (Optional)',
+      idleDesc: 'Save all 64 Wilhelm hexagrams (ES/EN/DE), lookup charts, and the local oracle on your device for airplane mode (~24 MB).',
+      btnDownload: 'Download offline library (~24 MB)',
+      btnInstall: 'Install App',
+      dlTitle: 'Saving offline library...',
+      dlDesc: 'Keep this tab open for a few seconds until the download completes.',
+      activeTitle: 'Offline mode active',
+      activeDesc: 'The oracle, PDF generator, lookup charts, and all 192 hexagram texts are ready to use without internet.',
+      btnUpdate: 'Update texts',
+      btnClear: 'Delete offline data',
+      iosGuide: '1. Tap the <strong>Share</strong> button (square with upward arrow) in Safari.<br>2. Select <strong>"Add to Home Screen"</strong>.',
+      close: 'Close'
+    },
+    de: {
+      pillOff: 'Offline: Aus',
+      pillOn: 'Offline',
+      idleTitle: 'Offline-Befragung & Studium (Optional)',
+      idleDesc: 'Speichere alle 64 Wilhelm-Hexagramme (ES/EN/DE), Tabellen und das lokale Orakel für den Flugmodus auf deinem Gerät (~24 MB).',
+      btnDownload: 'Offline-Bibliothek laden (~24 MB)',
+      btnInstall: 'App installieren',
+      dlTitle: 'Offline-Bibliothek wird gespeichert...',
+      dlDesc: 'Lass diesen Tab einige Sekunden geöffnet, bis der Download abgeschlossen ist.',
+      activeTitle: 'Offline-Modus aktiv',
+      activeDesc: 'Orakel, PDF-Generator, Tabellen und alle 192 Hexagramm-Texte stehen ohne Internetverbindung bereit.',
+      btnUpdate: 'Texte aktualisieren',
+      btnClear: 'Offline-Daten löschen',
+      iosGuide: '1. Tippe in Safari auf <strong>Teilen</strong> (Quadrat mit Pfeil nach oben).<br>2. Wähle <strong>„Zum Home-Bildschirm“</strong>.',
+      close: 'Schließen'
+    }
+  };
+
+  const t = I18N[lang] || I18N.es;
+  let deferredPrompt = null;
+  let status = 'idle'; // 'idle' | 'downloading' | 'active'
+  let progress = { done: 0, total: 214 };
+  let sizeLabel = '24 MB';
+  let showIosHelp = false;
+
+  const isStandalone =
+    window.matchMedia('(display-mode: standalone)').matches ||
+    window.navigator.standalone === true;
+  const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+
+  function shouldShowInlineCard() {
+    if (document.getElementById('pwa-offline-slot')) return true;
+    const path = window.location.pathname.toLowerCase();
+    if (/^\/(en|de)?\/?$/.test(path)) {
+      return true;
+    }
+    if (/(^|\/)(consulta-iching|iching-consultation|iging-befragung|objetos-perdidos|lost-objects|verlorene-objekte|consulta-oraculo|oracle-consultation|orakel-befragung)(\/|$)/.test(path)) {
+      return true;
+    }
+    if (/(^|\/)(hexagramas|hexagrams|hexagramme|tablas|tables|tabellen)(\/|$)/.test(path) || /(^|\/)(tabla|table|tabelle)-/.test(path)) {
+      return true;
+    }
+    return false;
+  }
+
+  async function computeExactCacheBytes(cacheKeys) {
+    let totalBytes = 0;
+    for (const key of cacheKeys) {
+      const cache = await caches.open(key);
+      const requests = await cache.keys();
+      for (const req of requests) {
+        const res = await cache.match(req);
+        if (!res) continue;
+        const cl = res.headers.get('content-length');
+        if (cl && !Number.isNaN(Number(cl))) {
+          totalBytes += Number(cl);
+        } else {
+          const buf = await res.arrayBuffer();
+          totalBytes += buf.byteLength;
+        }
+      }
+    }
+    return totalBytes;
+  }
+
+  async function refreshState() {
+    if (!('caches' in window)) return;
+    const keys = await caches.keys();
+    const appKeys = keys.filter((k) => k.startsWith(CACHE_PREFIX));
+    if (appKeys.length > 0) {
+      status = 'active';
+      try {
+        const bytes = await computeExactCacheBytes(appKeys);
+        if (bytes > 500 * 1024) {
+          sizeLabel = `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+        }
+      } catch (_) {}
+    } else if (status !== 'downloading') {
+      status = 'idle';
+    }
+    render();
+  }
+
+  function sendSwMessage(msg) {
+    if (navigator.serviceWorker && navigator.serviceWorker.controller) {
+      navigator.serviceWorker.controller.postMessage(msg);
+    } else if (navigator.serviceWorker) {
+      navigator.serviceWorker.ready.then((reg) => {
+        if (reg.active) reg.active.postMessage(msg);
+      });
+    }
+  }
+
+  async function startDownload() {
+    status = 'downloading';
+    progress = { done: 0, total: 214 };
+    render();
+    if (navigator.storage && navigator.storage.persist) {
+      try { await navigator.storage.persist(); } catch (_) {}
+    }
+    sendSwMessage({ type: 'START_PRECACHE' });
+  }
+
+  function clearOffline() {
+    sendSwMessage({ type: 'CLEAR_CACHE' });
+  }
+
+  async function triggerInstall() {
+    if (deferredPrompt) {
+      deferredPrompt.prompt();
+      const choice = await deferredPrompt.userChoice;
+      deferredPrompt = null;
+      if (choice && choice.outcome === 'accepted' && status === 'idle') {
+        startDownload();
+      }
+      render();
+    } else if (isIos && !isStandalone) {
+      showIosHelp = !showIosHelp;
+      render();
+    }
+  }
+
+  function buildCardInner() {
+    const canInstall = !isStandalone && (Boolean(deferredPrompt) || isIos);
+
+    if (status === 'downloading') {
+      const pct = progress.total > 0 ? Math.min(100, Math.round((progress.done / progress.total) * 100)) : 0;
+      return `
+        <h4>⏳ ${t.dlTitle}</h4>
+        <div class="ichingon-progress-wrap">
+          <div class="ichingon-progress-bar" style="width:${pct}%"></div>
+        </div>
+        <p style="margin-bottom:0">${pct}% (${progress.done} / ${progress.total}) — ${t.dlDesc}</p>
+      `;
+    }
+
+    if (status === 'active') {
+      return `
+        <h4>🟢 ${t.activeTitle} (${sizeLabel})</h4>
+        <p>${t.activeDesc}</p>
+        <div class="ichingon-offline-actions">
+          <button type="button" class="ichingon-btn" data-action="update">↻ ${t.btnUpdate}</button>
+          <button type="button" class="ichingon-btn ichingon-btn-danger" data-action="clear">🗑 ${t.btnClear}</button>
+        </div>
+      `;
+    }
+
+    return `
+      <h4>📖 ${t.idleTitle}</h4>
+      <p>${t.idleDesc}</p>
+      <div class="ichingon-offline-actions">
+        <button type="button" class="ichingon-btn ichingon-btn-primary" data-action="download">⬇ ${t.btnDownload}</button>
+        ${canInstall ? `<button type="button" class="ichingon-btn" data-action="install">📲 ${t.btnInstall}</button>` : ''}
+      </div>
+      ${showIosHelp ? `<div class="ichingon-ios-box">${t.iosGuide}</div>` : ''}
+    `;
+  }
+
+  function bindActions(root) {
+    if (!root) return;
+    const dl = root.querySelector('[data-action="download"]');
+    const up = root.querySelector('[data-action="update"]');
+    const cl = root.querySelector('[data-action="clear"]');
+    const ins = root.querySelector('[data-action="install"]');
+    if (dl) dl.onclick = startDownload;
+    if (up) up.onclick = startDownload;
+    if (cl) cl.onclick = clearOffline;
+    if (ins) ins.onclick = triggerInstall;
+  }
+
+  function render() {
+    const pill = document.getElementById('ichingon-offline-pill');
+    if (pill) {
+      pill.className = status === 'active' ? 'is-active' : '';
+      const label = status === 'active' ? `${t.pillOn}: ${sizeLabel}` : t.pillOff;
+      pill.innerHTML = `<span class="dot"></span><span>${label}</span>`;
+    }
+
+    const card = document.getElementById('ichingon-offline-card');
+    if (card) {
+      card.innerHTML = buildCardInner();
+      bindActions(card);
+    }
+
+    const modalBody = document.getElementById('ichingon-offline-modal-body');
+    if (modalBody) {
+      modalBody.innerHTML = buildCardInner();
+      bindActions(modalBody);
+    }
+  }
+
+  function mountUI() {
+    const headerNav =
+      document.querySelector('header .main-menu > nav > div:last-child') ||
+      document.querySelector('header nav') ||
+      document.querySelector('.main-menu') ||
+      document.querySelector('header');
+    if (headerNav && !document.getElementById('ichingon-offline-pill')) {
+      const pill = document.createElement('button');
+      pill.id = 'ichingon-offline-pill';
+      pill.type = 'button';
+      pill.onclick = function () {
+        const card = document.getElementById('ichingon-offline-card');
+        if (card) {
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          const modal = document.getElementById('ichingon-offline-modal');
+          if (modal) modal.classList.add('is-open');
+        }
+      };
+      headerNav.appendChild(pill);
+    }
+
+    if (shouldShowInlineCard() && !document.getElementById('ichingon-offline-card')) {
+      const explicitSlot = document.getElementById('pwa-offline-slot');
+      const article = document.querySelector('article');
+      const target = explicitSlot || article || document.querySelector('#main-content, main');
+      if (target) {
+        const card = document.createElement('section');
+        card.id = 'ichingon-offline-card';
+        if (!explicitSlot && !article) {
+          card.style.maxWidth = '52rem';
+          card.style.marginLeft = 'auto';
+          card.style.marginRight = 'auto';
+        }
+        target.appendChild(card);
+      }
+    }
+
+    if (!document.getElementById('ichingon-offline-modal')) {
+      const modal = document.createElement('div');
+      modal.id = 'ichingon-offline-modal';
+      modal.innerHTML = `
+        <div id="ichingon-offline-modal-inner">
+          <div id="ichingon-offline-modal-body"></div>
+          <div style="margin-top:0.9rem;text-align:right">
+            <button type="button" class="ichingon-btn" id="ichingon-offline-modal-close">${t.close}</button>
+          </div>
+        </div>
+      `;
+      modal.onclick = function (e) {
+        if (e.target === modal) modal.classList.remove('is-open');
+      };
+      document.body.appendChild(modal);
+      document.getElementById('ichingon-offline-modal-close').onclick = function () {
+        modal.classList.remove('is-open');
+      };
+    }
+
+    render();
+  }
+
+  window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    render();
+  });
+
+  window.addEventListener('appinstalled', () => {
+    deferredPrompt = null;
+    render();
+  });
+
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.addEventListener('message', (event) => {
+      const data = event.data || {};
+      if (data.type === 'PRECACHE_PROGRESS') {
+        status = 'downloading';
+        progress = { done: data.done, total: data.total };
+        render();
+      } else if (data.type === 'PRECACHE_COMPLETE') {
+        refreshState();
+      } else if (data.type === 'CACHE_CLEARED') {
+        status = 'idle';
+        sizeLabel = '24 MB';
+        render();
+      }
+    });
+  }
+
+  function initPwaUi() {
+    mountUI();
+    refreshState();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initPwaUi);
+  } else {
+    initPwaUi();
+  }
+})();
+</script>

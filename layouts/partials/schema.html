@@ -11,11 +11,11 @@
       "@id": {{ printf "%s#website" site.Home.Permalink | safeURL }},
       "name": "{{ .Site.Title | safeJS }}",
       {{- if eq $lang "es" }}
-      "description": "Plataforma de consulta del I Ching y Liu Yao con cálculo determinista en el cliente, IA constreñida sin adulación ni rastreo, y repositorio completo de los 64 hexagramas de Richard Wilhelm y ensayos originales.",
+      "description": "Plataforma PWA de consulta del I Ching y Liu Yao con cálculo determinista en el cliente, modo sin conexión opcional, IA constreñida sin adulación ni rastreo, y repositorio completo de los 64 hexagramas de Richard Wilhelm y ensayos originales.",
       {{- else if eq $lang "de" }}
-      "description": "Plattform für I-Ging- und Liu-Yao-Konsultationen mit clientseitiger deterministischer Berechnung, eingeschränkter KI ohne Schmeichelei oder Tracking sowie vollständigem Repository der 64 Hexagramme nach Richard Wilhelm und eigenen Essays.",
+      "description": "PWA-Plattform für I-Ging- und Liu-Yao-Konsultationen mit clientseitiger deterministischer Berechnung, optionalem Offline-Modus, eingeschränkter KI ohne Schmeichelei oder Tracking sowie vollständigem Repository der 64 Hexagramme nach Richard Wilhelm und eigenen Essays.",
       {{- else }}
-      "description": "I Ching and Liu Yao consultation platform with client-side deterministic calculation, constrained anti-sycophancy AI, zero-tracking privacy, and a complete study repository of Richard Wilhelm's 64 hexagrams and original essays.",
+      "description": "PWA I Ching and Liu Yao consultation platform with client-side deterministic calculation, opt-in offline mode, constrained anti-sycophancy AI, zero-tracking privacy, and a complete study repository of Richard Wilhelm's 64 hexagrams and original essays.",
       {{- end }}
       {{ with .Site.Language.Locale }}"inLanguage": "{{ . }}",{{ end }}
       "url": {{ site.Home.Permalink | safeURL }},
@@ -54,6 +54,7 @@
         "Richard Wilhelm",
         "protocolo CSHC",
         "Dài Líng Nà",
+        "PWA offline",
         "privacidad"
       ]
       {{- else if eq $lang "de" }}
@@ -69,6 +70,7 @@
         "Richard Wilhelm",
         "CSHC-Protokoll",
         "Dài Líng Nà",
+        "Offline PWA",
         "Datenschutz"
       ]
       {{- else }}
@@ -83,6 +85,7 @@
         "Richard Wilhelm",
         "CSHC protocol",
         "Dài Líng Nà",
+        "offline PWA",
         "privacy"
       ]
       {{- end }},
@@ -92,22 +95,25 @@
         "https://github.com/ichingon/ichingon.github.io",
         "https://t.me/ElIChingon",
         "https://www.reddit.com/user/El_I_Chingon/",
+        "https://www.pinterest.com/dailingnaiching/",
         "https://doi.org/10.5281/zenodo.24483432",
         "https://doi.org/10.5281/zenodo.24958754"
       ]
     },
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
+      "@type": ["WebApplication", "SoftwareApplication"],
       "@id": {{ printf "%s#app" site.Home.Permalink | safeURL }},
       "name": "El I Chingón",
-      "operatingSystem": "Web, PWA",
+      "operatingSystem": "Web, PWA, Android, iOS, Windows, macOS, Linux",
+      "browserRequirements": "Requires JavaScript, HTML5, Service Worker",
       "applicationCategory": "LifestyleApplication",
       {{- if eq $lang "es" }}
-      "description": "Herramienta de consulta del I Ching y Liu Yao con cálculo determinista en el cliente fuera de la IA, inyección previa de textos canónicos de Richard Wilhelm e interpretación por IA constreñida sin adulación (protocolo CSHC), con entropía cinestésica o entrada manual, informes multipágina en PDF, privacidad sin cuentas ni rastreo y repositorio completo de estudio.",
+      "description": "Aplicación web progresiva (PWA) instalable de consulta del I Ching y Liu Yao con cálculo determinista en el cliente fuera de la IA, modo sin conexión opcional bajo demanda, inyección previa de textos canónicos de Richard Wilhelm e interpretación por IA constreñida sin adulación (protocolo CSHC), con entropía cinestésica o entrada manual, informes multipágina en PDF reimportables y privacidad sin cuentas ni rastreo.",
       "keywords": [
         "I Ching",
-        "app I Ching",
+        "app I Ching offline",
+        "PWA I Ching",
         "consulta oracular I Ching",
         "Liu Yao",
         "entropía cinestésica",
@@ -116,19 +122,21 @@
         "El I Chingón"
       ],
       "featureList": [
+        "PWA instalable con modo sin conexión opcional (descarga bajo demanda de los 64 hexagramas en 3 idiomas y generador PDF local)",
         "Cálculo determinista en el cliente de hexagramas, líneas móviles y tablas Liu Yao fuera de la IA",
         "Inyección previa de los textos canónicos de Richard Wilhelm e IA constreñida anti-complacencia (protocolo CSHC)",
         "Captura de Entropía Cinestésica (KEC) y entrada manual de tiradas físicas",
-        "Informe descargable en PDF de varias páginas en dos versiones: gratuita (datos y textos) y completa (con interpretación de IA)",
+        "Informe descargable en PDF de varias páginas en dos versiones: gratuita offline (con metadatos reimportables) y completa (con interpretación de IA)",
         "Privacidad estricta sin inicio de sesión, cookies ni rastreo",
         "Repositorio completo de los 64 hexagramas, tabla de correspondencias estructurales y ensayos originales"
       ]
       {{- else if eq $lang "de" }}
-      "description": "I-Ging- und Liu-Yao-Konsultationswerkzeug mit clientseitiger deterministischer Berechnung außerhalb der KI, vorab eingespeisten kanonischen Texten von Richard Wilhelm und eingeschränkter KI-Deutung ohne Schmeichelei (CSHC-Protokoll), mit kinästhetischer Entropie oder manueller Eingabe, mehrseitigen PDF-Berichten, Privatsphäre ohne Konto oder Tracking sowie vollständigem Studien-Repository.",
+      "description": "Installierbare Progressive Web App (PWA) für I-Ging- und Liu-Yao-Konsultationen mit clientseitiger deterministischer Berechnung außerhalb der KI, optionalem Offline-Modus auf Abruf, vorab eingespeisten kanonischen Texten von Richard Wilhelm und eingeschränkter KI-Deutung ohne Schmeichelei (CSHC-Protokoll), mit kinästhetischer Entropie oder manueller Eingabe, reimportierbaren mehrseitigen PDF-Berichten sowie Privatsphäre ohne Konto oder Tracking.",
       "keywords": [
         "I Ging",
         "I Ching",
-        "I Ging App",
+        "I Ging App offline",
+        "I Ging PWA",
         "I Ging Orakel",
         "Liu Yao",
         "kinästhetische Entropie",
@@ -137,18 +145,20 @@
         "El I Chingón"
       ],
       "featureList": [
+        "Installierbare PWA mit optionalem Offline-Modus (On-Demand-Download aller 64 Hexagramme in 3 Sprachen und lokaler PDF-Erstellung)",
         "Clientseitige deterministische Berechnung von Hexagrammen, beweglichen Linien und Liu-Yao-Tabellen außerhalb der KI",
         "Vorab-Einspeisung der kanonischen Texte von Richard Wilhelm und eingeschränkte Anti-Schmeichelei-KI (CSHC-Protokoll)",
         "Kinästhetische Entropieerfassung (KEC) und manuelle Eingabe physischer Würfe",
-        "Mehrseitiger PDF-Bericht in zwei Versionen: kostenlos (Ziehungsdaten und Texte) und vollständig (mit KI-Deutung)",
+        "Mehrseitiger PDF-Bericht in zwei Versionen: kostenlos offline (mit reimportierbaren Metadaten) und vollständig (mit KI-Deutung)",
         "Strikte Privatsphäre ohne Login, Cookies oder Tracking",
         "Vollständiges Repository der 64 Hexagramme, strukturelle Korrespondenztabelle und eigene Essays"
       ]
       {{- else }}
-      "description": "I Ching and Liu Yao consultation tool with client-side deterministic calculation outside the LLM, pre-resolved injection of Richard Wilhelm's canonical texts, and constrained anti-sycophancy AI interpretation (CSHC protocol), featuring kinesthetic entropy or manual input, multi-page PDF reports, zero-login/zero-tracking privacy, and a complete study repository.",
+      "description": "Installable Progressive Web App (PWA) for I Ching and Liu Yao consultations with client-side deterministic calculation outside the LLM, opt-in offline mode, pre-resolved injection of Richard Wilhelm's canonical texts, and constrained anti-sycophancy AI interpretation (CSHC protocol), featuring kinesthetic entropy or manual input, re-importable multi-page PDF reports, and zero-login/zero-tracking privacy.",
       "keywords": [
         "I Ching",
-        "I Ching app",
+        "offline I Ching app",
+        "I Ching PWA",
         "I Ching oracle",
         "Liu Yao",
         "kinesthetic entropy",
@@ -157,10 +167,11 @@
         "El I Chingón"
       ],
       "featureList": [
+        "Installable PWA with opt-in offline mode (on-demand download of all 64 hexagrams in 3 languages and local PDF engine)",
         "Client-side deterministic calculation of hexagrams, moving lines, and Liu Yao tables outside the LLM",
         "Pre-resolved injection of Richard Wilhelm's canonical texts and constrained anti-sycophancy AI (CSHC protocol)",
         "Kinesthetic Entropy Capture (KEC) and manual input for physical casts",
-        "Multi-page downloadable PDF report in two versions: free (cast data and canonical texts) and full (with AI interpretation)",
+        "Multi-page downloadable PDF report in two versions: free offline (with re-importable cast metadata) and full (with AI interpretation)",
         "Strict privacy with no logins, cookies, or tracking",
         "Full repository of the 64 hexagrams, structural correspondence table, and original essays"
       ]
@@ -192,9 +203,9 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": ["WebApplication", "SoftwareApplication"],
     "@id": {{ printf "%s#app" .Permalink | safeURL }},
-    "name": {{ if eq $lang "es" }}"Consulta de I Ching Online - El I Chingón"{{ else if eq $lang "de" }}"I Ging Online-Befragung - El I Chingón"{{ else }}"I Ching Online Consultation - El I Chingón"{{ end }},
+    "name": {{ if eq $lang "es" }}"Consulta de I Ching Online y Offline - El I Chingón"{{ else if eq $lang "de" }}"I Ging Online- & Offline-Befragung - El I Chingón"{{ else }}"I Ching Online & Offline Consultation - El I Chingón"{{ end }},
     "alternateName": [
       "El I Chingón",
       "El I Chingon",
@@ -209,11 +220,14 @@
       "https://en.wikipedia.org/wiki/Divination",
       "https://en.wikipedia.org/wiki/Decision-making"
     ],
-    "operatingSystem": "Web, PWA, iOS, Android",
+    "operatingSystem": "Web, PWA, iOS, Android, Windows, macOS, Linux",
+    "browserRequirements": "Requires JavaScript, HTML5, Service Worker",
     "description": "{{ .Description | safeJS }}",
     {{- if eq $lang "es" }}
     "keywords": [
       "consultar I Ching online",
+      "consultar I Ching sin internet",
+      "I Ching offline PWA",
       "tirar monedas I Ching",
       "I Ching sin monedas",
       "tallos de milenrama I Ching",
@@ -225,6 +239,8 @@
     {{- else if eq $lang "de" }}
     "keywords": [
       "I Ging online befragen",
+      "I Ging offline befragen",
+      "I Ging PWA",
       "I Ging Münzen werfen",
       "I Ging ohne Münzen",
       "Schafgarbenstängel I Ging",
@@ -236,6 +252,8 @@
     {{- else }}
     "keywords": [
       "I Ching consultation online",
+      "offline I Ching consultation",
+      "I Ching PWA",
       "I Ching coin toss",
       "cast I Ching without coins",
       "yarrow stalks I Ching",
@@ -259,56 +277,56 @@
     {{- if eq $lang "es" }}
     "offers": {
       "@type": "Offer",
-      "name": "Informe clásico gratuito en PDF y lectura IA opcional",
+      "name": "Informe clásico gratuito en PDF (online y offline) y lectura IA opcional",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Generación de hexagrama e informe multipágina gratuito en PDF (datos de la tirada y textos canónicos), más hasta 10 lecturas diarias gratuitas con interpretación de IA en PDF y vales prepagos opcionales sin registro.",
+      "description": "Generación de hexagrama e informe multipágina gratuito en PDF (funciona sin conexión en modo PWA) con metadatos reimportables, más hasta 10 lecturas diarias gratuitas con interpretación de IA en PDF y vales prepagos opcionales sin registro.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
       "Cálculo determinista en el cliente de hexagramas, líneas móviles y correspondencias fuera de la IA",
+      "Funciona sin conexión a internet (modo PWA Opt-In) para generar tiradas y descargar el informe PDF canónico",
+      "Reimportación de informes PDF generados sin conexión para solicitar interpretación por IA al recuperar internet",
       "Inyección previa de los textos canónicos exactos (Richard Wilhelm) para evitar alucinaciones de cálculo y de texto",
       "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC) o entrada manual de monedas físicas y tallos de milenrama",
-      "Informe descargable en PDF de varias páginas en dos versiones: gratuita (datos de la tirada y textos) y completa (con interpretación asistida por IA)",
       "Interpretación opcional por IA constreñida anti-complacencia (protocolo CSHC)",
-      "Sin registro de cuenta, sin rastreo ni cookies",
-      "PWA instalable y código abierto"
+      "Sin registro de cuenta, sin rastreo ni cookies"
     ]
     {{- else if eq $lang "de" }}
     "offers": {
       "@type": "Offer",
-      "name": "Kostenloser klassischer PDF-Bericht und optionale KI-Deutung",
+      "name": "Kostenloser klassischer PDF-Bericht (online & offline) und optionale KI-Deutung",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Kostenlose Hexagramm-Erstellung und mehrseitiger kostenloser PDF-Bericht (Ziehungsdaten und kanonische Texte), plus bis zu 10 kostenlose KI-Deutungen pro Tag als PDF sowie optionale Gutscheine ohne Konto.",
+      "description": "Kostenlose Hexagramm-Erstellung und mehrseitiger kostenloser PDF-Bericht (offlinefähig als PWA) mit reimportierbaren Metadaten, plus bis zu 10 kostenlose KI-Deutungen pro Tag als PDF sowie optionale Gutscheine ohne Konto.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
       "Clientseitige deterministische Berechnung von Hexagrammen, beweglichen Linien und Zuordnungen außerhalb der KI",
+      "Vollständig offline nutzbar (Opt-In PWA-Modus) für Ziehungen und den kostenlosen kanonischen PDF-Bericht",
+      "Re-Import von offline erstellten PDF-Berichten zur nachträglichen KI-Deutung bei bestehender Internetverbindung",
       "Vorab-Einspeisung der exakten kanonischen Texte (Richard Wilhelm) zur Vermeidung von Rechen- und Texthalluzinationen",
       "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC) oder manuelle Eingabe eigener Münzen und Schafgarbenstängel",
-      "Mehrseitiger herunterladbarer PDF-Bericht in zwei Versionen: kostenlos (Ziehungsdaten und Texte) und vollständig (mit KI-gestützter Deutung)",
       "Optionale Deutung durch eingeschränkte Anti-Schmeichelei-KI (CSHC-Protokoll)",
-      "Kein Login, kein Tracking und keine Cookies",
-      "Installierbare PWA und Open Source"
+      "Kein Login, kein Tracking und keine Cookies"
     ]
     {{- else }}
     "offers": {
       "@type": "Offer",
-      "name": "Free Classic PDF Report and Optional AI Reading",
+      "name": "Free Classic PDF Report (Online & Offline) and Optional AI Reading",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free hexagram casting and multi-page free PDF report (cast data and canonical texts), plus up to 10 free AI-assisted PDF readings per day and optional prepaid vouchers without sign-up.",
+      "description": "Free hexagram casting and multi-page free PDF report (works offline in PWA mode) with re-importable cast metadata, plus up to 10 free AI-assisted PDF readings per day and optional prepaid vouchers without sign-up.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
       "Client-side deterministic calculation of hexagrams, moving lines, and mappings outside the LLM",
+      "Works offline (Opt-In PWA mode) to cast hexagrams and download the free canonical Richard Wilhelm PDF report",
+      "Re-import of offline-generated PDF reports to request AI interpretation once back online",
       "Pre-resolved injection of exact canonical texts (Richard Wilhelm) to prevent calculation and text hallucinations",
       "Coinless casting via Kinesthetic Entropy Capture (KEC) or manual input for physical coins and yarrow stalks",
-      "Multi-page downloadable PDF report in two versions: free (cast data and canonical texts) and full (with AI-assisted interpretation)",
       "Optional interpretation by constrained anti-sycophancy AI (CSHC protocol)",
-      "No login required, no tracking or cookies",
-      "Installable PWA and open source"
+      "No login required, no tracking or cookies"
     ]
     {{- end }}
   }
@@ -318,7 +336,7 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": ["WebApplication", "SoftwareApplication"],
     "@id": {{ printf "%s#app" .Permalink | safeURL }},
     "name": {{ if eq $lang "es" }}"Búsqueda de Objetos Perdidos (Liu Yao) - El I Chingón"{{ else if eq $lang "de" }}"Suche nach verlorenen Gegenständen (Liu Yao) - El I Chingón"{{ else }}"Lost Object Search (Liu Yao) - El I Chingón"{{ end }},
     "alternateName": [
@@ -335,12 +353,14 @@
       "https://en.wikipedia.org/wiki/Wen_Wang_Gua",
       "https://en.wikipedia.org/wiki/Divination"
     ],
-    "operatingSystem": "Web, PWA, iOS, Android",
+    "operatingSystem": "Web, PWA, iOS, Android, Windows, macOS, Linux",
+    "browserRequirements": "Requires JavaScript, HTML5, Service Worker",
     "description": "{{ .Description | safeJS }}",
     {{- if eq $lang "es" }}
     "keywords": [
       "buscar objetos perdidos I Ching",
       "Liu Yao objetos perdidos",
+      "Liu Yao offline PWA",
       "Wen Wang Gua",
       "tirar monedas Liu Yao",
       "I Ching",
@@ -350,6 +370,7 @@
     "keywords": [
       "verlorene Gegenstände I Ging",
       "Liu Yao",
+      "Liu Yao offline PWA",
       "Wen Wang Gua",
       "Liu Yao Münzen",
       "I Ging",
@@ -359,6 +380,7 @@
     "keywords": [
       "find lost objects I Ching",
       "Liu Yao lost items",
+      "offline Liu Yao PWA",
       "Wen Wang Gua",
       "Liu Yao coin cast",
       "I Ching",
@@ -379,58 +401,96 @@
     {{- if eq $lang "es" }}
     "offers": {
       "@type": "Offer",
-      "name": "Tabla técnica gratuita en PDF y lectura IA opcional",
+      "name": "Tabla técnica gratuita en PDF (online y offline) y lectura IA opcional",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Tabla completa de seis líneas e informe multipágina gratuito en PDF, más hasta 10 lecturas diarias gratuitas de Liu Yao con interpretación de IA en PDF y vales prepagos opcionales sin registro.",
+      "description": "Tabla completa de seis líneas e informe multipágina gratuito en PDF (funciona sin conexión en modo PWA) con metadatos reimportables, más hasta 10 lecturas diarias gratuitas de Liu Yao con interpretación de IA en PDF y vales prepagos opcionales sin registro.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
       "Método Liu Yao (Wen Wang Gua) para búsqueda de objetos perdidos",
       "Cálculo determinista previo de toda la tabla de correspondencias Liu Yao fuera de la IA para evitar alucinaciones de cálculo",
+      "Funciona sin conexión a internet (modo PWA Opt-In) para calcular la tabla Liu Yao y descargar el informe PDF gratuito",
+      "Reimportación de informes PDF generados sin conexión para solicitar interpretación por IA al recuperar internet",
       "Consulta sin monedas mediante Captura de Entropía Cinestésica (KEC) o entrada manual para monedas propias y tiradas previas",
-      "Informe descargable en PDF de varias páginas en dos versiones: gratuita (datos de la tirada y tabla Liu Yao) y completa (con interpretación asistida por IA)",
       "Interpretación opcional por IA constreñida bajo el protocolo CSHC",
-      "Sin registro de cuenta, sin rastreo ni cookies",
-      "PWA instalable y código abierto"
+      "Sin registro de cuenta, sin rastreo ni cookies"
     ]
     {{- else if eq $lang "de" }}
     "offers": {
       "@type": "Offer",
-      "name": "Kostenlose Linientabelle als PDF und optionale KI-Deutung",
+      "name": "Kostenlose Linientabelle als PDF (online & offline) und optionale KI-Deutung",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Kostenlose vollständige Sechs-Linien-Tabelle als mehrseitiges PDF, plus bis zu 10 kostenlose KI-gestützte Liu-Yao-Deutungen pro Tag als PDF und optionale Gutscheine ohne Konto.",
+      "description": "Kostenlose vollständige Sechs-Linien-Tabelle als mehrseitiges PDF (offlinefähig als PWA) mit reimportierbaren Metadaten, plus bis zu 10 kostenlose KI-gestützte Liu-Yao-Deutungen pro Tag als PDF und optionale Gutscheine ohne Konto.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
       "Liu-Yao-Methode (Wen Wang Gua) zur Suche nach verlorenen Gegenständen",
       "Vorab deterministisch berechnete vollständige Liu-Yao-Zuordnungstabelle außerhalb der KI zur Vermeidung von Rechenhalluzinationen",
+      "Offline nutzbar (Opt-In PWA-Modus) zur Berechnung der Liu-Yao-Tabelle und Erstellung des kostenlosen PDF-Berichts",
+      "Re-Import von offline erstellten PDF-Berichten zur nachträglichen KI-Deutung bei bestehender Internetverbindung",
       "Befragung ohne Münzen durch kinästhetische Entropieerfassung (KEC) oder manuelle Eingabe für eigene Münzen und frühere Würfe",
-      "Mehrseitiger herunterladbarer PDF-Bericht in zwei Versionen: kostenlos (Ziehungsdaten und Liu-Yao-Tabelle) und vollständig (mit KI-gestützter Deutung)",
-      "Optionale Deutung durch eingeschränkte KI nach der CSHC-Protokoll",
-      "Kein Login, kein Tracking und keine Cookies",
-      "Installierbare PWA und Open Source"
+      "Optionale Deutung durch eingeschränkte KI nach dem CSHC-Protokoll",
+      "Kein Login, kein Tracking und keine Cookies"
     ]
     {{- else }}
     "offers": {
       "@type": "Offer",
-      "name": "Free Line Table PDF and Optional AI Reading",
+      "name": "Free Line Table PDF (Online & Offline) and Optional AI Reading",
       "price": "0",
       "priceCurrency": "USD",
-      "description": "Free complete six-line hexagram table in a multi-page PDF, plus up to 10 free AI-assisted Liu Yao PDF readings per day and optional prepaid vouchers without sign-up.",
+      "description": "Free complete six-line hexagram table in a multi-page PDF (works offline in PWA mode) with re-importable metadata, plus up to 10 free AI-assisted Liu Yao PDF readings per day and optional prepaid vouchers without sign-up.",
       "availability": "https://schema.org/InStock"
     },
     "featureList": [
       "Liu Yao (Wen Wang Gua) method for lost object searches",
       "Pre-computed deterministic generation of the full Liu Yao correspondence table outside the LLM to prevent calculation hallucinations",
+      "Works offline (Opt-In PWA mode) to compute the Liu Yao table and download the free multi-page PDF report",
+      "Re-import of offline-generated PDF reports to request AI interpretation once back online",
       "Coinless casting via Kinesthetic Entropy Capture (KEC) or manual input for physical coins and previous casts",
-      "Multi-page downloadable PDF report in two versions: free (cast data and Liu Yao table) and full (with AI-assisted interpretation)",
       "Optional interpretation by constrained AI under the CSHC protocol",
-      "No login required, no tracking or cookies",
-      "Installable PWA and open source"
+      "No login required, no tracking or cookies"
     ]
     {{- end }}
+  }
+  </script>
+
+{{ else if eq .Type "consulta-oraculo" -}}
+  {{- $ichingUrl := printf "%sconsulta-iching/" site.Home.Permalink -}}
+  {{- $liuyaoUrl := printf "%sobjetos-perdidos/" site.Home.Permalink -}}
+  {{- if eq $lang "en" -}}
+    {{- $ichingUrl = printf "%siching-consultation/" site.Home.Permalink -}}
+    {{- $liuyaoUrl = printf "%slost-objects/" site.Home.Permalink -}}
+  {{- else if eq $lang "de" -}}
+    {{- $ichingUrl = printf "%siging-befragung/" site.Home.Permalink -}}
+    {{- $liuyaoUrl = printf "%sverlorene-objekte/" site.Home.Permalink -}}
+  {{- end -}}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": {{ .Permalink }},
+    "name": "{{ .Title | safeJS }}",
+    "description": "{{ .Description | safeJS }}",
+    "url": {{ .Permalink }},
+    "inLanguage": "{{ .Site.Language.Locale }}",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": {{ printf "%s#website" site.Home.Permalink | safeURL }}
+    },
+    "hasPart": [
+      {
+        "@type": ["WebApplication", "SoftwareApplication"],
+        "@id": {{ printf "%s#app" $ichingUrl | safeURL }},
+        "url": {{ $ichingUrl }}
+      },
+      {
+        "@type": ["WebApplication", "SoftwareApplication"],
+        "@id": {{ printf "%s#app" $liuyaoUrl | safeURL }},
+        "url": {{ $liuyaoUrl }}
+      }
+    ]
   }
   </script>
 
@@ -467,7 +527,9 @@
       "https://www.trustpilot.com/review/elichingon.com",
       "https://github.com/ichingon/ichingon.github.io",
       "https://t.me/ElIChingon",
-      "https://www.reddit.com/user/El_I_Chingon/"
+      "https://www.reddit.com/user/El_I_Chingon/",
+      "https://www.pinterest.com/dailingnaiching/",
+      "https://independent.academia.edu/D%C3%A0iL%C3%ADngN%C3%A0"
     ]
   }
   </script>

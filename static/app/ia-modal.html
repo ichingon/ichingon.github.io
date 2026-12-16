@@ -30,10 +30,9 @@
     padding: 24px;
     border-radius: 4px;
     box-sizing: border-box;
-    position: relative; /* Clave para el posicionamiento absoluto del botón */
+    position: relative;
   }
 
-  /* Botón de cierre absoluto garantizado en la esquina */
   .close-btn-abs {
     position: absolute;
     top: 12px;
@@ -60,7 +59,7 @@
 
   .modal-header {
     margin-bottom: 6px;
-    padding-right: 30px; /* Espacio para que el título largo no pise el botón absoluto */
+    padding-right: 30px;
   }
 
   .title { font-size: 1.1rem; margin: 0; color: #fff; text-align: center; }
@@ -250,8 +249,8 @@
       </div>
 
       <div class="form-group">
-        <label class="form-label" id="lblContextTitle">Contexto detallado de tu situación (Opcional):</label>
-        <textarea id="userContext" class="form-textarea" maxlength="800" placeholder="Ej: Estoy evaluando cambiar de empleo pero me preocupa la estabilidad familiar..."></textarea>
+        <label class="form-label" id="lblContextTitle">Pregunta o contexto detallado de tu situación *:</label>
+        <textarea id="userContext" class="form-textarea" required maxlength="800" placeholder="Ej: Estoy evaluando cambiar de empleo pero me preocupa la estabilidad familiar..."></textarea>
         
         <div class="help-box" id="helpBoxText"></div>
       </div>
@@ -325,9 +324,9 @@
   const i18nTexts = {
     es: {
       title: "Interpretación Asistida por IA",
-      subtitle: "Conecta el oráculo con la realidad de tu pregunta a través de la traducción inteligente (Costo: 1 Crédito).",
+      subtitle: "Conecta el oráculo con la realidad de tu pregunta a través del motor de 黛靈娜 (Costo: 1 Crédito).",
       titleField: "Título de la Consulta:",
-      contextTitle: "Contexto detallado de tu situación (Opcional):",
+      contextTitle: "Pregunta o contexto detallado de tu situación *:",
       contextPlaceholder: "Ej: Estoy evaluando cambiar de empleo pero me preocupa la estabilidad familiar...",
       tip: "<strong>💡 Tip para una mejor lectura:</strong> Describe el contexto de tu tirada. El oráculo ha expuesto las fuerzas en juego; la IA, como cualquier interprete humano, necesita conocer tu dilema real para traducir esas fuerzas a tu situación práctica. Evita preguntas de 'sí o no'.",
       codeTitle: "Código de Gift Card:",
@@ -339,6 +338,7 @@
       errDepleted: "La Gift Card no tiene créditos disponibles.",
       errComplexity: "El oráculo no pudo procesar tu consulta. Esto ocurre si el texto contiene caracteres aleatorios, carece de sentido lógico, o es excesivamente complejo. Por favor, reformula tu pregunta con claridad y vuelve a intentarlo.",
       errServer: "Ocurrió un error en el servidor. Inténtalo de nuevo.",
+      errRequiredContext: "Por favor ingresa tu pregunta o contexto detallado antes de solicitar la interpretación.",
       errLength: "El contexto no puede superar los 800 caracteres.",
       resultTitle: "El Oráculo ha hablado",
       creditsMsg: "Créditos restantes en tu Gift Card: ",
@@ -361,7 +361,7 @@
       title: "AI-Assisted Interpretation",
       subtitle: "Connect the oracle to the reality of your question through intelligent translation (Cost: 1 Credit).",
       titleField: "Consultation Title:",
-      contextTitle: "Detailed context of your situation (Optional):",
+      contextTitle: "Detailed question or context of your situation *:",
       contextPlaceholder: "E.g.: I am considering changing jobs but I worry about family stability...",
       tip: "<strong>💡 Tip for a better reading:</strong> Describe the context of your cast. The oracle has exposed the forces at play; the AI, like any human interpreter, needs to know your real dilemma to translate these forces into your practical situation. Avoid 'yes or no' questions.",
       codeTitle: "Gift Card Code:",
@@ -373,6 +373,7 @@
       errDepleted: "The Gift Card has no available credits.",
       errComplexity: "The oracle could not process your query. This occurs if the text contains random characters, lacks logical sense, or is excessively complex. Please rephrase your question clearly and try again.",
       errServer: "A server error occurred. Please try again.",
+      errRequiredContext: "Please enter your detailed question or context before requesting the interpretation.",
       errLength: "Context cannot exceed 800 characters.",
       resultTitle: "The Oracle has spoken",
       creditsMsg: "Remaining credits on your Gift Card: ",
@@ -395,7 +396,7 @@
       title: "KI-gestützte Interpretation",
       subtitle: "Verbinde das Orakel durch intelligente Übersetzung mit der Realität deiner Frage (Kosten: 1 Credit).",
       titleField: "Titel der Konsultation:",
-      contextTitle: "Detaillierter Kontext deiner Situation (Optional):",
+      contextTitle: "Detaillierte Frage oder Kontext deiner Situation *:",
       contextPlaceholder: "Z.B.: Ich erwäge einen Jobwechsel, mache mir aber Sorgen um die familiäre Stabilität...",
       tip: "<strong>💡 Tipp für eine bessere Lesung:</strong> Beschreibe den Kontext deines Wurfs. Das Orakel hat die wirkenden Kräfte offengelegt; die KI muss, wie jeder menschliche Interpret, dein reales Dilemma kennen, um diese Kräfte auf deine praktische Situation zu übertragen. Vermeide 'Ja oder Nein'-Fragen.",
       codeTitle: "Gift Card Code:",
@@ -407,6 +408,7 @@
       errDepleted: "Die Gift Card hat keine verfügbaren Credits mehr.",
       errComplexity: "Das Orakel konnte deine Abfrage nicht verarbeiten. Dies geschieht, wenn der Text zufällige Zeichen enthält, keinen logischen Sinn ergibt oder übermäßig komplex ist. Bitte formuliere deine Frage klar und versuche es erneut.",
       errServer: "Ein Serverfehler ist aufgetreten. Bitte versuche es erneut.",
+      errRequiredContext: "Bitte gib deine detaillierte Frage oder deinen Kontext ein, bevor du die Interpretation anforderst.",
       errLength: "Der Kontext darf 800 Zeichen nicht überschreiten.",
       resultTitle: "Das Orakel hat gesprochen",
       creditsMsg: "Verbleibende Credits auf deiner Gift Card: ",
@@ -448,6 +450,26 @@
     document.querySelectorAll('.modal-view').forEach(el => el.classList.remove('active'));
     document.getElementById(vistaId).classList.add('active');
   }
+
+  window.syncFromParent = function() {
+    if (!window.parent || !window.parent.appState) return;
+    const st = window.parent.appState;
+    const titleInput = document.getElementById('modalConsultationTitle');
+    const contextInput = document.getElementById('userContext');
+    if (titleInput && st.consultationTitle !== undefined) {
+      titleInput.value = st.consultationTitle;
+    }
+    if (contextInput && st.question !== undefined) {
+      contextInput.value = st.question;
+    }
+  };
+
+  window.addEventListener('message', function(e) {
+    if (e.data && e.data.type === 'SYNC_AI_MODAL') {
+      window.syncFromParent();
+      cambiarVista('aiFormContainer');
+    }
+  });
 
   document.getElementById('lblCodeTitle').innerText = t.lblManualCode;
   const statusMsg = document.getElementById('status-message');
@@ -531,20 +553,29 @@
     });
   }
 
-  if (window.parent && window.parent.appState && window.parent.appState.consultationTitle) {
-    document.getElementById('modalConsultationTitle').value = window.parent.appState.consultationTitle;
-  }
+  window.syncFromParent();
 
   let currentAiResult = null;
 
   window.enviarSolicitudIA = async function(e) {
     e.preventDefault();
 
-    const titleVal = document.getElementById('modalConsultationTitle').value.trim();
-    const contextVal = document.getElementById('userContext').value.trim();
+    const titleInput = document.getElementById('modalConsultationTitle');
+    const contextInput = document.getElementById('userContext');
+    const parentState = (window.parent && window.parent.appState) ? window.parent.appState : null;
+
+    const titleVal = titleInput.value.trim() || (parentState && parentState.consultationTitle ? parentState.consultationTitle.trim() : '');
+    const contextVal = contextInput.value.trim() || (parentState && parentState.question ? parentState.question.trim() : '');
     const codeVal = document.getElementById('giftCode').value.trim();
     const errorDiv = document.getElementById('codeError');
     errorDiv.style.display = 'none';
+
+    if (!contextVal) {
+      errorDiv.textContent = t.errRequiredContext;
+      errorDiv.style.display = 'block';
+      contextInput.focus();
+      return;
+    }
 
     if (contextVal.length > 800) {
       errorDiv.textContent = t.errLength;
@@ -552,10 +583,24 @@
       return;
     }
 
+    // Sincronizar cualquier edición hecha dentro del modal con la ventana padre y el PDF
+    if (parentState) {
+      parentState.consultationTitle = titleVal;
+      parentState.question = contextVal;
+      const parentEditTitle = window.parent.document.getElementById('editAiTitle');
+      const parentEditQ = window.parent.document.getElementById('editAiQuestion');
+      if (parentEditTitle) parentEditTitle.value = titleVal;
+      if (parentEditQ) parentEditQ.value = contextVal;
+    }
+
     let rawTirada = {};
-    try {
-      rawTirada = JSON.parse(sessionStorage.getItem('lastHexagram') || '{}');
-    } catch (err) {}
+    if (parentState && parentState.result && parentState.result.hexagram) {
+      rawTirada = parentState.result;
+    } else {
+      try {
+        rawTirada = JSON.parse(sessionStorage.getItem('lastHexagram') || '{}');
+      } catch (err) {}
+    }
 
     if (!rawTirada.hexagram) {
       alert("No se encontró una tirada activa. Por favor realiza el ritual de entropía primero.");
@@ -569,14 +614,13 @@
     let metodoNormalizado = 'monedas';
     let modoNormalizado = 'progresivo';
 
-    if (window.parent && window.parent.appState) {
-      const state = window.parent.appState;
-      if (state.entryType === 'manual' || rawTirada.method === 'manual') {
+    if (parentState) {
+      if (parentState.entryType === 'manual' || rawTirada.method === 'manual') {
         metodoNormalizado = 'manual';
         modoNormalizado = 'manual';
       } else {
-        if (state.method === 'yarrow' || rawTirada.method === 'yarrow') metodoNormalizado = 'varillas';
-        if (state.mode === 'final' || rawTirada.mode === 'final') modoNormalizado = 'final';
+        if (parentState.method === 'yarrow' || rawTirada.method === 'yarrow') metodoNormalizado = 'varillas';
+        if (parentState.mode === 'final' || rawTirada.mode === 'final') modoNormalizado = 'final';
       }
     }
 
@@ -605,7 +649,7 @@
 
       if (result.success) {
         currentAiResult = result;
-        currentAiResult.question = finalQuestion;
+        currentAiResult.question = contextVal;
         
         cambiarVista('resultState');
         
@@ -653,8 +697,6 @@
   };
 
 })();
-
-  
 </script>
 
 </body>

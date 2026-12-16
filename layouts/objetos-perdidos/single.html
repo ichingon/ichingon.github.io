@@ -1,6 +1,6 @@
 {{ define "main" }}
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+<script src="{{ "app/lib/pdfmake.min.js" | relURL }}"></script>
+<script src="{{ "app/lib/vfs_fonts.js" | relURL }}"></script>
 <script src="{{ "app/lib/najia-core.bundle.js" | relURL }}"></script>
 
 <div class="objetos-page" id="objetosAppRoot" data-lang="{{ .Language.Lang }}">
@@ -19,9 +19,9 @@
 
         <div class="form-group">
           <label class="form-label" for="objetoBuscado">
-            {{ if eq .Language.Lang "de" }}Was suchst du?
-            {{ else if eq .Language.Lang "en" }}What are you looking for?
-            {{ else }}¿Qué buscas?{{ end }}
+            {{ if eq .Language.Lang "de" }}Was suchst du? (Titel der Konsultation)
+            {{ else if eq .Language.Lang "en" }}What are you looking for? (Consultation Title)
+            {{ else }}¿Qué buscas? (Título de la consulta){{ end }}
           </label>
           <input type="text" id="objetoBuscado" class="form-input" required autocomplete="off"
             placeholder="{{ if eq .Language.Lang "de" }}z.B. Wohnungsschlüssel
@@ -30,10 +30,22 @@
         </div>
 
         <div class="form-group">
+          <label class="form-label" for="userNameObjetos">
+            {{ if eq .Language.Lang "de" }}Dein Name oder Pseudonym
+            {{ else if eq .Language.Lang "en" }}Your Name or Pseudonym
+            {{ else }}Tu Nombre o Pseudónimo{{ end }}
+          </label>
+          <input type="text" id="userNameObjetos" class="form-input" required autocomplete="off"
+            placeholder="{{ if eq .Language.Lang "de" }}z.B. Wanderer
+            {{ else if eq .Language.Lang "en" }}e.g. Seeker
+            {{ else }}Ej. Caminante{{ end }}">
+        </div>
+
+        <div class="form-group">
           <label class="form-label" for="objetoContexto">
-            {{ if eq .Language.Lang "de" }}Kontext (optional)
-            {{ else if eq .Language.Lang "en" }}Context (optional)
-            {{ else }}Contexto (opcional){{ end }}
+            {{ if eq .Language.Lang "de" }}Kontext oder Beschreibung (optional)
+            {{ else if eq .Language.Lang "en" }}Context or Description (optional)
+            {{ else }}Contexto o descripción (opcional){{ end }}
           </label>
           <textarea id="objetoContexto" class="form-textarea" rows="3"
             placeholder="{{ if eq .Language.Lang "de" }}Wo hast du es zuletzt gesehen? Was ist passiert?
@@ -167,6 +179,20 @@
         </button>
 
       </form>
+
+      <!-- Importar PDF generado previamente para análisis con IA -->
+      <div id="importPdfObjetosSection" style="margin-top: 18px; padding-top: 14px; border-top: 1px dashed #333; text-align: center;">
+        <p style="font-size: 0.78rem; color: #999; margin: 0 0 8px 0;">
+          {{ if eq .Language.Lang "de" }}Hast du bereits einen kostenlosen Offline-PDF-Bericht erstellt? Importiere ihn hier für die KI-Deutung:{{ else if eq .Language.Lang "en" }}Already generated a free offline PDF report? Import it here for AI interpretation:{{ else }}¿Ya generaste un informe PDF gratuito sin conexión? Impórtalo aquí para interpretarlo con IA:{{ end }}
+        </p>
+        <input type="file" id="pdfImportInputObjetos" accept="application/pdf,.pdf" style="display: none;" onchange="window.manejarImportacionPdfObjetos(event)">
+        <button type="button" id="btnImportPdfObjetos" class="btn-action" style="background: #18181b; border-color: #444; color: #ddd; font-size: 0.82rem; padding: 9px 12px; margin-top: 0;" onclick="document.getElementById('pdfImportInputObjetos').click()">
+          📂 {{ if eq .Language.Lang "de" }}PDF-Bericht für KI importieren{{ else if eq .Language.Lang "en" }}Import PDF Report for AI{{ else }}Importar Informe PDF para IA{{ end }}
+        </button>
+        <div id="offlineImportNoticeObjetos" style="display: none; margin-top: 6px; font-size: 0.75rem; color: #f59e0b;">
+          ⚠️ {{ if eq .Language.Lang "de" }}Offline-Modus: Der PDF-Import für die KI erfordert eine Internetverbindung.{{ else if eq .Language.Lang "en" }}Offline mode: Importing a PDF for AI requires an internet connection.{{ else }}Modo sin conexión: importar un PDF para IA requiere conexión a internet.{{ end }}
+        </div>
+      </div>
     </div>
 
     <!-- FASE 2: Iframe motor -->
@@ -243,9 +269,38 @@
           {{ else if eq .Language.Lang "en" }}Our AI translates the forces of the object into concrete clues about its state, location and likely direction.
           {{ else }}Nuestra IA traduce las fuerzas del objeto en pistas concretas sobre su estado, ubicación y dirección probable.{{ end }}
         </p>
-        <button type="button" class="btn-action"
-          style="background:rgba(245,158,11,0.1);border-color:#f59e0b;color:#fff;"
-          onclick="document.getElementById('modalContenedorIAObjetos').style.display='flex'">
+
+        <!-- Campos editables sincronizados para PDF e IA -->
+        <div style="margin-bottom: 12px; padding: 10px; background: rgba(10, 10, 10, 0.65); border: 1px solid #2c2c2c; border-radius: 3px;">
+          <div class="form-group" style="margin-bottom: 10px;">
+            <label class="form-label" for="editAiNameObjetos" style="font-size: 0.78rem;">
+              {{ if eq .Language.Lang "de" }}Name oder Pseudonym{{ else if eq .Language.Lang "en" }}Name or Pseudonym{{ else }}Nombre o Pseudónimo{{ end }}
+            </label>
+            <input type="text" id="editAiNameObjetos" class="form-input" style="padding: 7px 9px; font-size: 0.84rem;" oninput="window.sincronizarCamposObjetosDesdeFase3()">
+          </div>
+
+          <div class="form-group" style="margin-bottom: 10px;">
+            <label class="form-label" for="editAiObjeto" style="font-size: 0.78rem;">
+              {{ if eq .Language.Lang "de" }}Gesuchtes Objekt (Titel){{ else if eq .Language.Lang "en" }}Object Sought (Title){{ else }}Objeto buscado (Título){{ end }}
+            </label>
+            <input type="text" id="editAiObjeto" class="form-input" style="padding: 7px 9px; font-size: 0.84rem;" oninput="window.sincronizarCamposObjetosDesdeFase3()">
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="editAiContextoObjetos" style="font-size: 0.78rem;">
+              {{ if eq .Language.Lang "de" }}Kontext oder Beschreibung (optional){{ else if eq .Language.Lang "en" }}Context or Description (optional){{ else }}Contexto o descripción (opcional){{ end }}
+            </label>
+            <textarea id="editAiContextoObjetos" class="form-textarea" rows="3" style="padding: 7px 9px; font-size: 0.84rem; min-height: 68px;" placeholder="{{ if eq .Language.Lang "de" }}Wo hast du es zuletzt gesehen? Was ist passiert?{{ else if eq .Language.Lang "en" }}Where did you last see it? What was happening?{{ else }}¿Dónde lo viste por última vez? ¿Qué estaba pasando?{{ end }}" oninput="window.sincronizarCamposObjetosDesdeFase3()"></textarea>
+          </div>
+        </div>
+
+        <div id="offlineAiNoticeObjetos" style="display: none; margin-bottom: 10px; padding: 8px 10px; border-radius: 3px; background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.45); color: #fcd34d; font-size: 0.78rem; line-height: 1.4;">
+          ⚠️ {{ if eq .Language.Lang "de" }}Du bist gerade offline. Die KI-Deutung ist ohne Internet nicht verfügbar. Lade jetzt deinen kostenlosen PDF-Bericht herunter; sobald du wieder online bist, kannst du ihn auf der Startseite importieren und mit KI auswerten lassen.{{ else if eq .Language.Lang "en" }}You are currently offline. AI interpretation is unavailable without internet. Download your free PDF report now; once you are back online, you can import it on the main screen for AI analysis.{{ else }}Estás sin conexión a internet. La interpretación por IA no está disponible en modo offline. Descarga ahora tu informe PDF gratuito; cuando recuperes conexión podrás importarlo en la pantalla inicial para procesarlo con IA.{{ end }}
+        </div>
+
+        <button type="button" id="btnOpenAiModalObjetos" class="btn-action"
+          style="background:rgba(245,158,11,0.1);border-color:#f59e0b;color:#fff;margin-top:0;"
+          onclick="window.abrirModalIAObjetos()">
           ✨ {{ if eq .Language.Lang "de" }}KI-Interpretation anfordern
           {{ else if eq .Language.Lang "en" }}Request AI Interpretation
           {{ else }}Solicitar Interpretación por IA{{ end }}
@@ -326,7 +381,7 @@
 
     <!-- Contenedor del modal IA -->
     <div id="modalContenedorIAObjetos" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:9999;justify-content:center;align-items:center;padding:20px;box-sizing:border-box;">
-      <iframe src="/app/ia-objetos-perdidos-modal.html?lang={{ .Language.Lang }}"
+      <iframe id="iaObjetosModalFrame" src="/app/ia-objetos-perdidos-modal.html?lang={{ .Language.Lang }}"
         style="width:100%;max-width:520px;height:85vh;max-height:680px;border:none;background:transparent;border-radius:4px;"></iframe>
     </div>
 
@@ -352,10 +407,10 @@
 .method-options { display:flex; gap:16px; flex-wrap:wrap; }
 .method-label { font-size:0.82rem; color:#aaa; cursor:pointer; }
 .privacy-banner { font-size:0.78rem; color:#777; border:1px dashed #333; padding:8px 10px; margin:18px 0; border-radius:2px; box-sizing:border-box; }
-.btn-action { width:100%; padding:12px; background:#222; border:1px solid #555; color:#fff; font-size:0.88rem; cursor:pointer; border-radius:2px; transition:background 0.2s, border-color 0.2s; box-sizing:border-box; margin-top:10px; }
+.btn-action { width:100%; padding:12px; background:#222; border:1px solid #555; color:#fff; font-size:0.88rem; cursor:pointer; border-radius:2px; transition:background 0.2s, border-color 0.2s, opacity 0.2s; box-sizing:border-box; margin-top:10px; }
 .btn-action.primary { background:#f59e0b; border-color:#d97706; color:#111827; font-weight:600; }
 .btn-action.secondary { border-color:#555; color:#888; background:transparent; }
-.btn-action:hover { opacity:0.9; }
+.btn-action:hover:not(:disabled) { opacity:0.9; }
 .result-summary { background:#111; border:1px solid #282828; padding:12px; margin-bottom:16px; box-sizing:border-box; }
 .summary-row { display:flex; justify-content:space-between; font-size:0.85rem; padding:4px 0; border-bottom:1px solid #1a1a1a; }
 .summary-row:last-child { border-bottom:none; }
@@ -373,6 +428,7 @@
 <script>
 /*<![CDATA[*/
 (function() {
+  var GOOGLE_PREFERRED_URL = 'https://www.google.com/preferences/favorites?q=elichingon.com';
   var root = document.getElementById('objetosAppRoot');
   window.objetosLang = root ? root.getAttribute('data-lang') : 'es';
   var hoy = new Date();
@@ -380,6 +436,7 @@
 
   window.objetosState = {
     objeto: '',
+    nombre: '',
     contexto: '',
     categoria: '父母',
     fecha: fechaHoy,
@@ -388,6 +445,179 @@
     mode: 'progressive',
     result: null,
     liuyao: null
+  };
+
+  function encodeMetadataPayload(obj) {
+    var jsonStr = JSON.stringify(obj);
+    return btoa(unescape(encodeURIComponent(jsonStr)));
+  }
+
+  function decodeMetadataPayload(b64Str) {
+    var jsonStr = decodeURIComponent(escape(atob(b64Str)));
+    return JSON.parse(jsonStr);
+  }
+
+  function extraerMetaDePdfBuffer(buffer) {
+    var rawText = new TextDecoder('latin1').decode(buffer);
+    var cleaned = rawText.replace(/\\(?:\r\n|\r|\n)/g, '').replace(/\u0000/g, '');
+    var match = /ELICHINGON_V1:([A-Za-z0-9+/=]+)/.exec(cleaned);
+    if (match && match[1]) {
+      return decodeMetadataPayload(match[1]);
+    }
+    var noNewlines = rawText.replace(/[\r\n\s]+/g, '');
+    var hexMatch = /0045004C0049004300480049004E0047004F004E005F00560031003A((?:00[0-9A-Fa-f]{2})+)/i.exec(noNewlines);
+    if (hexMatch && hexMatch[1]) {
+      var b64 = '';
+      for (var i = 0; i < hexMatch[1].length; i += 4) {
+        b64 += String.fromCharCode(parseInt(hexMatch[1].substr(i, 4), 16));
+      }
+      return decodeMetadataPayload(b64);
+    }
+    return null;
+  }
+
+  window.sincronizarCamposObjetosDesdeFase3 = function() {
+    var editName = document.getElementById('editAiNameObjetos');
+    var editObj = document.getElementById('editAiObjeto');
+    var editCtx = document.getElementById('editAiContextoObjetos');
+
+    if (editName) {
+      window.objetosState.nombre = editName.value.trim();
+      var fName = document.getElementById('userNameObjetos');
+      if (fName) fName.value = editName.value;
+    }
+    if (editObj) {
+      window.objetosState.objeto = editObj.value.trim();
+      var fObj = document.getElementById('objetoBuscado');
+      if (fObj) fObj.value = editObj.value;
+      var resObj = document.getElementById('resObjeto');
+      if (resObj) resObj.textContent = window.objetosState.objeto || '-';
+    }
+    if (editCtx) {
+      window.objetosState.contexto = editCtx.value.trim();
+      var fCtx = document.getElementById('objetoContexto');
+      if (fCtx) fCtx.value = editCtx.value;
+    }
+    guardarPayloadObjetos();
+  };
+
+  function poblarCamposEditablesObjetosFase3() {
+    var editName = document.getElementById('editAiNameObjetos');
+    var editObj = document.getElementById('editAiObjeto');
+    var editCtx = document.getElementById('editAiContextoObjetos');
+
+    if (editName) editName.value = window.objetosState.nombre || '';
+    if (editObj) editObj.value = window.objetosState.objeto || '';
+    if (editCtx) editCtx.value = window.objetosState.contexto || '';
+  }
+
+  window.abrirModalIAObjetos = function() {
+    window.sincronizarCamposObjetosDesdeFase3();
+    if (!navigator.onLine) {
+      window.actualizarEstadoRedObjetos();
+      return;
+    }
+    var modal = document.getElementById('modalContenedorIAObjetos');
+    var frame = document.getElementById('iaObjetosModalFrame');
+    if (frame && (!frame.getAttribute('src') || frame.contentWindow === null)) {
+      frame.src = '/app/ia-objetos-perdidos-modal.html?lang=' + encodeURIComponent(window.objetosLang);
+    }
+    if (modal) modal.style.display = 'flex';
+  };
+
+  window.actualizarEstadoRedObjetos = function() {
+    var online = navigator.onLine;
+    var btnAi = document.getElementById('btnOpenAiModalObjetos');
+    var offlineAiNotice = document.getElementById('offlineAiNoticeObjetos');
+    var btnImport = document.getElementById('btnImportPdfObjetos');
+    var offlineImportNotice = document.getElementById('offlineImportNoticeObjetos');
+
+    if (btnAi) {
+      btnAi.disabled = !online;
+      btnAi.style.opacity = online ? '1' : '0.45';
+      btnAi.style.cursor = online ? 'pointer' : 'not-allowed';
+    }
+    if (offlineAiNotice) {
+      offlineAiNotice.style.display = online ? 'none' : 'block';
+    }
+    if (btnImport) {
+      btnImport.disabled = !online;
+      btnImport.style.opacity = online ? '1' : '0.5';
+      btnImport.style.cursor = online ? 'pointer' : 'not-allowed';
+    }
+    if (offlineImportNotice) {
+      offlineImportNotice.style.display = online ? 'none' : 'block';
+    }
+  };
+
+  window.addEventListener('online', function() {
+    window.actualizarEstadoRedObjetos();
+    var frame = document.getElementById('iaObjetosModalFrame');
+    if (frame) {
+      frame.src = '/app/ia-objetos-perdidos-modal.html?lang=' + encodeURIComponent(window.objetosLang) + '&t=' + Date.now();
+    }
+  });
+
+  window.addEventListener('offline', function() {
+    window.actualizarEstadoRedObjetos();
+  });
+
+  window.manejarImportacionPdfObjetos = async function(event) {
+    var file = event.target && event.target.files && event.target.files[0];
+    event.target.value = '';
+    if (!file) return;
+
+    var lang = window.objetosLang || 'es';
+    var t = I18N_PDF[lang] || I18N_PDF.es;
+
+    if (!navigator.onLine) {
+      alert(t.importOfflineErr);
+      return;
+    }
+
+    try {
+      var buffer = await file.arrayBuffer();
+      var meta = extraerMetaDePdfBuffer(buffer);
+
+      if (!meta) {
+        alert(t.importInvalidErr);
+        return;
+      }
+
+      if (meta.type === 'iching') {
+        alert(t.importWrongOracleErr);
+        return;
+      }
+      if (meta.type !== 'liuyao' || !meta.hexagram || !Array.isArray(meta.rawLines)) {
+        alert(t.importInvalidErr);
+        return;
+      }
+
+      window.objetosState.objeto = meta.objeto || '';
+      window.objetosState.nombre = meta.nombre || '';
+      window.objetosState.contexto = meta.contexto || '';
+      window.objetosState.categoria = meta.categoria || '父母';
+      window.objetosState.fecha = meta.fecha || fechaHoy;
+      window.objetosState.entryType = meta.entryType || 'interactive';
+      window.objetosState.method = meta.method || 'coins';
+      window.objetosState.mode = meta.mode || 'progressive';
+      window.objetosState.result = {
+        hexagram: meta.hexagram,
+        derivedHexagram: meta.derivedHexagram || null,
+        rawLines: meta.rawLines,
+        changingLines: Array.isArray(meta.changingLines) ? meta.changingLines : [],
+        method: meta.method || 'coins',
+        mode: meta.mode || 'progressive'
+      };
+
+      document.getElementById('formWrap').style.display = 'none';
+      document.getElementById('simulationWrap').style.display = 'none';
+      window.procesarResultado(window.objetosState.result);
+      window.abrirModalIAObjetos();
+    } catch (err) {
+      console.error('Error al importar PDF de Liu Yao:', err);
+      alert(t.importInvalidErr);
+    }
   };
 
   window.abrirTutorialObjetos = function(slideNum) {
@@ -422,6 +652,7 @@
     if (e && e.preventDefault) e.preventDefault();
 
     var objeto = document.getElementById('objetoBuscado').value.trim();
+    var nombre = document.getElementById('userNameObjetos').value.trim();
     var contexto = document.getElementById('objetoContexto').value.trim();
     var categoria = document.getElementById('objetoCategoria').value;
     var fecha = document.getElementById('consultationDate').value.trim() || fechaHoy;
@@ -430,9 +661,11 @@
     var mode = document.querySelector('input[name="mode"]:checked');
 
     if (!objeto) { document.getElementById('objetoBuscado').focus(); return false; }
+    if (!nombre) { document.getElementById('userNameObjetos').focus(); return false; }
     if (!/^\d{4}-\d{2}-\d{2}$/.test(fecha)) { alert('Fecha inválida (AAAA-MM-DD)'); return false; }
 
     window.objetosState.objeto = objeto;
+    window.objetosState.nombre = nombre;
     window.objetosState.contexto = contexto;
     window.objetosState.categoria = categoria;
     window.objetosState.fecha = fecha;
@@ -457,6 +690,7 @@
 
   // ===================== MÉTRICA ANÓNIMA =====================
   window.registrarMetricaAnonima = function(metodo, modo, divinacion) {
+    if (!navigator.onLine) return;
     var payload = {
       metodo: metodo || 'monedas',
       modo: modo || 'progresivo',
@@ -570,7 +804,9 @@
     document.getElementById('resLineasMov').textContent = (data.changingLines && data.changingLines.length) ? data.changingLines.join(', ') : '—';
     document.getElementById('resHexFuturo').textContent = data.derivedHexagram ? ('#' + data.derivedHexagram) : '—';
 
+    poblarCamposEditablesObjetosFase3();
     document.getElementById('resultWrap').style.display = 'block';
+    window.actualizarEstadoRedObjetos();
 
     guardarPayloadObjetos();
   };
@@ -650,6 +886,7 @@
     var dirs = calcularDireccionesTrigrama(rawLines);
 
     var payload = {
+      nombre: st.nombre || '',
       tipo_objeto: st.objeto,
       contexto: st.contexto || '',
       dia_sexagenario: 'Deducido de la fecha ' + st.fecha,
@@ -917,12 +1154,15 @@
   // ===================== PDF =====================
   var I18N_PDF = {
     es: {
+      importOfflineErr: 'Necesitas conexión a internet para importar el informe y procesarlo con IA.',
+      importInvalidErr: 'Este archivo no contiene datos válidos de una consulta de El I Chingón.',
+      importWrongOracleErr: 'Este PDF pertenece a la consulta clásica del I Ching. Impórtalo en la sección de Consulta I Ching.',
       coverTitle: 'Informe de Consulta Liu Yao',
       preparedFor: 'Generado el {date} por elichingon.com para {name}',
       prefaceTitle: '⚠️ Advertencia del Oráculo ⚠️',
       prefaceText: 'Este informe no entrega respuestas predigeridas ni soluciones automáticas. Es un mapa de las fuerzas en juego, pero el trabajo de asimilación recae enteramente sobre ti.\n\nMuchas de las indicaciones quizás no cobren sentido de inmediato. Guarda este documento y vuelve a revisarlo con el tiempo.',
       p1Title: 'Parte 1: Tu Consulta',
-      p1Objeto: 'Objeto buscado:', p1Contexto: 'Contexto:', p1Fecha: 'Fecha de la consulta:', p1Categoria: 'Categoría:',
+      p1Objeto: 'Objeto buscado (Título):', p1Name: 'Nombre o Pseudónimo:', p1Contexto: 'Contexto o descripción:', p1Fecha: 'Fecha de la consulta:', p1Categoria: 'Categoría:',
       p2Title: 'Parte 2: El Método Liu Yao',
       p2Text1: 'El método Liu Yao, también conocido como Wen Wang Gua o método de las seis líneas, es un sistema tradicional chino de interpretación que se remonta a la dinastía Han. A diferencia de la consulta clásica del I Ching, que se apoya en los textos canónicos de los hexagramas, este método asigna a cada una de las seis líneas un elemento, un tronco y una rama del calendario chino, y establece entre ellas relaciones de generación y control. Esas relaciones permiten identificar qué línea representa el objeto perdido, en qué estado se encuentra y qué factores favorecen o dificultan su aparición.',
       p2Text2: 'En la búsqueda de objetos perdidos, el método se centra en la línea que corresponde al objeto según su naturaleza. A partir de ahí, se analiza su posición dentro del hexagrama, su relación con la línea que representa al consultante, y las direcciones y condiciones que sugieren las imágenes. El resultado no es una predicción cerrada, sino un mapa de las fuerzas en juego que orienta la búsqueda hacia los lugares y las circunstancias más probables.',
@@ -941,15 +1181,20 @@
       epilogueTitle: 'Epílogo',
       epilogueText: 'Gracias por confiar en 黛灵娜. Este informe es un registro vivo de tu consulta. Guárdalo, déjalo reposar y vuelve a él cuando los acontecimientos maduren.\n\nLa sabiduría no se consume de prisa; se digiere con paciencia y silencio.',
       trustpilotCta: 'Si esta lectura te brindó claridad, apoya este santuario de privacidad compartiendo tu experiencia honesta en Trustpilot. No recopilamos correos electrónicos ni rastreamos usuarios; tu reseña es la única forma en que podemos dar a conocer este oráculo independiente a otros que puedan necesitar la sabiduría del I Ching.',
+      googlePrefCta: '¿Usas Google para buscar sobre el I Ching? Añade elichingon.com como fuente preferida:',
+      googlePrefBtnText: 'Añadir El I Chingón como fuente preferida en Google',
       signatureName: '黛灵娜', signatureSite: 'elichingon.com'
     },
     en: {
+      importOfflineErr: 'An internet connection is required to import the report and process it with AI.',
+      importInvalidErr: 'This file does not contain valid consultation data from El I Chingón.',
+      importWrongOracleErr: 'This PDF belongs to the classical I Ching consultation. Please import it on the I Ching Consultation page.',
       coverTitle: 'Liu Yao Consultation Report',
       preparedFor: 'Generated on {date} by elichingon.com for {name}',
       prefaceTitle: '⚠️ Oracle Warning ⚠️',
       prefaceText: 'This report does not offer ready-made answers or automatic solutions. It serves as a map of the forces at play, but the work of assimilation rests entirely upon you.\n\nMany of the indications may not make sense immediately. Keep this document and revisit it over time.',
       p1Title: 'Part 1: Your Consultation',
-      p1Objeto: 'Object sought:', p1Contexto: 'Context:', p1Fecha: 'Consultation date:', p1Categoria: 'Category:',
+      p1Objeto: 'Object sought (Title):', p1Name: 'Name or Pseudonym:', p1Contexto: 'Context or description:', p1Fecha: 'Consultation date:', p1Categoria: 'Category:',
       p2Title: 'Part 2: The Liu Yao Method',
       p2Text1: 'The Liu Yao method, also known as Wen Wang Gua or the six-line method, is a traditional Chinese system of interpretation dating back to the Han dynasty. Unlike the classic I Ching consultation, which relies on the canonical texts of the hexagrams, this method assigns each of the six lines an element, a stem and a branch of the Chinese calendar, and establishes generation and control relationships between them. These relationships allow identifying which line represents the lost object, its state, and the factors that favor or hinder its appearance.',
       p2Text2: 'In the search for lost objects, the method focuses on the line that corresponds to the object according to its nature. From there, its position within the hexagram, its relationship with the line representing the consultant, and the directions and conditions suggested by the images are analyzed. The result is not a closed prediction, but a map of the forces at play that guides the search toward the most likely places and circumstances.',
@@ -968,15 +1213,20 @@
       epilogueTitle: 'Epilogue',
       epilogueText: 'Thank you for trusting 黛灵娜. This report is a living record of your consultation. Keep it, let it rest, and return to it as events mature.\n\nWisdom is not consumed in haste; it is digested with patience and silence.',
       trustpilotCta: 'If this reading brought you clarity, support this privacy-first sanctuary by sharing your honest experience on Trustpilot. We do not collect emails or track users; your review is the only way we can make this independent oracle known to others who might need the I Ching\'s wisdom.',
+      googlePrefCta: 'Use Google to search about the I Ching? Add elichingon.com as a preferred source:',
+      googlePrefBtnText: 'Add El I Chingón as a Preferred Source on Google',
       signatureName: '黛灵娜', signatureSite: 'elichingon.com'
     },
     de: {
+      importOfflineErr: 'Für den PDF-Import und die KI-Auswertung ist eine Internetverbindung erforderlich.',
+      importInvalidErr: 'Diese Datei enthält keine gültigen Konsultationsdaten von El I Chingón.',
+      importWrongOracleErr: 'Dieses PDF gehört zur klassischen I-Ging-Konsultation. Bitte importiere es auf der Seite für I-Ging-Befragung.',
       coverTitle: 'Liu Yao Konsultationsbericht',
       preparedFor: 'Erstellt am {date} von elichingon.com für {name}',
       prefaceTitle: '⚠️ Warnung des Orakels ⚠️',
       prefaceText: 'Dieser Bericht liefert keine vorgefertigten Antworten oder mechanischen Lösungen. Er dient als Landkarte der wirkenden Kräfte, doch die Arbeit der inneren Verarbeitung liegt ganz bei dir.\n\nViele der Hinweise werden vielleicht nicht sofort Sinn ergeben. Bewahre dieses Dokument auf und kehre mit der Zeit zu ihm zurück.',
       p1Title: 'Teil 1: Deine Konsultation',
-      p1Objeto: 'Gesuchtes Objekt:', p1Contexto: 'Kontext:', p1Fecha: 'Datum der Konsultation:', p1Categoria: 'Kategorie:',
+      p1Objeto: 'Gesuchtes Objekt (Titel):', p1Name: 'Name oder Pseudonym:', p1Contexto: 'Kontext oder Beschreibung:', p1Fecha: 'Datum der Konsultation:', p1Categoria: 'Kategorie:',
       p2Title: 'Teil 2: Die Liu-Yao-Methode',
       p2Text1: 'Die Liu-Yao-Methode, auch bekannt als Wen Wang Gua oder Sechs-Linien-Methode, ist ein traditionelles chinesisches Interpretationssystem, das bis in die Han-Dynastie zurückreicht. Anders als die klassische I-Ging-Konsultation, die auf den kanonischen Texten der Hexagramme beruht, ordnet diese Methode jeder der sechs Linien ein Element, einen Stamm und einen Zweig des chinesischen Kalenders zu und stellt Erzeugungs- und Kontrollbeziehungen zwischen ihnen her. Diese Beziehungen ermöglichen es, die Linie zu identifizieren, die das verlorene Objekt repräsentiert, seinen Zustand sowie die Faktoren, die sein Erscheinen begünstigen oder behindern.',
       p2Text2: 'Bei der Suche nach verlorenen Objekten konzentriert sich die Methode auf die Linie, die dem Objekt je nach seiner Natur entspricht. Von dort aus werden seine Position im Hexagramm, seine Beziehung zur Linie des Konsultanten und die von den Bildern vorgeschlagenen Richtungen und Bedingungen analysiert. Das Ergebnis ist keine geschlossene Vorhersage, sondern eine Landkarte der wirkenden Kräfte, die die Suche zu den wahrscheinlichsten Orten und Umständen lenkt.',
@@ -995,6 +1245,8 @@
       epilogueTitle: 'Epilog',
       epilogueText: 'Vielen Dank für dein Vertrauen in 黛灵娜. Dieser Bericht ist ein lebendiges Protokoll deiner Konsultation. Bewahre ihn auf, lass ihn ruhen und kehre zu ihm zurück, wenn die Ereignisse reifen.\n\nWeisheit wird nicht in Eile konsumiert; sie wird mit Geduld und Stille verdaut.',
       trustpilotCta: 'Wenn diese Lesung dir Klarheit gebracht hat, unterstütze diesen Zufluchtsort der Privatsphäre, indem du deine ehrliche Erfahrung auf Trustpilot teilst. Wir sammeln keine E-Mails und tracken keine Nutzer; deine Bewertung ist der einzige Weg, wie wir dieses unabhängige Orakel anderen bekannt machen können, die die Weisheit des I Ging vielleicht brauchen.',
+      googlePrefCta: 'Nutzt du Google für die Suche nach dem I Ging? Füge elichingon.com als bevorzugte Quelle hinzu:',
+      googlePrefBtnText: 'El I Chingón als bevorzugte Quelle bei Google hinzufügen',
       signatureName: '黛灵娜', signatureSite: 'elichingon.com'
     }
   };
@@ -1006,6 +1258,7 @@
   }
 
   window.generarPdfObjetos = async function(datosIA) {
+    window.sincronizarCamposObjetosDesdeFase3();
     var lang = window.objetosLang || 'es';
     var t = I18N_PDF[lang] || I18N_PDF.es;
     var btn = document.getElementById('btnPdf');
@@ -1033,7 +1286,9 @@
       var result = st.result;
       var rawLines = result.rawLines || [];
 
-      var prepText = t.preparedFor.replace('{date}', st.fecha).replace('{name}', st.objeto);
+      var nombreMostrar = st.nombre || st.objeto || 'Consultante';
+      var contextoMostrar = (datosIA && datosIA.contexto !== undefined) ? datosIA.contexto : (st.contexto || '');
+      var prepText = t.preparedFor.replace('{date}', st.fecha).replace('{name}', nombreMostrar);
 
       function traducirLiuQin(v) { return getTerm(lang, 'liuqin', v); }
       function traducirLiuShen(v) { return getTerm(lang, 'liushen', v); }
@@ -1130,8 +1385,10 @@
             { canvas: [{ type:'line', x1:0, y1:0, x2:515, y2:0, lineWidth:1, lineColor:'#000' }], margin: [0,0,0,15] },
             { text: t.p1Objeto, fontSize: 10.5, margin: [0,0,0,2] },
             { text: st.objeto || '-', fontSize: 10, bold: true, margin: [0,0,0,10] },
-            st.contexto ? { text: t.p1Contexto, fontSize: 10.5, margin: [0,0,0,2] } : {},
-            st.contexto ? { text: st.contexto, fontSize: 10, margin: [0,0,0,10] } : {},
+            { text: t.p1Name, fontSize: 10.5, margin: [0,0,0,2] },
+            { text: st.nombre || '-', fontSize: 10, margin: [0,0,0,10] },
+            { text: t.p1Contexto, fontSize: 10.5, margin: [0,0,0,2] },
+            { text: contextoMostrar || '-', fontSize: 10, alignment: 'justify', lineHeight: 1.4, margin: [0,0,0,10] },
             { text: t.p1Fecha, fontSize: 10.5, margin: [0,0,0,2] },
             { text: st.fecha, fontSize: 10, margin: [0,0,0,10] },
             { text: t.p1Categoria, fontSize: 10.5, margin: [0,0,0,2] },
@@ -1175,9 +1432,9 @@
           { canvas: [{ type:'line', x1:0, y1:0, x2:515, y2:0, lineWidth:1, lineColor:'#000' }], margin: [0,0,0,15] },
           { text: t.iaObjeto + ' ' + (datosIA.objeto || st.objeto), fontSize: 10.5, bold: true, margin: [0,0,0,4] }
         ];
-        if (datosIA.contexto) {
+        if (contextoMostrar) {
           iaStack.push({ text: t.iaContexto, fontSize: 10.5, bold: true, margin: [0,0,0,2] });
-          iaStack.push({ text: datosIA.contexto, fontSize: 10, italics: true, margin: [0,0,0,15], lineHeight: 1.3 });
+          iaStack.push({ text: contextoMostrar, fontSize: 10, italics: true, margin: [0,0,0,15], lineHeight: 1.3 });
         } else {
           iaStack.push({ canvas: [{ type:'line', x1:0, y1:0, x2:515, y2:0, lineWidth:0.5, lineColor:'#cccccc' }], margin: [0,0,0,15] });
         }
@@ -1194,7 +1451,7 @@
         { canvas: [{ type:'line', x1:0, y1:0, x2:515, y2:0, lineWidth:1, lineColor:'#000' }], margin: [0,0,0,15] },
         { text: t.epilogueText, fontSize: 10, alignment: 'justify', margin: [0,0,0,15], lineHeight: 1.5 },
         
-        // --- BLOQUE TRUSTPILOT  ---
+        // --- BLOQUE TRUSTPILOT ---
         { 
           text: [
             textoAntes,
@@ -1207,11 +1464,41 @@
             textoDespues
           ], 
           fontSize: 10, 
-          margin: [0, 0, 0, 20], 
+          margin: [0, 0, 0, 14], 
           lineHeight: 1.5, 
           alignment: 'justify' 
         },
-        // --------------------------------------
+
+        // --- INSIGNIA GOOGLE PREFERRED SOURCE ---
+        { text: t.googlePrefCta, fontSize: 9.5, color: '#333333', margin: [0, 0, 0, 6] },
+        {
+          table: {
+            widths: ['auto'],
+            body: [[
+              {
+                text: [
+                  { text: 'G', bold: true, color: '#4285F4', fontSize: 11.5 },
+                  { text: 'o', bold: true, color: '#EA4335', fontSize: 11.5 },
+                  { text: 'o', bold: true, color: '#FBBC05', fontSize: 11.5 },
+                  { text: 'g', bold: true, color: '#4285F4', fontSize: 11.5 },
+                  { text: 'l', bold: true, color: '#34A853', fontSize: 11.5 },
+                  { text: 'e', bold: true, color: '#EA4335', fontSize: 11.5 },
+                  { text: '  ★  ' + t.googlePrefBtnText, bold: true, color: '#1a73e8', fontSize: 9.5, decoration: 'underline' }
+                ],
+                link: GOOGLE_PREFERRED_URL,
+                fillColor: '#f8f9fa',
+                margin: [10, 6, 10, 6]
+              }
+            ]]
+          },
+          layout: {
+            hLineWidth: function() { return 0.8; },
+            vLineWidth: function() { return 0.8; },
+            hLineColor: function() { return '#dadce0'; },
+            vLineColor: function() { return '#dadce0'; }
+          },
+          margin: [0, 0, 0, 18]
+        }
       ];
       
       if (dailingnaData) epilogueStack.push({ image: dailingnaData, width: 240, alignment: 'center', margin: [0,10,0,15] });
@@ -1222,6 +1509,24 @@
       );
       docContent.push({ stack: epilogueStack });
 
+      var encodedMeta = encodeMetadataPayload({
+        v: 1,
+        type: 'liuyao',
+        lang: lang,
+        objeto: st.objeto || '',
+        nombre: st.nombre || '',
+        contexto: contextoMostrar || '',
+        categoria: st.categoria || '父母',
+        fecha: st.fecha || fechaHoy,
+        entryType: st.entryType || 'interactive',
+        method: st.method || 'coins',
+        mode: st.mode || 'progressive',
+        hexagram: result.hexagram,
+        derivedHexagram: result.derivedHexagram || null,
+        rawLines: result.rawLines || [],
+        changingLines: result.changingLines || []
+      });
+
       var docDefinition = {
         pageSize: 'A4',
         pageMargins: [40,40,40,50],
@@ -1230,6 +1535,7 @@
           title: 'El I Chingón - ' + t.coverTitle,
           author: 'Dài Líng Nà (黛灵娜) - elichingon.com',
           subject: 'Liu Yao Consultation Report',
+          keywords: 'I Ching, Liu Yao, Wen Wang Gua, lost objects, El I Chingon | ELICHINGON_V1:' + encodedMeta,
           creator: 'elichingon.com'
         },
         content: docContent
@@ -1250,11 +1556,12 @@
     }
   };
 
-  // Auto-apertura del tutorial la primera vez
+  // Auto-apertura del tutorial la primera vez y sincronización inicial de red
   document.addEventListener('DOMContentLoaded', function() {
     if (!localStorage.getItem('objetos_tutorial_visto')) {
       window.abrirTutorialObjetos(1);
     }
+    window.actualizarEstadoRedObjetos();
   });
 
 })();

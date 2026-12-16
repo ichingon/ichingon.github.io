@@ -1,7 +1,6 @@
 {{ define "main" }}
-<!-- Cargar PDFMake y las fuentes predeterminadas desde CDN oficial -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+<script src="/app/lib/pdfmake.min.js"></script>
+<script src="/app/lib/vfs_fonts.js"></script>
 
 <div class="consulta-iching-page" id="ichingAppRoot" data-lang="{{ .Language.Lang }}" data-default-date="{{ now.Format "2006-01-02" }}">
   <div class="iching-consultation-container">
@@ -31,6 +30,13 @@
           <input type="text" id="userName" class="form-input" required autocomplete="off" placeholder="{{ if eq .Language.Lang "de" }}z.B. Wanderer{{ else if eq .Language.Lang "en" }}e.g. Seeker{{ else }}Ej. Caminante{{ end }}">
         </div>
 
+        <div class="form-group">
+          <label class="form-label" for="userQuestion">
+            {{ if eq .Language.Lang "de" }}Detaillierte Frage oder Kontext (Optional für PDF / Erforderlich für KI){{ else if eq .Language.Lang "en" }}Detailed Question or Context (Optional for PDF / Required for AI){{ else }}Pregunta o Contexto Detallado (Opcional para PDF / Obligatorio para IA){{ end }}
+          </label>
+          <textarea id="userQuestion" class="form-textarea" rows="3" autocomplete="off" placeholder="{{ if eq .Language.Lang "de" }}Beschreibe deine Situation oder die genaue Frage an das Orakel...{{ else if eq .Language.Lang "en" }}Describe your situation or the exact question you bring to the oracle...{{ else }}Describe tu situación o la pregunta precisa que llevas al oráculo...{{ end }}"></textarea>
+        </div>
+
         <!-- Acordeón de Opciones Avanzadas -->
         <div class="form-group">
             <details style="background: #111; border: 1px solid #333; border-radius: 4px; padding: 10px; cursor: pointer;">
@@ -39,13 +45,6 @@
                 </summary>
                 
                 <div style="margin-top: 15px; padding-top: 15px; border-top: 1px solid #222; cursor: default;">
-                    <div class="form-group" style="display: none;">
-                      <label class="form-label" for="userQuestion">
-                        {{ if eq .Language.Lang "de" }}Frage oder Thema (Optional){{ else if eq .Language.Lang "en" }}Question or Topic (Optional){{ else }}Pregunta o Asunto a Consultar (Opcional){{ end }}
-                      </label>
-                      <input type="text" id="userQuestion" class="form-input" autocomplete="off" value="">
-                    </div>
-
                     <div class="form-group">
                       <label class="form-label">
                         {{ if eq .Language.Lang "de" }}Art der Konsultation{{ else if eq .Language.Lang "en" }}Consultation Type{{ else }}Tipo de Consulta{{ end }}
@@ -127,6 +126,20 @@
           {{ end }}
         </div>
       </form>
+
+      <!-- Importar PDF generado previamente para análisis con IA -->
+      <div id="importPdfSection" style="margin-top: 18px; padding-top: 14px; border-top: 1px dashed #333; text-align: center;">
+        <p style="font-size: 0.78rem; color: #999; margin: 0 0 8px 0;">
+          {{ if eq .Language.Lang "de" }}Hast du bereits einen kostenlosen Offline-PDF-Bericht erstellt? Importiere ihn hier für die KI-Deutung:{{ else if eq .Language.Lang "en" }}Already generated a free offline PDF report? Import it here for AI interpretation:{{ else }}¿Ya generaste un informe PDF gratuito sin conexión? Impórtalo aquí para interpretarlo con IA:{{ end }}
+        </p>
+        <input type="file" id="pdfImportInput" accept="application/pdf,.pdf" style="display: none;" onchange="window.manejarImportacionPdf(event)">
+        <button type="button" id="btnImportPdf" class="btn-action" style="background: #18181b; border-color: #444; color: #ddd; font-size: 0.82rem; padding: 9px 12px;" onclick="document.getElementById('pdfImportInput').click()">
+          📂 {{ if eq .Language.Lang "de" }}PDF-Bericht für KI importieren{{ else if eq .Language.Lang "en" }}Import PDF Report for AI{{ else }}Importar Informe PDF para IA{{ end }}
+        </button>
+        <div id="offlineImportNotice" style="display: none; margin-top: 6px; font-size: 0.75rem; color: #f59e0b;">
+          ⚠️ {{ if eq .Language.Lang "de" }}Offline-Modus: Der PDF-Import für die KI erfordert eine Internetverbindung.{{ else if eq .Language.Lang "en" }}Offline mode: Importing a PDF for AI requires an internet connection.{{ else }}Modo sin conexión: importar un PDF para IA requiere conexión a internet.{{ end }}
+        </div>
+      </div>
     </div>
 
     <!-- FASE 2: Iframe del Motor -->
@@ -177,15 +190,46 @@
         
         <p style="margin: 6px 0 12px 0; font-size: 0.82rem; line-height: 1.45; color: #ccc;">
           {{ if eq .Language.Lang "de" }}
-            Unsere KI übersetzt die archaische Sprache des I Ging in klare Begriffe, die auf den Kontext deiner Frage abgestimmt sind. Wir bieten 10 kostenlose tägliche Konsultationen an (Noch <strong class="contador-consultas" style="color: #eab308;">...</strong> heute verfügbar). Klicke auf die Schaltfläche unten, um deinen Platz zu beanspruchen oder deinen eigenen Gift Card Code zu verwenden.
+            Unsere KI übersetzt die archaische Sprache des I Ging in klare Begriffe, die auf den Kontext deiner Frage abgestimmt sind. Wir bieten 10 kostenlose tägliche Konsultationen an (Noch <strong class="contador-consultas" style="color: #eab308;">...</strong> heute verfügbar).
           {{ else if eq .Language.Lang "en" }}
-            Our AI translates the archaic language of the I Ching into clear terms adjusted to the context of your question. We offer 10 free daily consultations (<strong class="contador-consultas" style="color: #eab308;">...</strong> available today). Click the button below to claim yours or use your own Gift Card code.
+            Our AI translates the archaic language of the I Ching into clear terms adjusted to the context of your question. We offer 10 free daily consultations (<strong class="contador-consultas" style="color: #eab308;">...</strong> available today).
           {{ else }}
-            Nuestra IA traduce el idioma arcaico del I Ching a un lenguaje claro ajustado al contexto de tu pregunta. Ofrecemos 10 consultas gratuitas cada día (quedan <strong class="contador-consultas" style="color: #eab308;">...</strong> disponibles hoy). Haz clic en el botón de abajo para reclamar la tuya o usar tu propio código de Gift Card.
+            Nuestra IA traduce el idioma arcaico del I Ching a un lenguaje claro ajustado al contexto de tu pregunta. Ofrecemos 10 consultas gratuitas cada día (quedan <strong class="contador-consultas" style="color: #eab308;">...</strong> disponibles hoy).
           {{ end }}
         </p>
+
+        <!-- Campos editables sincronizados para PDF e IA -->
+        <div style="margin-bottom: 12px; padding: 10px; background: rgba(10, 10, 10, 0.65); border: 1px solid #2c2c2c; border-radius: 3px;">
+          <div class="form-group" style="margin-bottom: 10px;">
+            <label class="form-label" for="editAiName" style="font-size: 0.78rem;">
+              {{ if eq .Language.Lang "de" }}Name oder Pseudonym{{ else if eq .Language.Lang "en" }}Name or Pseudonym{{ else }}Nombre o Pseudónimo{{ end }}
+            </label>
+            <input type="text" id="editAiName" class="form-input" style="padding: 7px 9px; font-size: 0.84rem;" oninput="window.sincronizarCamposDesdeFase3()">
+          </div>
+
+          <div class="form-group" style="margin-bottom: 10px;">
+            <label class="form-label" for="editAiTitle" style="font-size: 0.78rem;">
+              {{ if eq .Language.Lang "de" }}Thema oder Titel{{ else if eq .Language.Lang "en" }}Consultation Topic or Title{{ else }}Asunto o Título{{ end }}
+            </label>
+            <input type="text" id="editAiTitle" class="form-input" style="padding: 7px 9px; font-size: 0.84rem;" oninput="window.sincronizarCamposDesdeFase3()">
+          </div>
+
+          <div class="form-group" style="margin-bottom: 0;">
+            <label class="form-label" for="editAiQuestion" style="font-size: 0.78rem; color: #eab308;">
+              {{ if eq .Language.Lang "de" }}Detaillierte Frage oder Kontext (Pflichtfeld für KI) *{{ else if eq .Language.Lang "en" }}Detailed Question or Context (Required for AI) *{{ else }}Pregunta o Contexto Detallado (Obligatorio para IA) *{{ end }}
+            </label>
+            <textarea id="editAiQuestion" class="form-textarea" rows="3" style="padding: 7px 9px; font-size: 0.84rem; min-height: 68px;" placeholder="{{ if eq .Language.Lang "de" }}Schreibe hier deine ausführliche Frage für die KI-Deutung...{{ else if eq .Language.Lang "en" }}Write your detailed question or context here before requesting AI...{{ else }}Escribe aquí tu pregunta detallada o contexto antes de solicitar la IA...{{ end }}" oninput="window.sincronizarCamposDesdeFase3()"></textarea>
+            <div id="aiQuestionRequiredErr" style="display: none; color: #f87171; font-size: 0.76rem; margin-top: 5px;">
+              ⚠️ {{ if eq .Language.Lang "de" }}Bitte gib deine detaillierte Frage oder deinen Kontext ein, bevor du die KI-Interpretation anforderst.{{ else if eq .Language.Lang "en" }}Please enter your detailed question or context before requesting the AI interpretation.{{ else }}Por favor ingresa tu pregunta detallada o contexto antes de solicitar la interpretación por IA.{{ end }}
+            </div>
+          </div>
+        </div>
+
+        <div id="offlineAiNotice" style="display: none; margin-bottom: 10px; padding: 8px 10px; border-radius: 3px; background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.45); color: #fcd34d; font-size: 0.78rem; line-height: 1.4;">
+          ⚠️ {{ if eq .Language.Lang "de" }}Du bist gerade offline. Die KI-Deutung ist ohne Internet nicht verfügbar. Lade jetzt deinen kostenlosen PDF-Bericht herunter; sobald du wieder online bist, kannst du ihn auf der Startseite importieren und mit KI auswerten lassen.{{ else if eq .Language.Lang "en" }}You are currently offline. AI interpretation is unavailable without internet. Download your free PDF report now; once you are back online, you can import it on the main screen for AI analysis.{{ else }}Estás sin conexión a internet. La interpretación por IA no está disponible en modo offline. Descarga ahora tu informe PDF gratuito; cuando recuperes conexión podrás importarlo en la pantalla inicial para procesarlo con IA.{{ end }}
+        </div>
         
-        <button type="button" id="btnOpenAiModal" class="btn-action" style="background: rgba(238, 238, 85, 0.1); border-color: var(--app-accent, #eeee55); color: #fff; margin-bottom: 4px;" onclick="document.getElementById('modalContenedorIA').style.display='flex'">
+        <button type="button" id="btnOpenAiModal" class="btn-action" style="background: rgba(238, 238, 85, 0.1); border-color: var(--app-accent, #eeee55); color: #fff; margin-bottom: 4px;" onclick="window.abrirModalIA()">
           ✨ {{ if eq .Language.Lang "de" }}KI-gestützte Interpretation anfordern{{ else if eq .Language.Lang "en" }}Request AI-Assisted Interpretation{{ else }}Solicitar Interpretación Asistida por IA{{ end }}
         </button>
       </div>
@@ -194,7 +238,7 @@
         🔄 {{ if eq .Language.Lang "de" }}Neue Abfrage{{ else if eq .Language.Lang "en" }}New Query{{ else }}Nueva Consulta{{ end }}
       </button>
       
-    </div> <!-- AQUÍ ESTABA EL DIV FALTANTE -->
+    </div>
 
 <!-- Información rápida desplegable (SEO e IA, visualmente discreta) -->
     {{- $linkMonedas := relref . "/articulos/como-consultar-el-iching-con-las-monedas" -}}
@@ -285,7 +329,7 @@
 
     <!-- Contenedor Oculto para el Modal de IA -->
     <div id="modalContenedorIA" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; justify-content: center; align-items: center; padding: 20px; box-sizing: border-box;">
-      <iframe src="/app/ia-modal.html?lang={{ .Language.Lang }}" style="width: 100%; max-width: 520px; height: 85vh; max-height: 650px; border: none; background: transparent; border-radius: 4px;"></iframe>
+      <iframe id="iaModalFrame" src="/app/ia-modal.html?lang={{ .Language.Lang }}" style="width: 100%; max-width: 520px; height: 85vh; max-height: 650px; border: none; background: transparent; border-radius: 4px;"></iframe>
     </div>
 
     <!-- Contenedor Oculto para el Tutorial Iframe -->
@@ -304,13 +348,14 @@
 .subtitle { font-size: 0.85rem; color: #888; text-align: center; margin-bottom: 20px; }
 .form-group { margin-bottom: 16px; }
 .form-label { display: block; font-size: 0.85rem; color: #ccc; margin-bottom: 6px; }
-.form-input { width: 100%; padding: 10px; background: #111; border: 1px solid #444; color: #fff; font-size: 0.9rem; border-radius: 2px; box-sizing: border-box; font-family: inherit; }
-.form-input:focus { border-color: #777; outline: none; }
+.form-input, .form-textarea { width: 100%; padding: 10px; background: #111; border: 1px solid #444; color: #fff; font-size: 0.9rem; border-radius: 2px; box-sizing: border-box; font-family: inherit; }
+.form-textarea { resize: vertical; min-height: 70px; }
+.form-input:focus, .form-textarea:focus { border-color: #777; outline: none; }
 .method-options { display: flex; gap: 16px; flex-wrap: wrap; }
 .method-label { font-size: 0.82rem; color: #aaa; cursor: pointer; }
 .privacy-banner { font-size: 0.78rem; color: #777; border: 1px dashed #333; padding: 8px 10px; margin: 18px 0; border-radius: 2px; box-sizing: border-box; }
-.btn-action { width: 100%; padding: 12px; background: #222; border: 1px solid #555; color: #fff; font-size: 0.88rem; cursor: pointer; border-radius: 2px; transition: background 0.2s, border-color 0.2s; box-sizing: border-box; }
-.btn-action:hover { opacity: 0.9; } 
+.btn-action { width: 100%; padding: 12px; background: #222; border: 1px solid #555; color: #fff; font-size: 0.88rem; cursor: pointer; border-radius: 2px; transition: background 0.2s, border-color 0.2s, opacity 0.2s; box-sizing: border-box; }
+.btn-action:hover:not(:disabled) { opacity: 0.9; } 
 .result-summary { background: #111; border: 1px solid #282828; padding: 12px; margin-bottom: 16px; box-sizing: border-box; }
 .summary-row { display: flex; justify-content: space-between; font-size: 0.85rem; padding: 4px 0; border-bottom: 1px solid #1a1a1a; }
 .summary-row:last-child { border-bottom: none; }
@@ -328,6 +373,7 @@
 <script>
 /*<![CDATA[*/
 (function() {
+  var GOOGLE_PREFERRED_URL = 'https://www.google.com/preferences/favorites?q=elichingon.com';
   var root = document.getElementById('ichingAppRoot');
   window.appLang = root ? root.getAttribute('data-lang') : 'es';
   
@@ -353,6 +399,298 @@
     method: 'coins',
     mode: 'progressive',
     result: null
+  };
+
+  function encodeMetadataPayload(obj) {
+    var jsonStr = JSON.stringify(obj);
+    return btoa(unescape(encodeURIComponent(jsonStr)));
+  }
+
+  function decodeMetadataPayload(b64Str) {
+    var jsonStr = decodeURIComponent(escape(atob(b64Str)));
+    return JSON.parse(jsonStr);
+  }
+
+  function extraerMetaDePdfBuffer(buffer) {
+    var rawText = new TextDecoder('latin1').decode(buffer);
+    var cleaned = rawText.replace(/\\(?:\r\n|\r|\n)/g, '').replace(/\u0000/g, '');
+    var match = /ELICHINGON_V1:([A-Za-z0-9+/=]+)/.exec(cleaned);
+    if (match && match[1]) {
+      return decodeMetadataPayload(match[1]);
+    }
+    var noNewlines = rawText.replace(/[\r\n\s]+/g, '');
+    var hexMatch = /0045004C0049004300480049004E0047004F004E005F00560031003A((?:00[0-9A-Fa-f]{2})+)/i.exec(noNewlines);
+    if (hexMatch && hexMatch[1]) {
+      var b64 = '';
+      for (var i = 0; i < hexMatch[1].length; i += 4) {
+        b64 += String.fromCharCode(parseInt(hexMatch[1].substr(i, 4), 16));
+      }
+      return decodeMetadataPayload(b64);
+    }
+    return null;
+  }
+
+  window.sincronizarCamposDesdeFase3 = function() {
+    var editName = document.getElementById('editAiName');
+    var editTitle = document.getElementById('editAiTitle');
+    var editQ = document.getElementById('editAiQuestion');
+    var errQ = document.getElementById('aiQuestionRequiredErr');
+
+    if (editName) {
+      window.appState.userName = editName.value.trim();
+      var fName = document.getElementById('userName');
+      if (fName) fName.value = editName.value;
+    }
+    if (editTitle) {
+      window.appState.consultationTitle = editTitle.value.trim();
+      var fTitle = document.getElementById('consultationTitle');
+      if (fTitle) fTitle.value = editTitle.value;
+    }
+    if (editQ) {
+      window.appState.question = editQ.value.trim();
+      var fQ = document.getElementById('userQuestion');
+      if (fQ) fQ.value = editQ.value;
+      if (window.appState.question.length > 0) {
+        editQ.style.borderColor = '#444';
+        if (errQ) errQ.style.display = 'none';
+      }
+    }
+  };
+
+  function poblarCamposEditablesFase3() {
+    var editName = document.getElementById('editAiName');
+    var editTitle = document.getElementById('editAiTitle');
+    var editQ = document.getElementById('editAiQuestion');
+    var errQ = document.getElementById('aiQuestionRequiredErr');
+
+    if (editName) editName.value = window.appState.userName || '';
+    if (editTitle) editTitle.value = window.appState.consultationTitle || '';
+    if (editQ) {
+      editQ.value = window.appState.question || '';
+      editQ.style.borderColor = '#444';
+    }
+    if (errQ) errQ.style.display = 'none';
+  }
+
+  function renderResultadoEnPantalla(data) {
+    var lang = window.appLang || 'es';
+    var i18n = I18N_PDF[lang] || I18N_PDF["es"];
+
+    document.getElementById('formWrap').style.display = 'none';
+    document.getElementById('simulationWrap').style.display = 'none';
+    document.getElementById('resDate').innerText = window.appState.consultationDate || '-';
+    document.getElementById('resLines').innerText = data.rawLines ? data.rawLines.join(', ') : '-';
+
+    var baseHexCont = document.getElementById('resBaseHex');
+    baseHexCont.innerHTML = '';
+    var linkBase = document.createElement('a');
+    linkBase.href = obtenerUrlHexagrama(data.hexagram, lang);
+    linkBase.target = '_blank';
+    linkBase.rel = 'noopener noreferrer';
+    linkBase.textContent = '#' + data.hexagram;
+    linkBase.style.color = 'var(--app-accent, #eeee55)';
+    linkBase.style.textDecoration = 'underline';
+    baseHexCont.appendChild(linkBase);
+
+    var derivedHexCont = document.getElementById('resDerivedHex');
+    derivedHexCont.innerHTML = '';
+    if (data.derivedHexagram) {
+      var linkDerived = document.createElement('a');
+      linkDerived.href = obtenerUrlHexagrama(data.derivedHexagram, lang);
+      linkDerived.target = '_blank';
+      linkDerived.rel = 'noopener noreferrer';
+      linkDerived.textContent = '#' + data.derivedHexagram;
+      linkDerived.style.color = 'var(--app-accent, #eeee55)';
+      linkDerived.style.textDecoration = 'underline';
+      derivedHexCont.appendChild(linkDerived);
+    } else {
+      derivedHexCont.textContent = i18n.p3SummaryNoFuture;
+    }
+
+    document.getElementById('resChangingLines').innerText =
+      (data.changingLines && data.changingLines.length > 0)
+        ? data.changingLines.join(', ')
+        : i18n.p3SummaryNoMoving;
+
+    poblarCamposEditablesFase3();
+    document.getElementById('resultWrap').style.display = 'block';
+    window.actualizarEstadoRed();
+  }
+
+  window.abrirModalIA = function() {
+    window.sincronizarCamposDesdeFase3();
+
+    if (!navigator.onLine) {
+      window.actualizarEstadoRed();
+      return;
+    }
+
+    // Exigir pregunta larga/contexto antes de proceder con la IA en I Ching clásico
+    var editQ = document.getElementById('editAiQuestion');
+    var errQ = document.getElementById('aiQuestionRequiredErr');
+    if (!window.appState.question || window.appState.question.trim().length === 0) {
+      if (errQ) errQ.style.display = 'block';
+      if (editQ) {
+        editQ.style.borderColor = '#ef4444';
+        editQ.focus();
+      }
+      return;
+    }
+
+    var modal = document.getElementById('modalContenedorIA');
+    var frame = document.getElementById('iaModalFrame');
+    if (frame) {
+      var rellenarCamposModal = function() {
+        try {
+          var doc = frame.contentDocument || (frame.contentWindow && frame.contentWindow.document);
+          if (doc) {
+            var inTitle = doc.getElementById('modalConsultationTitle');
+            var inCtx = doc.getElementById('userContext');
+            if (inTitle) inTitle.value = window.appState.consultationTitle || '';
+            if (inCtx) inCtx.value = window.appState.question || '';
+          }
+          if (frame.contentWindow && typeof frame.contentWindow.syncFromParent === 'function') {
+            frame.contentWindow.syncFromParent();
+          }
+        } catch (err) {}
+      };
+
+      if (!frame.getAttribute('src') || frame.contentWindow === null) {
+        frame.onload = rellenarCamposModal;
+        frame.src = '/app/ia-modal.html?lang=' + encodeURIComponent(window.appLang);
+      } else {
+        rellenarCamposModal();
+        frame.contentWindow.postMessage({ type: 'SYNC_AI_MODAL' }, '*');
+      }
+    }
+    if (modal) modal.style.display = 'flex';
+  };
+
+  window.actualizarCuposDiarios = async function() {
+    if (!navigator.onLine) {
+      document.querySelectorAll('.contador-consultas').forEach(function(el) {
+        el.innerText = '— (offline)';
+        el.style.color = '#9ca3af';
+      });
+      return;
+    }
+    try {
+      var response = await fetch('/api/daily-status');
+      var data = await response.json();
+      if (data.available !== undefined) {
+        document.querySelectorAll('.contador-consultas').forEach(function(el) {
+          el.innerText = data.available;
+          el.style.color = data.available === 0 ? '#ef4444' : '#eab308';
+        });
+      }
+    } catch (e) {
+      console.warn('No se pudo cargar el contador de cupos.');
+    }
+  };
+
+  window.actualizarEstadoRed = function() {
+    var online = navigator.onLine;
+    var btnAi = document.getElementById('btnOpenAiModal');
+    var offlineAiNotice = document.getElementById('offlineAiNotice');
+    var btnImport = document.getElementById('btnImportPdf');
+    var offlineImportNotice = document.getElementById('offlineImportNotice');
+
+    if (btnAi) {
+      btnAi.disabled = !online;
+      btnAi.style.opacity = online ? '1' : '0.45';
+      btnAi.style.cursor = online ? 'pointer' : 'not-allowed';
+    }
+    if (offlineAiNotice) {
+      offlineAiNotice.style.display = online ? 'none' : 'block';
+    }
+    if (btnImport) {
+      btnImport.disabled = !online;
+      btnImport.style.opacity = online ? '1' : '0.5';
+      btnImport.style.cursor = online ? 'pointer' : 'not-allowed';
+    }
+    if (offlineImportNotice) {
+      offlineImportNotice.style.display = online ? 'none' : 'block';
+    }
+  };
+
+  window.addEventListener('online', function() {
+    window.actualizarEstadoRed();
+    window.actualizarCuposDiarios();
+    var frame = document.getElementById('iaModalFrame');
+    if (frame) {
+      frame.src = '/app/ia-modal.html?lang=' + encodeURIComponent(window.appLang) + '&t=' + Date.now();
+    }
+  });
+
+  window.addEventListener('offline', function() {
+    window.actualizarEstadoRed();
+    window.actualizarCuposDiarios();
+  });
+
+  window.manejarImportacionPdf = async function(event) {
+    var file = event.target && event.target.files && event.target.files[0];
+    event.target.value = '';
+    if (!file) return;
+
+    var lang = window.appLang || 'es';
+    var i18n = I18N_PDF[lang] || I18N_PDF['es'];
+
+    if (!navigator.onLine) {
+      alert(i18n.importOfflineErr);
+      return;
+    }
+
+    try {
+      var buffer = await file.arrayBuffer();
+      var meta = extraerMetaDePdfBuffer(buffer);
+
+      if (!meta) {
+        alert(i18n.importInvalidErr);
+        return;
+      }
+
+      if (meta.type === 'liuyao') {
+        alert(i18n.importWrongOracleErr);
+        return;
+      }
+      if (meta.type !== 'iching' || !meta.hexagram || !Array.isArray(meta.rawLines)) {
+        alert(i18n.importInvalidErr);
+        return;
+      }
+
+      window.appState.consultationTitle = meta.title || '';
+      window.appState.userName = meta.name || '';
+      window.appState.question = meta.question || '';
+      window.appState.consultationDate = meta.date || defaultDate;
+      window.appState.entryType = meta.entryType || 'interactive';
+      window.appState.method = meta.method || 'coins';
+      window.appState.mode = meta.mode || 'progressive';
+      window.appState.result = {
+        hexagram: meta.hexagram,
+        derivedHexagram: meta.derivedHexagram || null,
+        rawLines: meta.rawLines,
+        changingLines: Array.isArray(meta.changingLines) ? meta.changingLines : [],
+        method: meta.method || 'coins',
+        mode: meta.mode || 'progressive'
+      };
+
+      renderResultadoEnPantalla(window.appState.result);
+
+      if (window.appState.question && window.appState.question.trim().length > 0) {
+        window.abrirModalIA();
+      } else {
+        var editQ = document.getElementById('editAiQuestion');
+        var errQ = document.getElementById('aiQuestionRequiredErr');
+        if (errQ) errQ.style.display = 'block';
+        if (editQ) {
+          editQ.style.borderColor = '#ef4444';
+          editQ.focus();
+        }
+      }
+    } catch (err) {
+      console.error('Error al importar PDF:', err);
+      alert(i18n.importInvalidErr);
+    }
   };
 
   window.abrirTutorial = function(slideNum) {
@@ -388,47 +726,15 @@
       }
 
       window.registrarMetricaAnonima(metodoNormalizado, modoNormalizado);
-
-      document.getElementById('simulationWrap').style.display = 'none';
-      document.getElementById('resDate').innerText = window.appState.consultationDate || '-';
-      document.getElementById('resLines').innerText = data.rawLines ? data.rawLines.join(', ') : '-';
-      
-      var lang = window.appLang || 'es';
-      var i18n = I18N_PDF[lang] || I18N_PDF["es"];
-
-      var baseHexCont = document.getElementById('resBaseHex');
-      baseHexCont.innerHTML = '';
-      var linkBase = document.createElement('a');
-      linkBase.href = obtenerUrlHexagrama(data.hexagram, lang);
-      linkBase.target = '_blank';
-      linkBase.rel = 'noopener noreferrer';
-      linkBase.textContent = '#' + data.hexagram;
-      linkBase.style.color = 'var(--app-accent, #eeee55)';
-      linkBase.style.textDecoration = 'underline';
-      baseHexCont.appendChild(linkBase);
-
-      var derivedHexCont = document.getElementById('resDerivedHex');
-      derivedHexCont.innerHTML = '';
-      
-      if (data.derivedHexagram) {
-        var linkDerived = document.createElement('a');
-        linkDerived.href = obtenerUrlHexagrama(data.derivedHexagram, lang);
-        linkDerived.target = '_blank';
-        linkDerived.rel = 'noopener noreferrer';
-        linkDerived.textContent = '#' + data.derivedHexagram;
-        linkDerived.style.color = 'var(--app-accent, #eeee55)';
-        linkDerived.style.textDecoration = 'underline';
-        derivedHexCont.appendChild(linkDerived);
-      } else {
-        derivedHexCont.textContent = i18n.p3SummaryNoFuture;
-      }
-
-      document.getElementById('resChangingLines').innerText = (data.changingLines && data.changingLines.length > 0) ? data.changingLines.join(', ') : i18n.p3SummaryNoMoving;
-
-      document.getElementById('resultWrap').style.display = 'block';
+      renderResultadoEnPantalla(data);
     }
     
     if (e.data && e.data.type === 'GENERATE_AI_PDF') {
+      if (e.data.data && e.data.data.question) {
+        window.appState.question = e.data.data.question;
+        var editQ = document.getElementById('editAiQuestion');
+        if (editQ) editQ.value = e.data.data.question;
+      }
       window.generarPdf(e.data.data);
     }
     
@@ -444,6 +750,9 @@
       errorName: "Por favor introduce tu nombre o pseudónimo.",
       errorDate: "Por favor ingresa una fecha válida en formato AAAA-MM-DD (no futura).",
       errorPdf: "Ocurrió un error al procesar los textos canónicos del PDF.",
+      importOfflineErr: "Necesitas conexión a internet para importar el informe y procesarlo con IA.",
+      importInvalidErr: "Este archivo no contiene datos válidos de una consulta de El I Chingón.",
+      importWrongOracleErr: "Este PDF pertenece al oráculo de Objetos Perdidos (Liu Yao). Impórtalo en la sección de Objetos Perdidos.",
       coverMainTitle: "Informe de Consulta del I Ching",
       preparedFor: "Generado el {date} por elichingon.com para {name}",
       prefaceTitle: "⚠️ Advertencia del Oráculo ⚠️",
@@ -452,7 +761,7 @@
       p1TitleLabel: "Asunto / Título:",
       p1Name: "Nombre o Pseudónimo:",
       p1Date: "Fecha de la Consulta:",
-      p1Question: "Pregunta o Asunto:",
+      p1Question: "Pregunta o Contexto Detallado:",
       p1Type: "Tipo de Consulta:",
       p1TypeInteractive: "Generador Interactivo de Entropía Local",
       p1TypeManual: "Entrada Manual (Monedas Propias / Tirada Previa)",
@@ -490,6 +799,8 @@
       epilogueTitle: "Epílogo y Reflexión Final",
       aiThanksText: "Gracias por confiar en 黛灵娜 para iluminar tu consulta. Este informe no es un veredicto estático, sino un registro vivo de tu proceso interior. Guárdalo, déjalo reposar y consúltalo con el tiempo, pues las respuestas verdaderas del oráculo maduran junto con los acontecimientos de tu vida.\n\nRecuerda que la sabiduría no se consume de prisa; se digiere con paciencia y silencio. Que el cambio te sea propicio y la claridad guíe tus pasos.",
       trustpilotCta: "Si esta lectura te brindó claridad, apoya este santuario de privacidad compartiendo tu experiencia honesta en Trustpilot. No recopilamos correos electrónicos ni rastreamos usuarios; tu reseña es la única forma en que podemos dar a conocer este oráculo independiente a otros que puedan necesitar la sabiduría del I Ching.",
+      googlePrefCta: "¿Usas Google para buscar sobre el I Ching? Añade elichingon.com como fuente preferida:",
+      googlePrefBtnText: "Añadir El I Chingón como fuente preferida en Google",
       p5SignatureName: "黛灵娜",
       p5SignatureNameLink: "https://elichingon.com/dailingna/",
       p5SignatureSite: "https://elichingon.com",
@@ -508,6 +819,9 @@
       errorName: "Please enter your name or pseudonym.",
       errorDate: "Please enter a valid date in YYYY-MM-DD format (not in the future).",
       errorPdf: "An error occurred while processing canonical texts.",
+      importOfflineErr: "An internet connection is required to import the report and process it with AI.",
+      importInvalidErr: "This file does not contain valid consultation data from El I Chingón.",
+      importWrongOracleErr: "This PDF belongs to the Lost Objects (Liu Yao) oracle. Please import it on the Lost Objects page.",
       coverMainTitle: "I Ching Consultation Report",
       preparedFor: "Prepared on {date} by elichingon.com for {name}",
       prefaceTitle: "⚠️ Oracle Warning ⚠️",
@@ -516,7 +830,7 @@
       p1TitleLabel: "Topic / Title:",
       p1Name: "Name or Pseudonym:",
       p1Date: "Date of Consultation:",
-      p1Question: "Question or Topic:",
+      p1Question: "Detailed Question or Context:",
       p1Type: "Consultation Type:",
       p1TypeInteractive: "Interactive Local Entropy Generator",
       p1TypeManual: "Manual Input (Own Coins / Past Cast)",
@@ -554,6 +868,8 @@
       epilogueTitle: "Epilogue and Final Reflection",
       aiThanksText: "Thank you for trusting 黛灵娜 with your consultation. This report is not a static verdict, but a living record of your inner process. Keep it, let it rest, and review it over time, as the true answers of the oracle mature alongside the events of your life.\n\nRemember that wisdom is not consumed in a hurry; it is digested with patience and silence. May change favor you and clarity guide your steps.",
       trustpilotCta: "If this reading brought you clarity, support this privacy-first sanctuary by sharing your honest experience on Trustpilot. We do not collect emails or track users; your review is the only way we can make this independent oracle known to others who might need the I Ching's wisdom.",
+      googlePrefCta: "Use Google to search about the I Ching? Add elichingon.com as a preferred source:",
+      googlePrefBtnText: "Add El I Chingón as a Preferred Source on Google",
       p5SignatureName: "黛灵娜",
       p5SignatureNameLink: "https://elichingon.com/en/dailingna/",
       p5SignatureSite: "https://elichingon.com/en/",
@@ -572,6 +888,9 @@
       errorName: "Bitte gib deinen Namen oder dein Pseudonym ein.",
       errorDate: "Bitte gib ein gültiges Datum im Format JJJJ-MM-TT ein (nicht in der Zukunft).",
       errorPdf: "Fehler beim Verarbeiten der kanonischen Texte.",
+      importOfflineErr: "Für den PDF-Import und die KI-Auswertung ist eine Internetverbindung erforderlich.",
+      importInvalidErr: "Diese Datei enthält keine gültigen Konsultationsdaten von El I Chingón.",
+      importWrongOracleErr: "Dieses PDF gehört zum Orakel für verlorene Gegenstände (Liu Yao). Bitte importiere es auf der entsprechenden Seite.",
       coverMainTitle: "I Ging Konsultationsbericht",
       preparedFor: "Erstellt am {date} von elichingon.com für {name}",
       prefaceTitle: "⚠️ Warnung des Orakels ⚠️",
@@ -580,7 +899,7 @@
       p1TitleLabel: "Thema / Titel:",
       p1Name: "Name oder Pseudonym:",
       p1Date: "Datum der Konsultation:",
-      p1Question: "Frage oder Thema:",
+      p1Question: "Detaillierte Frage oder Kontext:",
       p1Type: "Art der Konsultation:",
       p1TypeInteractive: "Interaktiver lokaler Entropiegenerator",
       p1TypeManual: "Manuelle Eingabe (Eigene Münzen / Früherer Wurf)",
@@ -594,7 +913,7 @@
       p2MovingLines: "• Wandelnde Linien (Dynamik des Wandels): Die aktiven Transformationspunkte.",
       p2FutureHex: "• Gewandeltes Hexagramm (Das Potenzial): Entsteht durch die Wandlung der beweglichen Linien.",
       p2CanonicalNote: "Die kanonischen Quellentexte stammen aus der Übersetzung von Richard Wilhelm und sind abrufbar unter:",
-      p2Url: "https://elichingon.com/de/hexagramme/i-ching-nachschlagetabelle/",
+      p2Url: "https://elichingon.com/de/hexagramme/i-ging-nachschlagetabelle/",
       p3Title: "Teil 3: Deine Abfrage im Überblick",
       p3ColCast: "Erhaltene Linien",
       p3ColBase: "Haupthexagramm",
@@ -614,6 +933,8 @@
       epilogueTitle: "Epilog und Schlussbetrachtung",
       aiThanksText: "Vielen Dank für dein Vertrauen in 黛灵娜. Dieser Bericht ist kein statisches Urteil, sondern ein lebendiges Protokoll deines inneren Prozesses. Bewahre ihn auf, lass ihn ruhen und betrachte ihn im Laufe der Zeit, denn die wahren Antworten des Orakels reifen gemeinsam mit den Ereignissen deines Lebens.\n\nDenke daran, dass Weisheit nicht hastig konsumiert wird; sie wird mit Geduld und Stille verdaut. Möge der Wandel dir gewogen sein und Klarheit deine Schritte leiten.",
       trustpilotCta: "Wenn diese Lesung dir Klarheit gebracht hat, unterstütze diesen Zufluchtsort der Privatsphäre, indem du deine ehrliche Erfahrung auf Trustpilot teilst. Wir sammeln keine E-Mails und tracken keine Nutzer; deine Bewertung ist der einzige Weg, wie wir dieses unabhängige Orakel anderen bekannt machen können, die die Weisheit des I Ging vielleicht brauchen.",
+      googlePrefCta: "Nutzt du Google für die Suche nach dem I Ging? Füge elichingon.com als bevorzugte Quelle hinzu:",
+      googlePrefBtnText: "El I Chingón als bevorzugte Quelle bei Google hinzufügen",
       p5SignatureName: "黛灵娜",
       p5SignatureNameLink: "https://elichingon.com/de/dailingna/",
       p5SignatureSite: "https://elichingon.com/de/",
@@ -671,6 +992,7 @@
   };
 
   window.registrarMetricaAnonima = function(metodo, modo) {
+    if (!navigator.onLine) return;
     var payload = {
       metodo: metodo || 'monedas',
       modo: modo || 'progresivo',
@@ -837,6 +1159,7 @@
   }
 
   window.generarPdf = async function(datosIA = null) {
+    window.sincronizarCamposDesdeFase3();
     var btn = document.getElementById('btnMakePdf');
     if (!window.appState.result) return;
 
@@ -1013,6 +1336,8 @@
         }
       );
 
+      var preguntaMostrar = (datosIA && datosIA.question) ? datosIA.question : (window.appState.question || '');
+
       var docContent = [
         { stack: coverStack, pageBreak: 'after' },
         {
@@ -1023,6 +1348,8 @@
             { text: window.appState.consultationTitle || '-', fontSize: 10, bold: true, margin: [0, 0, 0, 10] },
             { text: i18n.p1Name, fontSize: 10.5, margin: [0, 0, 0, 2] },
             { text: window.appState.userName || '-', fontSize: 10, margin: [0, 0, 0, 10] },
+            { text: i18n.p1Question, fontSize: 10.5, margin: [0, 0, 0, 2] },
+            { text: preguntaMostrar || '-', fontSize: 10, alignment: 'justify', lineHeight: 1.4, margin: [0, 0, 0, 10] },
             { text: i18n.p1Date, fontSize: 10.5, margin: [0, 0, 0, 2] },
             { text: window.appState.consultationDate || '-', fontSize: 10, margin: [0, 0, 0, 10] },
             { text: i18n.p1Type, fontSize: 10.5, margin: [0, 0, 0, 2] },
@@ -1106,14 +1433,9 @@
         } : null
       ].filter(Boolean);
 
-      var epilogueNum = datosIA ? "6" : "5";
-      var epilogueTitleStr = (lang === 'de') ? `Teil ${epilogueNum}: ` + i18n.epilogueTitle :
-                             (lang === 'en') ? `Part ${epilogueNum}: ` + i18n.epilogueTitle :
-                             `Parte ${epilogueNum}: ` + i18n.epilogueTitle;
-
       if (datosIA) {
         var textoIA = datosIA.interpretation || datosIA.texto || datosIA.response;
-        var preguntaIA = datosIA.question || window.appState.consultationTitle || 'N/A';
+        var preguntaIA = datosIA.question || window.appState.question || window.appState.consultationTitle || 'N/A';
         
         docContent.push({
           stack: [
@@ -1137,7 +1459,7 @@
         { canvas: [{ type:'line', x1:0, y1:0, x2:515, y2:0, lineWidth:1, lineColor:'#000' }], margin: [0,0,0,15] },
         { text: i18n.aiThanksText, fontSize: 10, alignment: 'justify', margin: [0,0,0,15], lineHeight: 1.5 },
         
-        // --- BLOQUE TRUSTPILOT  ---
+        // --- BLOQUE TRUSTPILOT ---
         { 
           text: [
             textoAntes,
@@ -1150,11 +1472,41 @@
             textoDespues
           ], 
           fontSize: 10, 
-          margin: [0, 0, 0, 20], 
+          margin: [0, 0, 0, 14], 
           lineHeight: 1.5, 
           alignment: 'justify' 
         },
-        // --------------------------------------
+
+        // --- INSIGNIA GOOGLE PREFERRED SOURCE ---
+        { text: i18n.googlePrefCta, fontSize: 9.5, color: '#333333', margin: [0, 0, 0, 6] },
+        {
+          table: {
+            widths: ['auto'],
+            body: [[
+              {
+                text: [
+                  { text: 'G', bold: true, color: '#4285F4', fontSize: 11.5 },
+                  { text: 'o', bold: true, color: '#EA4335', fontSize: 11.5 },
+                  { text: 'o', bold: true, color: '#FBBC05', fontSize: 11.5 },
+                  { text: 'g', bold: true, color: '#4285F4', fontSize: 11.5 },
+                  { text: 'l', bold: true, color: '#34A853', fontSize: 11.5 },
+                  { text: 'e', bold: true, color: '#EA4335', fontSize: 11.5 },
+                  { text: '  ★  ' + i18n.googlePrefBtnText, bold: true, color: '#1a73e8', fontSize: 9.5, decoration: 'underline' }
+                ],
+                link: GOOGLE_PREFERRED_URL,
+                fillColor: '#f8f9fa',
+                margin: [10, 6, 10, 6]
+              }
+            ]]
+          },
+          layout: {
+            hLineWidth: function() { return 0.8; },
+            vLineWidth: function() { return 0.8; },
+            hLineColor: function() { return '#dadce0'; },
+            vLineColor: function() { return '#dadce0'; }
+          },
+          margin: [0, 0, 0, 18]
+        }
       ];
 
       if (dailingnaData) {
@@ -1186,6 +1538,23 @@
 
       docContent.push({ stack: epilogueStack });
 
+      var encodedMeta = encodeMetadataPayload({
+        v: 1,
+        type: 'iching',
+        lang: lang,
+        title: window.appState.consultationTitle || '',
+        name: window.appState.userName || '',
+        question: preguntaMostrar || '',
+        date: window.appState.consultationDate || defaultDate,
+        entryType: window.appState.entryType || 'interactive',
+        method: window.appState.method || 'coins',
+        mode: window.appState.mode || 'progressive',
+        hexagram: result.hexagram,
+        derivedHexagram: result.derivedHexagram || null,
+        rawLines: result.rawLines || [],
+        changingLines: result.changingLines || []
+      });
+
       var docDefinition = {
         pageSize: 'A4',
         pageMargins: [40, 60, 40, 55],
@@ -1199,7 +1568,7 @@
           title: 'El I Chingón - ' + i18n.coverMainTitle + ' (Hex ' + baseHexId + ')',
           author: 'Dài Líng Nà (黛灵娜) - elichingon.com',
           subject: 'I Ching Consultation Report - El I Chingón',
-          keywords: 'I Ching, oracle, consultation, El I Chingón, ' + (window.appState.consultationTitle || ''),
+          keywords: 'I Ching, oracle, consultation, El I Chingon | ELICHINGON_V1:' + encodedMeta,
           creator: 'elichingon.com'
         },
         header: function(currentPage, pageCount) {
@@ -1243,27 +1612,12 @@
 </script>
 
 <script>
-  document.addEventListener("DOMContentLoaded", async () => {
+  document.addEventListener("DOMContentLoaded", function() {
     if (!localStorage.getItem('iching_tutorial_visto')) {
       window.abrirTutorial(1);
     }
-
-    try {
-      const response = await fetch("/api/daily-status");
-      const data = await response.json();
-      
-      if (data.available !== undefined) {
-        const elementosContador = document.querySelectorAll(".contador-consultas");
-        elementosContador.forEach(el => {
-          el.innerText = data.available;
-          if (data.available === 0) {
-            el.style.color = "#ef4444"; 
-          }
-        });
-      }
-    } catch (e) {
-      console.warn("No se pudo cargar el contador de cupos.");
-    }
+    window.actualizarEstadoRed();
+    window.actualizarCuposDiarios();
   });
 </script>
 {{ end }}
