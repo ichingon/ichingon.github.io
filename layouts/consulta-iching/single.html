@@ -1,6 +1,7 @@
 {{ define "main" }}
 <script src="/app/lib/pdfmake.min.js"></script>
 <script src="/app/lib/vfs_fonts.js"></script>
+<script src="/app/lib/cover-posters.js"></script>
 
 <div class="consulta-iching-page" id="ichingAppRoot" data-lang="{{ .Language.Lang }}" data-default-date="{{ now.Format "2006-01-02" }}">
   <div class="iching-consultation-container">
@@ -1129,26 +1130,6 @@
     }
   }
 
-  function cargarImagenBase64(url) {
-    return fetch(url)
-      .then(function(res) {
-        if (!res.ok) throw new Error("Status " + res.status);
-        return res.blob();
-      })
-      .then(function(blob) {
-        return new Promise(function(resolve) {
-          var reader = new FileReader();
-          reader.onloadend = function() { resolve(reader.result); };
-          reader.onerror = function() { resolve(''); };
-          reader.readAsDataURL(blob);
-        });
-      })
-      .catch(function(err) {
-        console.warn("Imagen no disponible para el PDF:", err);
-        return null;
-      });
-  }
-
   function extraerBloque(obj) {
     if (!obj) return { text: '', commentary: '' };
     if (typeof obj === 'string') return { text: obj, commentary: '' };
@@ -1176,7 +1157,6 @@
     try {
       var jsonPath = '/data/hexagramas.' + lang + '.json';
       var fontPath = '/data/iching-font.b64';
-      var imgPath = '/img/iching-cover-poster.jpg';
       var dailingnaImgPath = '/img/dailingna-hexagrama33.jpg';
 
       var resHex = await fetch(jsonPath);
@@ -1187,19 +1167,8 @@
       if (!resFont.ok) throw new Error("No se pudo cargar la fuente: " + fontPath + " (Status: " + resFont.status + ")");
       var base64FontData = await resFont.text();
 
-      var logoData = null;
-      try {
-        logoData = await cargarImagenBase64(imgPath);
-      } catch (imgErr) {
-        console.warn("Logotipo omitido:", imgErr);
-      }
-
-      var dailingnaData = null;
-      try {
-        dailingnaData = await cargarImagenBase64(dailingnaImgPath);
-      } catch (imgErr) {
-        console.warn("Imagen de Dailingna omitida:", imgErr);
-      }
+      var logoData = await window.cargarPortadaAleatoriaBase64(lang);
+      var dailingnaData = await window.cargarImagenBase64(dailingnaImgPath);
 
       pdfMake.vfs = {
         "IChingCustom.ttf": base64FontData.trim()

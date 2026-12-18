@@ -1,4 +1,4 @@
-const CACHE_NAME = 'elichingon-v12';
+const CACHE_NAME = 'elichingon-v13';
 
 const CORE_ASSETS = [
   '/',
@@ -43,6 +43,7 @@ const CORE_ASSETS = [
   '/app/lib/najia-core.bundle.js',
   '/app/lib/pdfmake.min.js',
   '/app/lib/vfs_fonts.js',
+  '/app/lib/cover-posters.js',
 
   // Iconos, datos JSON, fuente PDF e imágenes
   '/android-chrome-192x192.png',

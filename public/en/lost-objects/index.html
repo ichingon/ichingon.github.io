@@ -887,6 +887,7 @@
 <script src="/app/lib/pdfmake.min.js"></script>
 <script src="/app/lib/vfs_fonts.js"></script>
 <script src="/app/lib/najia-core.bundle.js"></script>
+<script src="/app/lib/cover-posters.js"></script>
 
 <div class="objetos-page" id="objetosAppRoot" data-lang="en">
   <div class="objetos-container">
@@ -987,7 +988,7 @@
                  (AAAA-MM-DD)
               </label>
               <input type="text" id="consultationDate" class="form-input" maxlength="10"
-                value="2026-12-16" readonly
+                value="2026-12-17" readonly
                 style="background:#1a1a1a;cursor:not-allowed;">
             </div>
 
@@ -2058,12 +2059,6 @@
     }
   };
 
-  function cargarImagenBase64(url) {
-    return fetch(url).then(function(r){ if(!r.ok) throw new Error(r.status); return r.blob(); })
-      .then(function(b){ return new Promise(function(res){ var fr=new FileReader(); fr.onloadend=function(){res(fr.result);}; fr.readAsDataURL(b); }); })
-      .catch(function(){ return null; });
-  }
-
   window.generarPdfObjetos = async function(datosIA) {
     window.sincronizarCamposObjetosDesdeFase3();
     var lang = window.objetosLang || 'es';
@@ -2082,8 +2077,8 @@
       if (!resFont.ok) throw new Error('No se pudo cargar la fuente: ' + resFont.status);
       var base64FontData = await resFont.text();
 
-      var logoData = await cargarImagenBase64('\/img\/iching-cover-poster.jpg');
-      var dailingnaData = await cargarImagenBase64('\/img\/dailingna-hexagrama33.jpg');
+      var logoData = await window.cargarPortadaAleatoriaBase64(lang, '\/img\/iching-cover-poster.jpg');
+      var dailingnaData = await window.cargarImagenBase64('\/img\/dailingna-hexagrama33.jpg');
 
       pdfMake.vfs = { 'IChingCustom.ttf': base64FontData.trim() };
       pdfMake.fonts = { IChingCustom: { normal:'IChingCustom.ttf', bold:'IChingCustom.ttf', italics:'IChingCustom.ttf', bolditalics:'IChingCustom.ttf' } };
