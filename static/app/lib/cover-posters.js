@@ -3,6 +3,7 @@
     { id: '3coins', localized: false },
     { id: 'against-drunken-cat-paws', localized: false },
     { id: 'babbage-computer', localized: false },
+    { id: 'chinese_lady_seated', localized: false },
     { id: 'daughter-of-dragon', localized: false },
     { id: 'el-hexagrama11-de-el-ichingon', localized: false },
     { id: 'el-ichingon-art-deco-poster', localized: false },
@@ -14,10 +15,14 @@
     { id: 'monkey-mind', localized: false },
     { id: 'qing_dynasty1', localized: false },
     { id: 'renshou-pagoda', localized: false },
+    { id: 'song-dynasty1', localized: false },
+    { id: 'song-dynasty2', localized: false },
     { id: 'strange-loop-iching', localized: false },
     { id: 'suspiria', localized: false },
     { id: 'traje_chingon', localized: false },
-    { id: 'woman-avenger', localized: false }
+    { id: 'woman-avenger1', localized: false },
+    { id: 'woman-avenger1', localized: false },
+    { id: 'woman-avenger3', localized: false }
   ];
 
   var DEFAULT_FALLBACK = '/img/iching-cover-poster.jpg';
