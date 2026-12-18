@@ -1270,7 +1270,14 @@
       if (!resFont.ok) throw new Error('No se pudo cargar la fuente: ' + resFont.status);
       var base64FontData = await resFont.text();
 
-      var logoData = await window.cargarPortadaAleatoriaBase64(lang, '{{ "img/iching-cover-poster.jpg" | relURL }}');
+      var contextoSeed = (datosIA && datosIA.contexto !== undefined) ? datosIA.contexto : (window.objetosState.contexto || '');
+      var logoData = await window.cargarPortadaBase64(lang, {
+        date: window.objetosState.fecha,
+        name: window.objetosState.nombre,
+        title: window.objetosState.objeto,
+        context: contextoSeed,
+        lines: (window.objetosState.result && window.objetosState.result.rawLines) || []
+      }, '{{ "img/iching-cover-poster.jpg" | relURL }}');
       var dailingnaData = await window.cargarImagenBase64('{{ "img/dailingna-hexagrama33.jpg" | relURL }}');
 
       pdfMake.vfs = { 'IChingCustom.ttf': base64FontData.trim() };

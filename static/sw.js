@@ -1,4 +1,4 @@
-const CACHE_NAME = 'elichingon-v13';
+const CACHE_NAME = 'elichingon-v14';
 
 const CORE_ASSETS = [
   '/',
@@ -272,8 +272,9 @@ self.addEventListener('fetch', (event) => {
         }
       }
 
-      // Cache-First puro para estáticos: evita reescribir en disco en cada recarga
-      const cached = await caches.match(request, { ignoreSearch: true });
+      // Cache-First aislado a la versión actual: nunca sirve JS de cachés viejas
+      const currentCache = await caches.open(CACHE_NAME);
+      const cached = await currentCache.match(request, { ignoreSearch: true });
       if (cached) {
         return cached;
       }

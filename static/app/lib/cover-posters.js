@@ -13,6 +13,8 @@
     { id: 'iching-as-mirror', localized: false },
     { id: 'marvelous-chinese-oracle', localized: true },
     { id: 'monkey-mind', localized: false },
+    { id: 'moonlight', localized: false },
+    { id: 'oraculo-binario', localized: true },
     { id: 'qing_dynasty1', localized: false },
     { id: 'renshou-pagoda', localized: false },
     { id: 'song-dynasty1', localized: false },
@@ -21,11 +23,37 @@
     { id: 'suspiria', localized: false },
     { id: 'traje_chingon', localized: false },
     { id: 'woman-avenger1', localized: false },
-    { id: 'woman-avenger1', localized: false },
+    { id: 'woman-avenger2', localized: false },
     { id: 'woman-avenger3', localized: false }
   ];
 
   var DEFAULT_FALLBACK = '/img/iching-cover-poster.jpg';
+
+  function hashFNV1a(str) {
+    var hash = 2166136261;
+    for (var i = 0; i < str.length; i++) {
+      hash ^= str.charCodeAt(i);
+      hash = Math.imul(hash, 16777619);
+    }
+    return hash >>> 0;
+  }
+
+  function buildCoverSeed(seedData) {
+    if (!seedData) return '';
+    if (typeof seedData === 'string') return seedData.trim();
+
+    var linesStr = Array.isArray(seedData.lines)
+      ? seedData.lines.join('')
+      : String(seedData.lines || '');
+
+    return [
+      String(seedData.date || '').trim(),
+      String(seedData.name || '').trim(),
+      String(seedData.title || '').trim(),
+      String(seedData.context || '').trim(),
+      linesStr.trim()
+    ].join('|');
+  }
 
   window.cargarImagenBase64 = function(url) {
     return fetch(url)
@@ -47,23 +75,18 @@
       });
   };
 
-  window.getRandomCoverUrl = function(lang) {
+  window.getCoverUrl = function(lang, seedData) {
     var supported = ['es', 'en', 'de'];
     var safeLang = supported.indexOf(lang) !== -1 ? lang : 'en';
-    var lastId = null;
+    var seed = buildCoverSeed(seedData);
+    var picked;
 
-    try {
-      lastId = sessionStorage.getItem('iching_last_poster');
-    } catch (e) {}
-
-    var pool = COVER_POSTERS.filter(function(p) { return p.id !== lastId; });
-    if (pool.length === 0) pool = COVER_POSTERS;
-
-    var picked = pool[Math.floor(Math.random() * pool.length)];
-
-    try {
-      sessionStorage.setItem('iching_last_poster', picked.id);
-    } catch (e) {}
+    if (seed) {
+      var index = hashFNV1a(seed) % COVER_POSTERS.length;
+      picked = COVER_POSTERS[index];
+    } else {
+      picked = COVER_POSTERS[Math.floor(Math.random() * COVER_POSTERS.length)];
+    }
 
     var filename = picked.localized
       ? picked.id + '.' + safeLang + '.jpg'
@@ -72,8 +95,8 @@
     return '/img/cover-posters/' + filename;
   };
 
-  window.cargarPortadaAleatoriaBase64 = async function(lang, fallbackUrl) {
-    var imgPath = window.getRandomCoverUrl(lang);
+  window.cargarPortadaBase64 = async function(lang, seedData, fallbackUrl) {
+    var imgPath = window.getCoverUrl(lang, seedData);
     var data = await window.cargarImagenBase64(imgPath);
     if (!data) {
       data = await window.cargarImagenBase64(fallbackUrl || DEFAULT_FALLBACK);

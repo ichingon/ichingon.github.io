@@ -1167,7 +1167,14 @@
       if (!resFont.ok) throw new Error("No se pudo cargar la fuente: " + fontPath + " (Status: " + resFont.status + ")");
       var base64FontData = await resFont.text();
 
-      var logoData = await window.cargarPortadaAleatoriaBase64(lang);
+      var preguntaSeed = (datosIA && datosIA.question) ? datosIA.question : (window.appState.question || '');
+      var logoData = await window.cargarPortadaBase64(lang, {
+        date: window.appState.consultationDate,
+        name: window.appState.userName,
+        title: window.appState.consultationTitle,
+        context: preguntaSeed,
+        lines: window.appState.result.rawLines || []
+      });
       var dailingnaData = await window.cargarImagenBase64(dailingnaImgPath);
 
       pdfMake.vfs = {
