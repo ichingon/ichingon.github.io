@@ -7,57 +7,150 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Tutorial Onboarding - Objetos Perdidos</title>
 <style>
-    :root {
-      background: transparent !important;
-      color-scheme: dark;
-    }
-    html, body {
-      margin: 0; padding: 0; width: 100%; height: 100%;
-      background: transparent !important;
-      background-color: transparent !important;
-    }
+  /* === MODO DÍA (Por defecto) === */
+  :root {
+    background: transparent !important;
+    color-scheme: light;
+    --tut-overlay: rgba(15, 23, 42, 0.28);
+    --tut-box-bg: #ffffff;
+    --tut-box-border: #cbd5e1;
+    --tut-shadow: 0 10px 30px rgba(15, 23, 42, 0.22);
+    --tut-title: #18181b;
+    --tut-desc: #3f3f46;
+    --tut-muted: #52525b;
+    --tut-close: #64748b;
+    --tut-img-border: #cbd5e1;
+    --tut-skip: #64748b;
+    --tut-cat-bg: #f8fafc;
+    --tut-cat-accent: #b45309;
+  }
 
-    .overlay { display: flex; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.3); justify-content: center; align-items: center; padding: 16px; box-sizing: border-box; }
+  /* === MODO OSCURO === */
+  html.dark {
+    color-scheme: dark;
+    --tut-overlay: rgba(0, 0, 0, 0.3);
+    --tut-box-bg: rgba(20, 20, 20, 0.98);
+    --tut-box-border: #333;
+    --tut-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+    --tut-title: #fff;
+    --tut-desc: #ccc;
+    --tut-muted: #999;
+    --tut-close: #888;
+    --tut-img-border: #444;
+    --tut-skip: #666;
+    --tut-cat-bg: rgba(255, 255, 255, 0.03);
+    --tut-cat-accent: #f59e0b;
+  }
 
-    .modal-box { background: rgba(20, 20, 20, 0.98); border: 1px solid #333; max-width: 400px; width: 100%; padding: 20px; border-radius: 4px; text-align: center; position: relative; box-sizing: border-box; box-shadow: 0 10px 30px rgba(0,0,0,0.8); font-family: sans-serif; max-height: 90vh; overflow-y: auto; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent !important;
+    background-color: transparent !important;
+  }
 
-    .close-btn { position: absolute; top: 12px; right: 16px; background: none; border: none; color: #888; font-size: 1.2rem; cursor: pointer; }
-    .tutorial-slide { display: none; }
+  .overlay {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--tut-overlay);
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    box-sizing: border-box;
+  }
 
-    .tutorial-img {
-      width: 100%;
-      max-height: 180px;
-      object-fit: cover;
-      border-radius: 4px;
-      border: 1px solid #444;
-      margin-bottom: 12px;
-    }
+  .modal-box {
+    background: var(--tut-box-bg);
+    border: 1px solid var(--tut-box-border);
+    max-width: 400px;
+    width: 100%;
+    padding: 20px;
+    border-radius: 4px;
+    text-align: center;
+    position: relative;
+    box-sizing: border-box;
+    box-shadow: var(--tut-shadow);
+    font-family: sans-serif;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
 
-    .btn-action { width: 100%; padding: 12px; border-radius: 2px; cursor: pointer; background-color: #f59e0b; border: 1px solid #d97706; color: #111827; font-weight: 600; font-size: 0.88rem; transition: opacity 0.2s; }
-    .btn-action:hover { opacity: 0.9; }
-    .btn-skip { background: none; border: none; color: #666; font-size: 0.8rem; text-decoration: underline; cursor: pointer; margin-top: 12px; }
+  .close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    color: var(--tut-close);
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
 
-    .categoria-bloque {
-      text-align: left;
-      background: rgba(255,255,255,0.03);
-      border-left: 2px solid #f59e0b;
-      padding: 8px 10px;
-      margin-bottom: 8px;
-      border-radius: 2px;
-    }
-    .categoria-bloque strong {
-      display: block;
-      color: #f59e0b;
-      font-size: 0.82rem;
-      margin-bottom: 3px;
-    }
-    .categoria-bloque p {
-      font-size: 0.78rem;
-      color: #ccc;
-      line-height: 1.4;
-      margin: 0;
-    }
-  </style>
+  .tutorial-slide { display: none; }
+  .tutorial-slide h3 { color: var(--tut-title) !important; }
+  .tutorial-slide > p { color: var(--tut-desc) !important; }
+  #tut-cierre4 { color: var(--tut-muted) !important; }
+
+  .tutorial-img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--tut-img-border);
+    margin-bottom: 12px;
+  }
+
+  .btn-action {
+    width: 100%;
+    padding: 12px;
+    border-radius: 2px;
+    cursor: pointer;
+    background-color: #f59e0b;
+    border: 1px solid #d97706;
+    color: #111827;
+    font-weight: 600;
+    font-size: 0.88rem;
+    transition: opacity 0.2s;
+  }
+  .btn-action:hover { opacity: 0.9; }
+
+  .btn-skip {
+    background: none;
+    border: none;
+    color: var(--tut-skip);
+    font-size: 0.8rem;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-top: 12px;
+  }
+
+  .categoria-bloque {
+    text-align: left;
+    background: var(--tut-cat-bg);
+    border-left: 2px solid var(--tut-cat-accent);
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 2px;
+  }
+  .categoria-bloque strong {
+    display: block;
+    color: var(--tut-cat-accent);
+    font-size: 0.82rem;
+    margin-bottom: 3px;
+  }
+  .categoria-bloque p {
+    font-size: 0.78rem;
+    color: var(--tut-desc);
+    line-height: 1.4;
+    margin: 0;
+  }
+</style>
 </head>
 <body>
 
@@ -128,6 +221,31 @@
 </div>
 
 <script>
+  function syncTheme() {
+    var dark = true;
+    try {
+      if (window.parent && window.parent !== window && window.parent.document) {
+        dark = window.parent.document.documentElement.classList.contains('dark');
+      } else {
+        dark = localStorage.getItem('appearance') !== 'light';
+      }
+    } catch (_) {
+      dark = localStorage.getItem('appearance') !== 'light';
+    }
+    document.documentElement.classList.toggle('dark', dark);
+  }
+
+  syncTheme();
+  window.addEventListener('storage', syncTheme);
+  try {
+    if (window.parent && window.parent !== window && window.parent.document) {
+      new MutationObserver(syncTheme).observe(
+        window.parent.document.documentElement,
+        { attributes: true, attributeFilter: ['class'] }
+      );
+    }
+  } catch (_) {}
+
   var I18N_TUTORIAL = {
     es: {
       t1: "¿Buscas algo que se ha perdido?",

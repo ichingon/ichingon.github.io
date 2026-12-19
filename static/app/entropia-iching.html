@@ -6,8 +6,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>I Ching Entropy Generator</title>
 <style>
+  /* === MODO DÍA (Por defecto) === */
   :root {
+    color-scheme: light;
+    --kec-bg: #f8fafc;
+    --kec-bg-grad:
+      radial-gradient(at 0% 0%, rgba(217, 119, 6, 0.10) 0px, transparent 45%),
+      radial-gradient(at 100% 0%, rgba(180, 83, 9, 0.08) 0px, transparent 45%),
+      radial-gradient(at 50% 100%, rgba(148, 163, 184, 0.16) 0px, transparent 50%);
+    --kec-accent: #b45309;
+    --kec-accent-soft: rgba(180, 83, 9, 0.45);
+    --kec-accent-hover: rgba(180, 83, 9, 0.14);
+    --kec-accent-glow: rgba(180, 83, 9, 0.22);
+    --kec-panel-bg: rgba(255, 255, 255, 0.88);
+    --kec-canvas-bg: rgba(255, 255, 255, 0.96);
+    --kec-disabled-bg: rgba(241, 245, 249, 0.75);
+    --kec-disabled-border: rgba(100, 116, 139, 0.28);
+    --kec-disabled-text: rgba(100, 116, 139, 0.55);
+    --kec-glyph: #92400e;
+  }
+
+  /* === MODO OSCURO === */
+  html.dark {
     color-scheme: dark;
+    --kec-bg: #080a0f;
+    --kec-bg-grad:
+      radial-gradient(at 0% 0%, rgba(30, 50, 100, 0.6) 0px, transparent 45%),
+      radial-gradient(at 100% 0%, rgba(70, 30, 90, 0.5) 0px, transparent 45%),
+      radial-gradient(at 50% 100%, rgba(15, 32, 67, 0.7) 0px, transparent 50%);
+    --kec-accent: #ee5;
+    --kec-accent-soft: rgba(238, 238, 85, 0.4);
+    --kec-accent-hover: rgba(238, 238, 85, 0.2);
+    --kec-accent-glow: rgba(238, 238, 85, 0.25);
+    --kec-panel-bg: rgba(0, 0, 0, 0.7);
+    --kec-canvas-bg: rgba(4, 6, 12, 0.85);
+    --kec-disabled-bg: rgba(0, 0, 0, 0.4);
+    --kec-disabled-border: rgba(255, 255, 255, 0.15);
+    --kec-disabled-text: rgba(255, 255, 255, 0.2);
+    --kec-glyph: #ee5;
   }
 
   *, *::before, *::after {
@@ -19,14 +55,11 @@
     width: 100%;
     height: 100dvh;
     min-height: 100vh;
-    background-color: #080a0f !important;
-    background-image: 
-      radial-gradient(at 0% 0%, rgba(30, 50, 100, 0.6) 0px, transparent 45%),    
-      radial-gradient(at 100% 0%, rgba(70, 30, 90, 0.5) 0px, transparent 45%),   
-      radial-gradient(at 50% 100%, rgba(15, 32, 67, 0.7) 0px, transparent 50%) !important;
+    background-color: var(--kec-bg) !important;
+    background-image: var(--kec-bg-grad) !important;
     background-attachment: fixed !important;
     background-size: cover !important;
-    color: #ee5 !important;
+    color: var(--kec-accent) !important;
     font-family: system-ui, -apple-system, sans-serif;
     display: flex;
     justify-content: center;
@@ -48,7 +81,6 @@
     overflow: hidden;
   }
 
-  /* Panel de control dividido en 3 columnas exactas para acomodar el botón de ayuda sin solapes */
   .control-panel {
     display: grid;
     grid-template-columns: 1fr 1fr 38px;
@@ -65,14 +97,14 @@
     justify-content: center;
     height: 100%;
     padding: 0;
-    border: 1px solid rgba(238, 238, 85, 0.4);
+    border: 1px solid var(--kec-accent-soft);
     border-radius: 2px;
-    background-color: rgba(0, 0, 0, 0.7);
+    background-color: var(--kec-panel-bg);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
     font-family: "SF Mono", "Fira Code", "Cascadia Code", "Courier New", Courier, monospace;
     font-size: 1.1rem;
-    color: #ee5;
+    color: var(--kec-accent);
     letter-spacing: 2px;
     user-select: none;
     -webkit-user-select: none;
@@ -85,17 +117,17 @@
 
   .progress-box .block.completed {
     opacity: 1;
-    color: #ee5;
+    color: var(--kec-accent);
   }
 
   .btn-generate {
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.7);
+    background: var(--kec-panel-bg);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
-    border: 1px solid #ee5;
-    color: #ee5;
+    border: 1px solid var(--kec-accent);
+    color: var(--kec-accent);
     padding: 0 4px;
     font-family: inherit;
     font-size: 0.8rem;
@@ -115,27 +147,26 @@
   }
 
   .btn-generate:hover:not(:disabled), .btn-generate:active:not(:disabled) {
-    background: rgba(238, 238, 85, 0.2);
-    box-shadow: 0 0 10px rgba(238, 238, 85, 0.25);
+    background: var(--kec-accent-hover);
+    box-shadow: 0 0 10px var(--kec-accent-glow);
   }
 
   .btn-generate:disabled {
-    border-color: rgba(255, 255, 255, 0.15);
-    color: rgba(255, 255, 255, 0.2);
-    background: rgba(0, 0, 0, 0.4);
+    border-color: var(--kec-disabled-border);
+    color: var(--kec-disabled-text);
+    background: var(--kec-disabled-bg);
     cursor: not-allowed;
     pointer-events: none;
   }
 
-  /* Botón de ayuda integrado limpiamente en el grid */
   .btn-help-inline {
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.7);
+    background: var(--kec-panel-bg);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
-    border: 1px solid rgba(238, 238, 85, 0.5);
-    color: #ee5;
+    border: 1px solid var(--kec-accent-soft);
+    color: var(--kec-accent);
     font-size: 16px;
     border-radius: 2px;
     cursor: pointer;
@@ -147,8 +178,8 @@
     user-select: none;
   }
   .btn-help-inline:hover {
-    background: rgba(238, 238, 85, 0.2);
-    border-color: #ee5;
+    background: var(--kec-accent-hover);
+    border-color: var(--kec-accent);
   }
 
   .container {
@@ -156,15 +187,15 @@
     width: 100%;
     aspect-ratio: 1 / 1;
     max-height: 384px;
-    border: 1px solid #ee5;
-    background-color: rgba(4, 6, 12, 0.85);
+    border: 1px solid var(--kec-accent);
+    background-color: var(--kec-canvas-bg);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
     cursor: crosshair;
     overflow: hidden;
     touch-action: none;
   }
-  
+
   .heaven-in-container {
     position: absolute;
     width: 80%;
@@ -173,19 +204,19 @@
     left: 50%;
     transform: translate(-50%, -50%);
     border-radius: 50%;
-    border: 1px solid #ee5;
+    border: 1px solid var(--kec-accent);
     pointer-events: none;
     z-index: 1;
   }
 
   .earth-in-container {
     position: absolute;
-    width: 70.90%; 
+    width: 70.90%;
     aspect-ratio: 1 / 1;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    border: 1px solid #ee5;
+    border: 1px solid var(--kec-accent);
     pointer-events: none;
     z-index: 1;
   }
@@ -209,13 +240,13 @@
     flex-direction: column-reverse;
     justify-content: space-evenly;
     padding: 0.4em 0.8em;
-    border: 1px solid rgba(238, 238, 85, 0.4);
-    background-color: rgba(0, 0, 0, 0.7);
+    border: 1px solid var(--kec-accent-soft);
+    background-color: var(--kec-panel-bg);
     backdrop-filter: blur(4px);
     -webkit-backdrop-filter: blur(4px);
     font-family: "SF Mono", "Fira Code", "Cascadia Code", "Courier New", Courier, monospace;
     font-size: 1.2rem;
-    color: #ee5;
+    color: var(--kec-accent);
     user-select: none;
     -webkit-user-select: none;
   }
@@ -240,13 +271,13 @@
   .hex-slot .val {
     justify-self: end;
     margin-right: 2ch;
-    opacity: 0.6;
+    opacity: 0.65;
     font-size: 0.95em;
   }
 
   .hex-slot .glyph {
     letter-spacing: 0;
-    color: #ee5;
+    color: var(--kec-glyph);
     text-align: center;
   }
 </style>
@@ -288,6 +319,34 @@
 
 <script>
 (() => {
+  let isDarkTheme = true;
+
+  function syncTheme() {
+    let dark = true;
+    try {
+      if (window.parent && window.parent !== window && window.parent.document) {
+        dark = window.parent.document.documentElement.classList.contains('dark');
+      } else {
+        dark = localStorage.getItem('appearance') !== 'light';
+      }
+    } catch (_) {
+      dark = localStorage.getItem('appearance') !== 'light';
+    }
+    isDarkTheme = dark;
+    document.documentElement.classList.toggle('dark', dark);
+  }
+
+  syncTheme();
+  window.addEventListener('storage', syncTheme);
+  try {
+    if (window.parent && window.parent !== window && window.parent.document) {
+      new MutationObserver(syncTheme).observe(
+        window.parent.document.documentElement,
+        { attributes: true, attributeFilter: ['class'] }
+      );
+    }
+  } catch (_) {}
+
   // Forzar el scroll al tope inmediatamente al cargar
   window.scrollTo(0, 0);
   if ('scrollRestoration' in history) {
@@ -442,8 +501,10 @@
       ctx.save();
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(238, 238, 85, ${p.alpha})`;
-      ctx.shadowColor = '#ee5';
+      ctx.fillStyle = isDarkTheme
+        ? `rgba(238, 238, 85, ${p.alpha})`
+        : `rgba(180, 83, 9, ${p.alpha})`;
+      ctx.shadowColor = isDarkTheme ? '#ee5' : '#d97706';
       ctx.shadowBlur = 6;
       ctx.fill();
       ctx.restore();

@@ -6,14 +6,87 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Interpretación IA - Objetos Perdidos</title>
 <style>
-  :root { color-scheme: dark; }
+  /* === MODO DÍA (Por defecto) === */
+  :root {
+    color-scheme: light;
+    --app-accent: #b45309;
+    --ia-bg: transparent;
+    --ia-modal-bg: #ffffff;
+    --ia-modal-border: #cbd5e1;
+    --ia-close-bg: #f1f5f9;
+    --ia-close-border: #cbd5e1;
+    --ia-close-text: #334155;
+    --ia-title: #18181b;
+    --ia-subtitle: #52525b;
+    --ia-label: #3f3f46;
+    --ia-input-bg: #ffffff;
+    --ia-input-border: #cbd5e1;
+    --ia-input-text: #18181b;
+    --ia-legal-bg: #f8fafc;
+    --ia-legal-border: #e2e8f0;
+    --ia-legal-text: #52525b;
+    --ia-check-text: #3f3f46;
+    --ia-btn-bg: rgba(217, 119, 6, 0.12);
+    --ia-btn-hover: rgba(217, 119, 6, 0.22);
+    --ia-btn-text: #78350f;
+    --ia-btn-dis-bg: #f1f5f9;
+    --ia-btn-dis-border: #cbd5e1;
+    --ia-btn-dis-text: #94a3b8;
+    --ia-sec-border: #cbd5e1;
+    --ia-sec-text: #475569;
+    --ia-sec-hover: #f1f5f9;
+    --ia-result-bg: #f8fafc;
+    --ia-result-border: #cbd5e1;
+    --ia-result-text: #18181b;
+    --ia-accent-soft-bg: rgba(217, 119, 6, 0.08);
+    --ia-accent-soft-border: rgba(180, 83, 9, 0.35);
+    --ia-error: #dc2626;
+  }
+
+  /* === MODO OSCURO === */
+  html.dark {
+    color-scheme: dark;
+    --app-accent: #f59e0b;
+    --ia-bg: transparent;
+    --ia-modal-bg: rgba(20, 20, 20, 0.98);
+    --ia-modal-border: #444;
+    --ia-close-bg: #222;
+    --ia-close-border: #666;
+    --ia-close-text: #fff;
+    --ia-title: #fff;
+    --ia-subtitle: #888;
+    --ia-label: #ccc;
+    --ia-input-bg: #111;
+    --ia-input-border: #444;
+    --ia-input-text: #fff;
+    --ia-legal-bg: rgba(0, 0, 0, 0.4);
+    --ia-legal-border: #222;
+    --ia-legal-text: #777;
+    --ia-check-text: #aaa;
+    --ia-btn-bg: #222;
+    --ia-btn-hover: rgba(245, 158, 11, 0.15);
+    --ia-btn-text: #fff;
+    --ia-btn-dis-bg: #111;
+    --ia-btn-dis-border: #444;
+    --ia-btn-dis-text: #666;
+    --ia-sec-border: #444;
+    --ia-sec-text: #ccc;
+    --ia-sec-hover: rgba(255, 255, 255, 0.05);
+    --ia-result-bg: #111;
+    --ia-result-border: #444;
+    --ia-result-text: #eee;
+    --ia-accent-soft-bg: rgba(245, 158, 11, 0.05);
+    --ia-accent-soft-border: rgba(245, 158, 11, 0.3);
+    --ia-error: #ff6b6b;
+  }
+
   *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 
   html, body {
     width: 100%;
     min-height: 100%;
-    background-color: #080a0f !important;
-    color: #ee5 !important;
+    background-color: var(--ia-bg) !important;
+    color: var(--app-accent) !important;
     font-family: system-ui, -apple-system, sans-serif;
     display: flex;
     justify-content: center;
@@ -25,8 +98,8 @@
   .modal-wrapper {
     width: 100%;
     max-width: 480px;
-    background: rgba(20, 20, 20, 0.98);
-    border: 1px solid #444;
+    background: var(--ia-modal-bg);
+    border: 1px solid var(--ia-modal-border);
     padding: 24px;
     border-radius: 4px;
     box-sizing: border-box;
@@ -37,9 +110,9 @@
     position: absolute;
     top: 12px;
     right: 12px;
-    background: #222;
-    border: 1px solid #666;
-    color: #fff;
+    background: var(--ia-close-bg);
+    border: 1px solid var(--ia-close-border);
+    color: var(--ia-close-text);
     font-size: 18px;
     font-weight: bold;
     width: 30px;
@@ -50,11 +123,12 @@
     justify-content: center;
     cursor: pointer;
     z-index: 10;
-    transition: background 0.2s, border-color 0.2s;
+    transition: background 0.2s, border-color 0.2s, color 0.2s;
   }
   .close-btn-abs:hover {
     background: #ef4444;
     border-color: #f87171;
+    color: #fff;
   }
 
   .modal-header {
@@ -62,31 +136,31 @@
     padding-right: 30px;
   }
 
-  .title { font-size: 1.1rem; margin: 0; color: #fff; text-align: center; }
-  .subtitle { font-size: 0.8rem; color: #888; text-align: center; margin-bottom: 20px; line-height: 1.4; }
+  .title { font-size: 1.1rem; margin: 0; color: var(--ia-title); text-align: center; }
+  .subtitle { font-size: 0.8rem; color: var(--ia-subtitle); text-align: center; margin-bottom: 20px; line-height: 1.4; }
 
   .form-group { margin-bottom: 16px; }
-  .form-label { display: block; font-size: 0.85rem; color: #ccc; margin-bottom: 6px; }
+  .form-label { display: block; font-size: 0.85rem; color: var(--ia-label); margin-bottom: 6px; }
 
   .form-input {
     width: 100%;
     padding: 10px;
-    background: #111;
-    border: 1px solid #444;
-    color: #fff;
+    background: var(--ia-input-bg);
+    border: 1px solid var(--ia-input-border);
+    color: var(--ia-input-text);
     font-size: 0.9rem;
     border-radius: 2px;
     box-sizing: border-box;
     font-family: inherit;
   }
-  .form-input:focus { border-color: var(--app-accent, #f59e0b); outline: none; }
+  .form-input:focus { border-color: var(--app-accent); outline: none; }
 
   .legal-disclaimer {
     font-size: 0.7rem;
-    color: #777;
-    background: rgba(0, 0, 0, 0.4);
+    color: var(--ia-legal-text);
+    background: var(--ia-legal-bg);
     padding: 10px;
-    border: 1px solid #222;
+    border: 1px solid var(--ia-legal-border);
     margin-bottom: 12px;
     line-height: 1.4;
     border-radius: 2px;
@@ -98,7 +172,7 @@
     align-items: flex-start;
     gap: 8px;
     font-size: 0.8rem;
-    color: #aaa;
+    color: var(--ia-check-text);
     margin: 0 0 16px 0;
     cursor: pointer;
   }
@@ -107,9 +181,9 @@
   .btn-action {
     width: 100%;
     padding: 12px;
-    background: #222;
-    border: 1px solid var(--app-accent, #f59e0b);
-    color: #fff;
+    background: var(--ia-btn-bg);
+    border: 1px solid var(--app-accent);
+    color: var(--ia-btn-text);
     font-size: 0.88rem;
     cursor: pointer;
     border-radius: 2px;
@@ -117,16 +191,16 @@
     box-sizing: border-box;
     font-weight: 500;
   }
-  .btn-action:hover { background: rgba(245, 158, 11, 0.15); }
-  .btn-action:disabled { border-color: #444; color: #666; background: #111; cursor: not-allowed; }
+  .btn-action:hover { background: var(--ia-btn-hover); }
+  .btn-action:disabled { border-color: var(--ia-btn-dis-border); color: var(--ia-btn-dis-text); background: var(--ia-btn-dis-bg); cursor: not-allowed; }
 
   .btn-secondary {
     background: transparent;
-    border: 1px solid #444;
-    color: #ccc;
+    border: 1px solid var(--ia-sec-border);
+    color: var(--ia-sec-text);
     margin-top: 8px;
   }
-  .btn-secondary:hover { background: rgba(255, 255, 255, 0.05); }
+  .btn-secondary:hover { background: var(--ia-sec-hover); }
 
   .modal-view { display: none; }
   .modal-view.active { display: block; }
@@ -135,14 +209,15 @@
     width: 100%;
     max-width: 320px;
     border-radius: 4px;
-    border: 1px solid #444;
+    border: 1px solid var(--ia-modal-border);
     margin: 0 auto 14px auto;
     display: block;
   }
 
   .loading-text {
     font-size: 0.85rem;
-    color: #ccc;
+    color: var(--ia-label);
+    text-align: center;
     animation: pulse 2s infinite ease-in-out;
   }
   @keyframes pulse {
@@ -154,11 +229,11 @@
     width: 100%;
     max-height: 260px;
     overflow-y: auto;
-    background: #111;
-    border: 1px solid #444;
+    background: var(--ia-result-bg);
+    border: 1px solid var(--ia-result-border);
     border-radius: 4px;
     padding: 16px;
-    color: #eee;
+    color: var(--ia-result-text);
     font-size: 0.9rem;
     line-height: 1.6;
     text-align: left;
@@ -169,34 +244,34 @@
 
   .credits-info {
     font-size: 0.8rem;
-    color: var(--app-accent, #f59e0b);
+    color: var(--app-accent);
     margin-bottom: 12px;
-    background: rgba(245, 158, 11, 0.05);
-    border: 1px dashed rgba(245, 158, 11, 0.3);
+    background: var(--ia-accent-soft-bg);
+    border: 1px dashed var(--ia-accent-soft-border);
     padding: 6px;
     border-radius: 2px;
   }
 
   .trustpilot-prompt {
     font-size: 0.8rem;
-    color: #aaa;
+    color: var(--ia-subtitle);
     text-align: center;
     margin-bottom: 12px;
     line-height: 1.4;
     padding: 0 10px;
   }
   .trustpilot-prompt a {
-    color: var(--app-accent, #f59e0b);
+    color: var(--app-accent);
     text-decoration: underline;
     text-underline-offset: 2px;
     transition: color 0.2s;
   }
   .trustpilot-prompt a:hover {
-    color: #fff;
+    color: var(--ia-title);
   }
 
   .error-msg {
-    color: #ff6b6b;
+    color: var(--ia-error);
     font-size: 0.78rem;
     margin-top: 6px;
     display: none;
@@ -204,8 +279,8 @@
 
   #free-claim-container {
     margin-bottom: 16px;
-    background: rgba(245, 158, 11, 0.05);
-    border: 1px dashed rgba(245, 158, 11, 0.3);
+    background: var(--ia-accent-soft-bg);
+    border: 1px dashed var(--ia-accent-soft-border);
     padding: 12px;
     border-radius: 4px;
     text-align: center;
@@ -305,6 +380,31 @@
 
 <script>
 (() => {
+  function syncTheme() {
+    let dark = true;
+    try {
+      if (window.parent && window.parent !== window && window.parent.document) {
+        dark = window.parent.document.documentElement.classList.contains('dark');
+      } else {
+        dark = localStorage.getItem('appearance') !== 'light';
+      }
+    } catch (_) {
+      dark = localStorage.getItem('appearance') !== 'light';
+    }
+    document.documentElement.classList.toggle('dark', dark);
+  }
+
+  syncTheme();
+  window.addEventListener('storage', syncTheme);
+  try {
+    if (window.parent && window.parent !== window && window.parent.document) {
+      new MutationObserver(syncTheme).observe(
+        window.parent.document.documentElement,
+        { attributes: true, attributeFilter: ['class'] }
+      );
+    }
+  } catch (_) {}
+
   const urlParams = new URLSearchParams(window.location.search);
   const lang = urlParams.get('lang') || 'es';
 
