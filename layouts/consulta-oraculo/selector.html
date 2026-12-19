@@ -84,6 +84,48 @@
 </div>
 
 <style>
+/* === VARIABLES: MODO DÍA (Por defecto) === */
+.oracle-selector-page,
+.info-modal {
+  --app-accent: #b45309;
+  --sel-title: #18181b;
+  --sel-desc: #3f3f46;
+  --sel-muted: #52525b;
+  --sel-card-bg: #ffffff;
+  --sel-card-hover: #f8fafc;
+  --sel-card-border: #d4d4d8;
+  --sel-media-bg: #e2e8f0;
+  --sel-info-bg: rgba(255, 255, 255, 0.92);
+  --sel-info-hover-bg: #ffffff;
+  --sel-info-border: #cbd5e1;
+  --sel-info-color: #475569;
+  --sel-overlay: rgba(15, 23, 42, 0.45);
+  --sel-modal-bg: #ffffff;
+  --sel-modal-border: #cbd5e1;
+  --sel-modal-shadow: 0 8px 30px rgba(15, 23, 42, 0.2);
+}
+
+/* === VARIABLES: MODO OSCURO === */
+html.dark .oracle-selector-page,
+html.dark .info-modal {
+  --app-accent: #eeee55;
+  --sel-title: #fff;
+  --sel-desc: #aaa;
+  --sel-muted: #888;
+  --sel-card-bg: rgba(20, 20, 20, 0.95);
+  --sel-card-hover: rgba(30, 30, 30, 0.95);
+  --sel-card-border: #333;
+  --sel-media-bg: #000;
+  --sel-info-bg: rgba(0, 0, 0, 0.7);
+  --sel-info-hover-bg: rgba(0, 0, 0, 0.9);
+  --sel-info-border: #555;
+  --sel-info-color: #aaa;
+  --sel-overlay: rgba(0, 0, 0, 0.75);
+  --sel-modal-bg: rgba(15, 15, 15, 0.98);
+  --sel-modal-border: #444;
+  --sel-modal-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
 .oracle-selector-page {
   display: flex;
   justify-content: center;
@@ -96,13 +138,13 @@
 .title {
   font-size: 1.6rem;
   text-align: center;
-  color: #fff;
+  color: var(--sel-title);
   margin: 0 0 8px 0;
 }
 .subtitle {
   font-size: 0.95rem;
   text-align: center;
-  color: #888;
+  color: var(--sel-muted);
   margin: 0 0 32px 0;
 }
 .options-grid {
@@ -122,15 +164,15 @@
 }
 .option-card {
   position: relative;
-  background: rgba(20, 20, 20, 0.95);
-  border: 1px solid #333;
+  background: var(--sel-card-bg);
+  border: 1px solid var(--sel-card-border);
   border-radius: 4px;
   padding: 20px;
   transition: border-color 0.2s, background 0.2s;
 }
 .option-card:hover {
-  border-color: var(--app-accent, #eeee55);
-  background: rgba(30, 30, 30, 0.95);
+  border-color: var(--app-accent);
+  background: var(--sel-card-hover);
 }
 .option-link {
   display: block;
@@ -143,7 +185,7 @@
   overflow: hidden;
   border-radius: 2px;
   margin-bottom: 16px;
-  background: #000;
+  background: var(--sel-media-bg);
 }
 .option-media img {
   width: 100%;
@@ -153,18 +195,19 @@
 }
 .option-title {
   font-size: 1.1rem;
-  color: #fff;
+  color: var(--sel-title);
   margin: 0 0 10px 0;
 }
 .option-desc {
   font-size: 0.85rem;
-  color: #aaa;
+  color: var(--sel-desc);
   line-height: 1.5;
   margin: 0 0 12px 0;
 }
 .option-cta {
   font-size: 0.85rem;
-  color: var(--app-accent, #eeee55);
+  color: var(--app-accent);
+  font-weight: 500;
 }
 .info-btn {
   position: absolute;
@@ -173,9 +216,9 @@
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  border: 1px solid #555;
-  background: rgba(0, 0, 0, 0.7);
-  color: #aaa;
+  border: 1px solid var(--sel-info-border);
+  background: var(--sel-info-bg);
+  color: var(--sel-info-color);
   font-size: 0.85rem;
   line-height: 1;
   cursor: pointer;
@@ -185,15 +228,15 @@
   transition: border-color 0.2s, color 0.2s, background 0.2s;
 }
 .info-btn:hover {
-  border-color: var(--app-accent, #eeee55);
-  color: var(--app-accent, #eeee55);
-  background: rgba(0, 0, 0, 0.9);
+  border-color: var(--app-accent);
+  color: var(--app-accent);
+  background: var(--sel-info-hover-bg);
 }
 .info-modal {
   position: fixed;
   inset: 0;
   z-index: 1000;
-  background: rgba(0, 0, 0, 0.75);
+  background: var(--sel-overlay);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -206,20 +249,20 @@
   position: relative;
   width: 100%;
   max-width: 420px;
-  background: rgba(15, 15, 15, 0.98);
-  border: 1px solid #444;
+  background: var(--sel-modal-bg);
+  border: 1px solid var(--sel-modal-border);
   border-radius: 4px;
   padding: 24px 20px 20px;
-  color: #ccc;
+  color: var(--sel-desc);
   font-size: 0.88rem;
   line-height: 1.6;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  box-shadow: var(--sel-modal-shadow);
 }
 .info-modal-box p {
   margin: 0;
 }
 .info-modal-box a {
-  color: var(--app-accent, #eeee55);
+  color: var(--app-accent);
   text-decoration: underline;
 }
 .info-modal-box a:hover {
@@ -233,7 +276,7 @@
   height: 28px;
   border: none;
   background: transparent;
-  color: #888;
+  color: var(--sel-muted);
   font-size: 1.2rem;
   line-height: 1;
   cursor: pointer;
@@ -243,7 +286,7 @@
   transition: color 0.2s;
 }
 .info-modal-close:hover {
-  color: var(--app-accent, #eeee55);
+  color: var(--app-accent);
 }
 
 @media (max-width: 600px) {
