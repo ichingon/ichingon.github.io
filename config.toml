@@ -90,53 +90,46 @@ removePathAccents = true
 
 # === MENÚ EN ESPAÑOL ===
     
-    # 1. Hexagramas (las tablas de hexagramas)
-    [[languages.es.menu.main]]
-      name = "Hexagramas"
-      identifier = "hexagramas-parent"
-      url = "#"
-      weight = 1
-
-    [[languages.es.menu.main]]
-      name = "Tabla Básica (8x8)"
-      pageRef = "hexagramas/tabla-hexagramas"
-      parent = "hexagramas-parent"
-      weight = 1
-
-    [[languages.es.menu.main]]
-      name = "Secuencia del Rey Wen (64)"
-      pageRef = "hexagramas/tabla-hexagramas2"
-      parent = "hexagramas-parent"
-      weight = 2
-
-    # 2. Biblioteca (Desplegable)
+    # 1. Biblioteca (Desplegable)
     [[languages.es.menu.main]]
       name = "Biblioteca"
+      pre = "biblioteca"
       identifier = "biblioteca-parent"
       url = "#"
-      weight = 2
+      weight = 1
 
     [[languages.es.menu.main]]
       name = "Artículos y Ensayos"
+      pre = "file-lines"
       pageRef = "articulos"
       parent = "biblioteca-parent"
       weight = 1
 
     [[languages.es.menu.main]]
-      name = "Textos Canónicos del I Ching"
+      name = "Textos Canónicos del I Ching: (Secuencia del Rey Wen)"
+      pre = "hexagrama64"
       pageRef = "hexagramas/tabla-hexagramas2"
       parent = "biblioteca-parent"
       weight = 2
 
     [[languages.es.menu.main]]
-      name = "Curso Básico de I Ching"
-      pageRef = "articulos/curso-basico"
+      name = "Textos Canónicos del I Ching: Tabla de búsqueda 8x8"
+      pre = "hexagrama61"
+      pageRef = "hexagramas/tabla-hexagramas"
       parent = "biblioteca-parent"
       weight = 3
 
-    # 3. Consulta Oracular 
     [[languages.es.menu.main]]
-      name = "☯️ Consulta Oracular"
+      name = "Curso Básico de I Ching"
+      pre = "curso"
+      pageRef = "articulos/curso-basico"
+      parent = "biblioteca-parent"
+      weight = 4
+
+    # 2. Consulta Oracular 
+    [[languages.es.menu.main]]
+      name = "Consulta Oracular"
+      pre = "yinyang"
       identifier = "consulta-parent"
       url = "#"
       weight = 3
@@ -159,7 +152,7 @@ removePathAccents = true
       parent = "consulta-parent"
       weight = 3
 
-    # 4. External Link
+    # 3. External Link
     [[languages.es.menu.main]]
       name = "YouTube"
       url = "https://www.youtube.com/@ElIChingon?sub_confirmation=1"
@@ -167,21 +160,27 @@ removePathAccents = true
       weight = 4
       params = { class = "nav-btn-youtube" }
 
-    # Telegram
+    # 4. Soporte al usuario
+    [[languages.es.menu.main]]
+      name = "Soporte (humano)"
+      pre = "soporte"
+      identifier = "soporte"
+      weight = 90
+
     [[languages.es.menu.main]]
       name = "Telegram"
-      url = "https://t.me/ElIChingon"
       pre = "telegram"
-      weight = 5
-      params = { class = "nav-btn-telegram" }
+      parent = "soporte"
+      url = "https://t.me/ElIChingon"
+      weight = 1
+      params = { class = "nav-btn-telegram", target = "_blank" }
 
-    # Reddit
     [[languages.es.menu.main]]
-      name = "Reddit"
-      url = "https://www.reddit.com/user/El_I_Chingon/"
-      pre = "reddit"
-      weight = 6
-      params = { class = "nav-btn-reddit" }
+      name = "Correo electrónico"
+      pre = "email"
+      parent = "soporte"
+      url = "mailto:support@elichingon.com?subject=Soporte%20El%20I%20Chingon"
+      weight = 2
 
     # === MENÚ FOOTER EN ESPAÑOL ===
     [[languages.es.menu.footer]]
@@ -246,53 +245,46 @@ removePathAccents = true
 
 # === MENÚ EN INGLÉS ===
     
-    # 1. Hexagrams (the hexagram tables)
-    [[languages.en.menu.main]]
-      name = "Hexagrams"
-      identifier = "hexagramas-parent"
-      url = "#"
-      weight = 1
-
-    [[languages.en.menu.main]]
-      name = "Basic Table (8x8)"
-      pageRef = "hexagramas/tabla-hexagramas"
-      parent = "hexagramas-parent"
-      weight = 1
-
-    [[languages.en.menu.main]]
-      name = "King Wen Sequence (64)"
-      pageRef = "hexagramas/tabla-hexagramas2"
-      parent = "hexagramas-parent"
-      weight = 2
-
-    # 2. Library (Dropdown)
+    # 1. Library (Dropdown)
     [[languages.en.menu.main]]
       name = "Library"
+      pre = "biblioteca"
       identifier = "biblioteca-parent"
       url = "#"
-      weight = 2
+      weight = 1
 
     [[languages.en.menu.main]]
       name = "Articles & Essays"
+      pre = "file-lines"
       pageRef = "articulos"
       parent = "biblioteca-parent"
       weight = 1
 
     [[languages.en.menu.main]]
-      name = "Canonical I Ching Texts"
+      name = "Canonical I Ching Texts: King Wen Sequence"
+      pre = "hexagrama64"
       pageRef = "hexagramas/tabla-hexagramas2"
       parent = "biblioteca-parent"
       weight = 2
 
     [[languages.en.menu.main]]
-      name = "Basic I Ching Course"
-      pageRef = "articulos/curso-basico"
+      name = "Canonical I Ching Texts: 8x8 Lookup Table"
+      pre = "hexagrama61"
+      pageRef = "hexagramas/tabla-hexagramas"
       parent = "biblioteca-parent"
       weight = 3
 
-    # 3. Oracle Consultation
     [[languages.en.menu.main]]
-      name = "☯️ Oracle Consultation"
+      name = "Basic I Ching Course"
+      pre = "curso"
+      pageRef = "articulos/curso-basico"
+      parent = "biblioteca-parent"
+      weight = 4
+
+    # 2. Oracle Consultation
+    [[languages.en.menu.main]]
+      name = "Oracle Consultation"
+      pre = "yinyang"
       identifier = "consulta-parent"
       url = "#"
       weight = 3
@@ -315,7 +307,7 @@ removePathAccents = true
       parent = "consulta-parent"
       weight = 3
 
-    # 4. External Links
+    # 3. External Link
     [[languages.en.menu.main]]
       name = "YouTube"
       url = "https://www.youtube.com/@ElIChingon?sub_confirmation=1"
@@ -323,21 +315,27 @@ removePathAccents = true
       weight = 4
       params = { class = "nav-btn-youtube" }
 
-    # Telegram
+    # 4. Support
+    [[languages.en.menu.main]]
+      name = "Support (human)"
+      pre = "soporte"
+      identifier = "support_en"
+      weight = 90
+
     [[languages.en.menu.main]]
       name = "Telegram"
-      url = "https://t.me/ElIChingon"
       pre = "telegram"
-      weight = 5
-      params = { class = "nav-btn-telegram" }
+      parent = "support_en"
+      url = "https://t.me/ElIChingon"
+      weight = 1
+      params = { class = "nav-btn-telegram", target = "_blank" }
 
-    # Reddit
     [[languages.en.menu.main]]
-      name = "Reddit"
-      url = "https://www.reddit.com/user/El_I_Chingon/"
-      pre = "reddit"
-      weight = 6
-      params = { class = "nav-btn-reddit" }
+      name = "Email"
+      pre = "email"
+      parent = "support_en"
+      url = "mailto:support@elichingon.com?subject=Support%20El%20I%20Chingon"
+      weight = 2
 
     # === MENÚ FOOTER EN INGLÉS ===
     [[languages.en.menu.footer]]
@@ -402,53 +400,46 @@ removePathAccents = true
 
 # === MENÜ AUF DEUTSCH ===
 
-    # 1. Hexagramme (die Hexagramm-Tabellen)
-    [[languages.de.menu.main]]
-      name = "Hexagramme"
-      identifier = "hexagramas-parent"
-      url = "#"
-      weight = 1
-
-    [[languages.de.menu.main]]
-      name = "Basistabelle (8x8)"
-      pageRef = "hexagramas/tabla-hexagramas"
-      parent = "hexagramas-parent"
-      weight = 1
-
-    [[languages.de.menu.main]]
-      name = "König-Wen-Folge (64)"
-      pageRef = "hexagramas/tabla-hexagramas2"
-      parent = "hexagramas-parent"
-      weight = 2
-
-    # 2. Bibliothek (Dropdown)
+    # 1. Bibliothek (Dropdown)
     [[languages.de.menu.main]]
       name = "Bibliothek"
+      pre = "biblioteca"
       identifier = "biblioteca-parent"
       url = "#"
-      weight = 2
+      weight = 1
 
     [[languages.de.menu.main]]
       name = "Artikel & Essays"
+      pre = "file-lines"
       pageRef = "articulos"
       parent = "biblioteca-parent"
       weight = 1
 
     [[languages.de.menu.main]]
-      name = "Kanonische I-Ging-Texte"
+      name = "Kanonische I-Ging-Texte: König-Wen-Folge"
+      pre = "hexagrama64"
       pageRef = "hexagramas/tabla-hexagramas2"
       parent = "biblioteca-parent"
       weight = 2
 
     [[languages.de.menu.main]]
-      name = "I-Ging-Grundkurs"
-      pageRef = "articulos/curso-basico"
+      name = "Kanonische I-Ging-Texte: 8x8-Suchtabelle"
+      pre = "hexagrama61"
+      pageRef = "hexagramas/tabla-hexagramas"
       parent = "biblioteca-parent"
       weight = 3
 
-    # 3. Befragung des Orakels
     [[languages.de.menu.main]]
-      name = "☯️ Befragung des Orakels"
+      name = "I-Ging-Grundkurs"
+      pre = "curso"
+      pageRef = "articulos/curso-basico"
+      parent = "biblioteca-parent"
+      weight = 4
+
+    # 2. Befragung des Orakels
+    [[languages.de.menu.main]]
+      name = "Befragung des Orakels"
+      pre = "yinyang"
       identifier = "consulta-parent"
       url = "#"
       weight = 3
@@ -471,7 +462,7 @@ removePathAccents = true
       parent = "consulta-parent"
       weight = 3
 
-    # 4. External Links
+    # 3. External Link
     [[languages.de.menu.main]]
       name = "YouTube"
       url = "https://www.youtube.com/@ElIChingon?sub_confirmation=1"
@@ -479,21 +470,28 @@ removePathAccents = true
       weight = 4
       params = { class = "nav-btn-youtube" }
 
-    # Telegram
+    # 4. Support
+    [[languages.de.menu.main]]
+      name = "Support (persönlich)"
+      pre = "soporte"
+      identifier = "support_de"
+      weight = 90
+
     [[languages.de.menu.main]]
       name = "Telegram"
-      url = "https://t.me/ElIChingon"
       pre = "telegram"
-      weight = 5
-      params = { class = "nav-btn-telegram" }
+      parent = "support_de"
+      url = "https://t.me/ElIChingon"
+      weight = 1
+      params = { class = "nav-btn-telegram", target = "_blank" }
 
-    # Reddit
     [[languages.de.menu.main]]
-      name = "Reddit"
-      url = "https://www.reddit.com/user/El_I_Chingon/"
-      pre = "reddit"
-      weight = 6
-      params = { class = "nav-btn-reddit" }
+      name = "E-Mail"
+      pre = "email"
+      parent = "support_de"
+      url = "mailto:support@elichingon.com?subject=Support%20El%20I%20Chingon"
+      weight = 2
+
     # === FUSSZEILEN-MENÜ AUF DEUTSCH ===
     [[languages.de.menu.footer]]
       name = "Lizenzen"

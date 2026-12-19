@@ -83,19 +83,31 @@
         {{ if .HasChildren }}
           <div class="flex flex-col space-y-1 custom-mobile-parent" id="mob-parent-{{ $index }}">
             <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
-              <span>{{ .Name | markdownify }}</span>
+              <span class="flex items-center gap-2">
+                {{ if .Pre }}
+                  <span class="inline-block align-text-bottom">{{ partial "icon.html" .Pre }}</span>
+                {{ end }}
+                <span>{{ .Name | markdownify }}</span>
+              </span>
               <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
             </button>
             <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
               {{ range .Children }}
-                <a href="{{ .URL | relLangURL }}" class="custom-mobile-sublink">
+                <a href="{{ .URL | relLangURL }}"
+                   {{ with .Params.target }}target="{{ . }}" rel="noopener noreferrer"{{ end }}
+                   class="custom-mobile-sublink">
+                  {{ if .Pre }}
+                    <span class="inline-block align-text-bottom mr-2">{{ partial "icon.html" .Pre }}</span>
+                  {{ end }}
                   {{ .Name | markdownify }}
                 </a>
               {{ end }}
             </div>
           </div>
         {{ else }}
-          <a href="{{ .URL | relLangURL }}" class="font-medium py-2 block custom-mobile-link {{ if .Params.class }}{{ .Params.class }}{{ end }}">
+          <a href="{{ .URL | relLangURL }}"
+             {{ with .Params.target }}target="{{ . }}" rel="noopener noreferrer"{{ end }}
+             class="font-medium py-2 block custom-mobile-link {{ if .Params.class }}{{ .Params.class }}{{ end }}">
             {{ if .Pre }}
               <span class="inline-block align-text-bottom mr-2">{{ partial "icon.html" .Pre }}</span>
             {{ end }}

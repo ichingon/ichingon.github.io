@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+  <path fill-rule="evenodd" d="M1.5 2h5.2v20H1.5V2zm1.4 1.5v13.2h2.4V3.5H2.9zm0 15v2h2.4v-2H2.9z" />
+  <rect x="3.4" y="5" width="1.4" height="1.4" />
+  <path fill-rule="evenodd" d="M6.7 2h5.2v20H6.7V2zm1.4 1.5v13.2h2.4V3.5H8.1zm0 15v2h2.4v-2H8.1z" />
+  <rect x="8.6" y="5" width="1.4" height="1.4" />
+  <g transform="rotate(-13 12.4 2.5)">
+    <path fill-rule="evenodd" d="M12.4 2.5h5.2v19.5h-5.2V2.5zm1.4 1.5v12.7h2.4V4h-2.4zm0 14.5v2h2.4v-2h-2.4z" />
+    <rect x="14.3" y="5.5" width="1.4" height="1.4" />
+  </g>
+</svg>
