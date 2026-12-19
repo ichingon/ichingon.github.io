@@ -1,65 +1,88 @@
-<script type="text/javascript">
-  (function() {
-    if (window.innerWidth < 768) {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('appearance', 'dark');
-      
-      document.addEventListener("DOMContentLoaded", function() {
-        document.body.classList.add('dark');
-      });
-    }
-  })();
-</script>
-
 <style type="text/css">
+  /* === MODO CLARO (Por defecto) === */
   #custom-burger-button {
     position: fixed; top: 14px; right: 16px; z-index: 100;
     border-radius: 6px; width: 40px; height: 40px;
     display: none; align-items: center; justify-content: center;
     cursor: pointer; padding: 0;
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    background-color: #262626 !important;
-    color: #f5f5f5 !important;
-    transition: background-color 0.2s ease;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    background-color: #f5f5f5 !important;
+    color: #171717 !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
-  
+
   #custom-burger-button.menu-is-open {
-    background-color: #1a1a1a !important;
-    border-color: rgba(255, 255, 255, 0.25) !important;
+    background-color: #e5e5e5 !important;
+    border-color: rgba(0, 0, 0, 0.25) !important;
   }
 
   #custom-mobile-menu {
     position: fixed; inset: 0; z-index: 99;
-    background-color: #171717 !important;
-    color: #f5f5f5 !important;
+    background-color: #ffffff !important;
+    color: #171717 !important;
     padding-top: 4rem;
   }
 
-  /* Clases para los bloques principales y los enlaces */
   .custom-mobile-link, .custom-mobile-btn {
-    color: #e5e5e5 !important;
+    color: #262626 !important;
     transition: color 0.2s ease;
   }
   .custom-mobile-link:hover, .custom-mobile-btn:hover {
-    color: #ffffff !important;
+    color: #000000 !important;
   }
-  
-  /* Forzado para que cada sub-item ocupe una línea completa y tenga aire */
+
   .custom-mobile-sublink {
-    display: block !important; /* Fuerza el salto de línea obligatorio */
+    display: block !important;
     width: 100%;
     padding-top: 0.5rem;
     padding-bottom: 0.5rem;
-    color: #cccccc !important;
+    color: #525252 !important;
     transition: color 0.2s ease;
   }
   .custom-mobile-sublink:hover {
+    color: #000000 !important;
+  }
+
+  .custom-mobile-arrow {
+    color: #525252 !important;
+    fill: currentColor !important;
+  }
+
+  /* === MODO OSCURO === */
+  html.dark #custom-burger-button {
+    border-color: rgba(255, 255, 255, 0.15);
+    background-color: #262626 !important;
+    color: #f5f5f5 !important;
+  }
+
+  html.dark #custom-burger-button.menu-is-open {
+    background-color: #1a1a1a !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+  }
+
+  html.dark #custom-mobile-menu {
+    background-color: #171717 !important;
+    color: #f5f5f5 !important;
+  }
+
+  html.dark .custom-mobile-link,
+  html.dark .custom-mobile-btn {
+    color: #e5e5e5 !important;
+  }
+  html.dark .custom-mobile-link:hover,
+  html.dark .custom-mobile-btn:hover {
     color: #ffffff !important;
   }
-  
-  .custom-mobile-arrow {
+
+  html.dark .custom-mobile-sublink {
     color: #cccccc !important;
-    fill: currentColor !important;
+  }
+  html.dark .custom-mobile-sublink:hover {
+    color: #ffffff !important;
+  }
+
+  html.dark .custom-mobile-arrow {
+    color: #cccccc !important;
   }
 </style>
 
@@ -91,7 +114,7 @@
               </span>
               <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
             </button>
-            <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
+            <div class="flex flex-col pl-4 border-l border-neutral-300 dark:border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
               {{ range .Children }}
                 <a href="{{ .URL | relLangURL }}"
                    {{ with .Params.target }}target="{{ . }}" rel="noopener noreferrer"{{ end }}
@@ -117,7 +140,26 @@
       {{ end }}
     {{ end }}
 
-    <div class="flex flex-col space-y-1 pt-4 border-t border-neutral-800 custom-mobile-parent" id="mob-parent-lang">
+    {{ if .Site.Params.allowAppearanceChange | default false }}
+      <div class="pt-4 border-t border-neutral-300 dark:border-neutral-800">
+        <button id="custom-mobile-appearance-switcher"
+                type="button"
+                aria-label="Dark Mode Switcher"
+                class="flex items-center gap-2 font-medium w-full text-left py-2 custom-mobile-btn"
+                style="background: none; border: none; cursor: pointer;">
+          <span id="custom-mob-moon" class="flex items-center gap-2" style="display: none;">
+            <span style="display: inline-block; width: 18px; height: 18px;">{{ partial "icon.html" "moon" }}</span>
+            <span>{{ cond (eq site.Language.Lang "de") "Dunkelmodus" (cond (eq site.Language.Lang "en") "Dark Mode" "Modo oscuro") }}</span>
+          </span>
+          <span id="custom-mob-sun" class="flex items-center gap-2" style="display: none;">
+            <span style="display: inline-block; width: 18px; height: 18px;">{{ partial "icon.html" "sun" }}</span>
+            <span>{{ cond (eq site.Language.Lang "de") "Hellmodus" (cond (eq site.Language.Lang "en") "Light Mode" "Modo claro") }}</span>
+          </span>
+        </button>
+      </div>
+    {{ end }}
+
+    <div class="flex flex-col space-y-1 pt-2 border-t border-neutral-300 dark:border-neutral-800 custom-mobile-parent" id="mob-parent-lang">
       <button class="flex items-center justify-between font-medium w-full text-left py-2 custom-mobile-btn" style="background: none; border: none; cursor: pointer;">
         <span class="flex items-center gap-2">
           <span style="font-size: 1.1rem; line-height: 1;">🌐</span> {{ cond (eq site.Language.Lang "de") "Sprachen" (cond (eq site.Language.Lang "en") "Languages" "Idiomas") }}
@@ -125,9 +167,9 @@
         <svg class="w-5 h-5 transform transition-transform duration-200 custom-mobile-arrow" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
       </button>
       
-      <div class="flex flex-col pl-4 border-l border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
+      <div class="flex flex-col pl-4 border-l border-neutral-300 dark:border-neutral-800 space-y-1 custom-mobile-dropdown" style="display: none;">
         {{ range .AllTranslations }}
-          <a href="{{ .Permalink }}" class="custom-mobile-sublink {{ if eq .Language.Lang $.Site.Language.Lang }}font-bold text-primary-400{{ end }}">
+          <a href="{{ .Permalink }}" class="custom-mobile-sublink {{ if eq .Language.Lang $.Site.Language.Lang }}font-bold text-primary-600 dark:text-primary-400{{ end }}">
             {{ if eq .Language.Lang "es" }}Español (ES){{ else if eq .Language.Lang "en" }}English (EN){{ else if eq .Language.Lang "de" }}Deutsch (DE){{ end }}
           </a>
         {{ end }}
@@ -183,7 +225,6 @@
 
       button.addEventListener("click", function (e) {
         e.preventDefault();
-        // Soportamos flex o block de forma segura al abrir
         if (dropdown.style.display === "block" || dropdown.style.display === "flex") {
           dropdown.style.display = "none";
           if (arrow) arrow.style.transform = "rotate(0deg)";
@@ -193,6 +234,37 @@
         }
       });
     });
+
+    /* Selector de modo claro / oscuro en móvil */
+    var mobSwitcher = document.getElementById("custom-mobile-appearance-switcher");
+    var mobMoon = document.getElementById("custom-mob-moon");
+    var mobSun = document.getElementById("custom-mob-sun");
+
+    function updateMobAppearanceUI() {
+      if (!mobMoon || !mobSun) return;
+      if (document.documentElement.classList.contains("dark")) {
+        mobMoon.style.display = "none";
+        mobSun.style.display = "flex";
+      } else {
+        mobMoon.style.display = "flex";
+        mobSun.style.display = "none";
+      }
+    }
+
+    updateMobAppearanceUI();
+
+    var observer = new MutationObserver(updateMobAppearanceUI);
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+
+    if (mobSwitcher) {
+      mobSwitcher.addEventListener("click", function (e) {
+        e.preventDefault();
+        var isDark = document.documentElement.classList.toggle("dark");
+        document.body.classList.toggle("dark", isDark);
+        localStorage.setItem("appearance", isDark ? "dark" : "light");
+        updateMobAppearanceUI();
+      });
+    }
   })();
 </script>
 {{ "" | safeHTML }}
