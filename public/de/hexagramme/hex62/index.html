@@ -1696,6 +1696,8 @@ Das bedeutet Unglück und Schaden.</p>
     box-shadow: 0 0 6px rgba(16, 185, 129, 0.7);
   }
   #ichingon-offline-card {
+    position: relative;
+    z-index: 20;
     margin-top: 2.25rem;
     margin-bottom: 1.5rem;
     padding: 1.15rem 1.25rem;
@@ -1726,6 +1728,7 @@ Das bedeutet Unglück und Schaden.</p>
     gap: 0.6rem;
   }
   .ichingon-btn {
+    touch-action: manipulation;
     display: inline-flex;
     align-items: center;
     gap: 0.4rem;
@@ -1856,14 +1859,11 @@ Das bedeutet Unglück und Schaden.</p>
     color: #f8fafc;
   }
 
-@media (max-width: 767px) {
+  @media (max-width: 767px) {
     #ichingon-offline-pill {
       margin-right: 2rem;
-      padding: 0.4rem;
-      gap: 0;
-    }
-    #ichingon-offline-pill span:not(.dot) {
-      display: none;
+      padding: 0.2rem 0.5rem;
+      font-size: 0.72rem;
     }
   }
 </style>
@@ -1989,13 +1989,31 @@ Das bedeutet Unglück und Schaden.</p>
     render();
   }
 
-  function sendSwMessage(msg) {
-    if (navigator.serviceWorker && navigator.serviceWorker.controller) {
-      navigator.serviceWorker.controller.postMessage(msg);
-    } else if (navigator.serviceWorker) {
-      navigator.serviceWorker.ready.then((reg) => {
-        if (reg.active) reg.active.postMessage(msg);
-      });
+  async function sendSwMessage(msg) {
+    if (!('serviceWorker' in navigator)) {
+      alert('El modo offline requiere HTTPS y navegación normal (no incógnito).');
+      status = 'idle';
+      render();
+      return;
+    }
+    try {
+      let reg = await navigator.serviceWorker.getRegistration();
+      if (!reg) {
+        reg = await navigator.serviceWorker.register('/sw.js');
+      }
+      const readyReg = await navigator.serviceWorker.ready;
+      const target = navigator.serviceWorker.controller || readyReg.active;
+      if (target) {
+        target.postMessage(msg);
+      } else {
+        alert('Recarga la página una vez para activar el modo offline.');
+        status = 'idle';
+        render();
+      }
+    } catch (err) {
+      alert('No se pudo iniciar el modo offline: ' + err.message);
+      status = 'idle';
+      render();
     }
   }
 
@@ -2064,36 +2082,22 @@ Das bedeutet Unglück und Schaden.</p>
     `;
   }
 
-  function bindActions(root) {
-    if (!root) return;
-    const dl = root.querySelector('[data-action="download"]');
-    const up = root.querySelector('[data-action="update"]');
-    const cl = root.querySelector('[data-action="clear"]');
-    const ins = root.querySelector('[data-action="install"]');
-    if (dl) dl.onclick = startDownload;
-    if (up) up.onclick = startDownload;
-    if (cl) cl.onclick = clearOffline;
-    if (ins) ins.onclick = triggerInstall;
-  }
-
   function render() {
     const pill = document.getElementById('ichingon-offline-pill');
     if (pill) {
       pill.className = status === 'active' ? 'is-active' : '';
-      const label = status === 'active' ? `${t.pillOn}: ${sizeLabel}` : t.pillOff;
+      const label = status === 'active' ? sizeLabel : (lang === 'de' ? 'Aus' : 'Off');
       pill.innerHTML = `<span class="dot"></span><span>${label}</span>`;
     }
 
     const card = document.getElementById('ichingon-offline-card');
     if (card) {
       card.innerHTML = buildCardInner();
-      bindActions(card);
     }
 
     const modalBody = document.getElementById('ichingon-offline-modal-body');
     if (modalBody) {
       modalBody.innerHTML = buildCardInner();
-      bindActions(modalBody);
     }
   }
 
@@ -2186,6 +2190,16 @@ Das bedeutet Unglück und Schaden.</p>
     });
   }
 
+  document.addEventListener('click', function (e) {
+    const btn = e.target.closest('#ichingon-offline-card [data-action], #ichingon-offline-modal [data-action]');
+    if (!btn) return;
+    e.preventDefault();
+    const action = btn.getAttribute('data-action');
+    if (action === 'download' || action === 'update') startDownload();
+    else if (action === 'clear') clearOffline();
+    else if (action === 'install') triggerInstall();
+  });
+
   function initPwaUi() {
     mountUI();
     refreshState();
@@ -2198,7 +2212,6 @@ Das bedeutet Unglück und Schaden.</p>
   }
 })();
 </script>
-
 
 <script>
   if ('serviceWorker' in navigator) {
