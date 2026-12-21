@@ -107,7 +107,7 @@
             </details>
         </div>
 
-        <div class="privacy-banner" style="display: flex; flex-direction: column; gap: 4px;">
+        <div class="iching-notice-box" style="display: flex; flex-direction: column; gap: 4px;">
           <span>🔒 {{ if eq .Language.Lang "de" }}Alle Berechnungen finden lokal in deinem Browser statt. Keine Daten werden gespeichert.{{ else if eq .Language.Lang "en" }}All entropy and calculations are performed locally in your browser. Zero tracking.{{ else }}Privacidad absoluta. Toda la entropía y cálculo se ejecutan localmente en tu navegador.{{ end }}</span>
           <span style="font-size: 0.7rem; color: #555;">{{ if eq .Language.Lang "de" }}Mathematische Simulation von 3 Münzen oder 50 Schafgarbenstängeln mit lokaler Entropie.{{ else if eq .Language.Lang "en" }}Mathematical simulation of 3 coins or 50 stalks with local entropy.{{ else }}Simulación matemática de 3 monedas o 50 varillas con entropía local.{{ end }}</span>
         </div>
@@ -184,7 +184,7 @@
         📄 {{ if eq .Language.Lang "de" }}Kostenlosen PDF-Bericht herunterladen{{ else if eq .Language.Lang "en" }}Download Free PDF Report{{ else }}Descargar Informe Canónico PDF (Gratis){{ end }}
       </button>
 
-      <div class="privacy-banner" style="margin-top: 14px; border-left: 2px solid var(--app-accent, #eeee55); background: rgba(238, 238, 85, 0.05); padding: 12px; text-align: left; box-sizing: border-box;">
+      <div class="iching-notice-box" style="margin-top: 14px; border-left: 2px solid var(--app-accent, #eeee55); background: rgba(238, 238, 85, 0.05); padding: 12px; text-align: left; box-sizing: border-box;">
         <strong style="color: var(--app-accent, #eeee55); font-size: 0.9rem;">
           {{ if eq .Language.Lang "de" }}Beta-Test: KI-gestützte Interpretation{{ else if eq .Language.Lang "en" }}Closed Beta: AI-Assisted Interpretation{{ else }}Prueba Beta: Interpretación Asistida por IA{{ end }}
         </strong>
@@ -407,7 +407,7 @@ html.dark .consulta-iching-page {
 .form-input:focus, .form-textarea:focus { border-color: var(--ic-input-focus); outline: none; }
 .method-options { display: flex; gap: 16px; flex-wrap: wrap; }
 .method-label { font-size: 0.82rem; color: var(--ic-text-secondary); cursor: pointer; }
-.privacy-banner { font-size: 0.78rem; color: var(--ic-text-muted); border: 1px dashed var(--ic-border); padding: 8px 10px; margin: 18px 0; border-radius: 2px; box-sizing: border-box; }
+.iching-notice-box { font-size: 0.78rem; color: var(--ic-text-muted); border: 1px dashed var(--ic-border); padding: 8px 10px; margin: 18px 0; border-radius: 2px; box-sizing: border-box; }
 .btn-action { width: 100%; padding: 12px; background: var(--ic-btn-bg); border: 1px solid var(--ic-btn-border); color: var(--ic-btn-text); font-size: 0.88rem; cursor: pointer; border-radius: 2px; transition: background 0.2s, border-color 0.2s, opacity 0.2s; box-sizing: border-box; }
 .btn-action:hover:not(:disabled) { opacity: 0.9; }
 .result-summary { background: var(--ic-surface); border: 1px solid var(--ic-border-subtle); padding: 12px; margin-bottom: 16px; box-sizing: border-box; }
@@ -440,10 +440,10 @@ html.dark .consulta-iching-page {
 #offlineImportNotice { color: var(--app-accent) !important; }
 #ichingFrame { border-color: var(--ic-border) !important; }
 
-#resultWrap .privacy-banner { background: var(--ic-ai-bg) !important; border-left-color: var(--app-accent) !important; }
-#resultWrap .privacy-banner > strong { color: var(--app-accent) !important; }
-#resultWrap .privacy-banner > p { color: var(--ic-text-secondary) !important; }
-#resultWrap .privacy-banner > div:first-of-type { background: var(--ic-ai-box-bg) !important; border-color: var(--ic-border) !important; }
+#resultWrap .iching-notice-box { background: var(--ic-ai-bg) !important; border-left-color: var(--app-accent) !important; }
+#resultWrap .iching-notice-box > strong { color: var(--app-accent) !important; }
+#resultWrap .iching-notice-box > p { color: var(--ic-text-secondary) !important; }
+#resultWrap .iching-notice-box > div:first-of-type { background: var(--ic-ai-box-bg) !important; border-color: var(--ic-border) !important; }
 #resultWrap label[for="editAiQuestion"] { color: var(--app-accent) !important; }
 #offlineAiNotice { background: var(--ic-offline-bg) !important; color: var(--ic-offline-text) !important; }
 #btnOpenAiModal { background: var(--ic-ai-btn-bg) !important; border-color: var(--app-accent) !important; color: var(--ic-text) !important; }
