@@ -18,7 +18,7 @@ translationKey: "hex44"
 * oben Kien, das Schöpferische, der Himmel
 * unten Sun, das Sanfte, der Wind
 
-Das Zeichen deutet auf eine Lage, da das dunkle Prinzip heimlich und unerwartet von innen und unten her sich wieder eindrängt, nachdem es beseitigt war. Das Weibliche kommt von sich aus den Männern entgegen. Das ist eine gefährliche und nicht günstige Lage, wegen der möglichen Konsequenzen, die es rechtzeitig zu erkennen und dadurch zu verhindern gilt. Das Zeichen ist dem fünften Monat (Juni-Juli) zugeordnet da mit der Sommersonnenwende das dunkle Prinzip allmählich wieder aufzusteigen beginnt.
+Das Zeichen deutet auf eine Lage, da das dunkle Prinzip heimlich und unerwartet von innen und unten her sich wieder eindrängt, nachdem es beseitigt war. Das Weibliche kommt von sich aus den Männern entgegen. Das ist eine gefährliche und nicht günstige Lage, wegen der möglichen Konsequenzen, die es rechtzeitig zu erkennen und dadurch zu verhindern gilt. Das Zeichen ist dem fünften Monat (Juni-Juli) zugeordnet, da mit der Sommersonnenwende das dunkle Prinzip allmählich wieder aufzusteigen beginnt.
 
 ---
 

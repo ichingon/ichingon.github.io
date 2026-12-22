@@ -1465,7 +1465,7 @@ html.dark .consulta-iching-page {
             { canvas: [{ type: 'line', x1: 0, y1: 0, x2: 515, y2: 0, lineWidth: 1, lineColor: '#000000' }], margin: [0, 0, 0, 15] },
             baseHexObj ? {
               stack: [
-                { text: ((i18n.p3ColBase || "Hexagrama Base") + ' #' + baseHexId + ': ' + (baseHexObj.title || baseHexObj.name)), fontSize: 12, margin: [0, 0, 0, 10] },
+                { text: ((i18n.p3ColBase || "Hexagrama Base") + ': ' + (baseHexObj.title || baseHexObj.name)), fontSize: 12, margin: [0, 0, 0, 10] },
                 baseIntro ? { text: baseIntro, fontSize: 10, margin: [0, 0, 0, 10] } : {},
                 baseDictamen.text ? { text: i18n.p4Judgment, fontSize: 11, margin: [0, 5, 0, 2] } : {},
                 baseDictamen.text ? { text: baseDictamen.text, fontSize: 10, margin: [15, 0, 0, 6] } : {},
@@ -1481,7 +1481,7 @@ html.dark .consulta-iching-page {
         },
         derivedHexObj ? {
           stack: [
-            { text: ((i18n.p4DerivedSectionTitle || "Hexagrama Futuro (Derivado)") + ' #' + derivedHexId + ': ' + (derivedHexObj.title || derivedHexObj.name)), fontSize: 12, margin: [0, 0, 0, 10] },
+            { text: ((i18n.p4DerivedSectionTitle || "Hexagrama Futuro (Derivado)") + ': ' + (derivedHexObj.title || derivedHexObj.name)), fontSize: 12, margin: [0, 0, 0, 10] },
             derivedIntro ? { text: derivedIntro, fontSize: 10, margin: [0, 0, 0, 10] } : {},
             derivedDictamen.text ? { text: i18n.p4Judgment, fontSize: 11, margin: [0, 5, 0, 2] } : {},
             derivedDictamen.text ? { text: derivedDictamen.text, fontSize: 10, margin: [15, 0, 0, 6] } : {},

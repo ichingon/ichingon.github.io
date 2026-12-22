@@ -38,7 +38,7 @@ Der Mensch hat vom Himmel die ursprünglich gute Natur erhalten, daß sie ihn be
 > So pflegten und nährten die alten Könige,
 > reich an Tugend und entsprechend der Zeit, alle Wesen.
 
-Wenn der Donner- die Lebenskraft- im Frühling sich unter dem Himmel wieder regt, dann sproßt und wächst alles, und alle Geschöpfe erhalten von der schaffenden Natur die Kindesunschuld des ursprünglichen Wesens So machen es auch die guten Herrscher der Menschen: Mit dem inneren Reichtum ihres Wesens sorgen sie für alles Leben und alle Kultur und tun alles, was zu deren Pflege nötig ist, zur rechten Zeit.
+Wenn der Donner- die Lebenskraft- im Frühling sich unter dem Himmel wieder regt, dann sproßt und wächst alles, und alle Geschöpfe erhalten von der schaffenden Natur die Kindesunschuld des ursprünglichen Wesens. So machen es auch die guten Herrscher der Menschen: Mit dem inneren Reichtum ihres Wesens sorgen sie für alles Leben und alle Kultur und tun alles, was zu deren Pflege nötig ist, zur rechten Zeit.
 
 ---
 
