@@ -1,4 +1,4 @@
-const CACHE_NAME = 'elichingon-v16';
+const CACHE_NAME = 'elichingon-v17';
 
 const CORE_ASSETS = [
   '/',
