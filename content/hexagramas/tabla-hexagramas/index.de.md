@@ -2,7 +2,7 @@
 title: "Tabelle der 64 I-Ging-Hexagramme (Nachschlagetabelle)"
 translationKey: "tabla-basica"
 weight: 1
-description: "Interaktive Nachschlagetabelle aller 64 Hexagramme des I Ging (8×8) nach oberem und unterem Trigramm. Klicken Sie auf eine Nummer für den Originaltext von Richard Wilhelm – werbefrei."
+description: "Interaktive Nachschlagetabelle aller 64 Hexagramme des I Ging (8×8) nach oberem und unterem Trigramm – mit Richard Wilhelms Texten, werbefrei."
 slug: "i-ging-nachschlagetabelle"
 date: 2026-06-13
 layout: "page"
@@ -12,7 +12,7 @@ showWordCount: false
 showAuthor: false
 ---
 
-Kreuzen Sie das **obere Trigramm** (die oberen 3 Linien, in den Spalten) mit dem **unteren Trigramm** (die unteren 3 Linien, in den Zeilen) und klicken Sie auf die Nummer, um den vollständigen Text des Hexagramms zu öffnen.
+Wähle das **obere Trigramm** (die oberen 3 Linien, in den Spalten) und das **untere Trigramm** (die unteren 3 Linien, in den Zeilen) und klicke auf die Nummer im Schnittpunkt, um den vollständigen Text des Hexagramms zu öffnen.
 
 <div class="tabla-iching">
 
@@ -29,16 +29,16 @@ Kreuzen Sie das **obere Trigramm** (die oberen 3 Linien, in den Spalten) mit dem
 
 </div>
 
-> 📌 **Hinweis zur Navigation:** Die Links in den Hexagrammnummern führen Sie direkt zum kanonischen deutschen Text von **Richard Wilhelm** (Anordnung von König Wen, **後天八卦 - Hòutiān Bāguà**).
+> 📌 **Hinweis zur Navigation:** Ein Klick auf die jeweilige Nummer führt dich direkt zur deutschen Übersetzung von **Richard Wilhelm** (Trigramme in der traditionellen Familienfolge nach *Shuōguà*; die Nummerierung folgt der Anordnung von König Wen). Ohne Werbung, ohne Tracking und ohne Anmeldung.
 
-> 💡 **Suchst du das vollständige Verzeichnis oder strukturelle Entsprechungen?** Schau dir [Die 64 Hexagramme des I Ging (König-Wen-Folge)]({{< relref "/hexagramas/tabla-hexagramas2" >}}) an — mit den kanonischen Texten, Kernhexagrammen (*Hu Gua*), dem Früheren Himmel (*Fu Xi*), komplementären (*Cuò*) und umgekehrten Hexagrammen (*Zōng*).
+> 💡 **Suchst du das vollständige Verzeichnis oder strukturelle Entsprechungen?** Schau dir [Die 64 Hexagramme des I Ging (König-Wen-Folge)]({{< relref "/hexagramas/tabla-hexagramas2" >}}) an – mit Richard Wilhelms Texten sowie Kernhexagrammen (*Hù Guà*), dem Früheren Himmel (*Fu Xi*), komplementären (*Cuò*) und umgekehrten Hexagrammen (*Zōng*).
 
 ---
 
-### Hast du gerade eine Ziehung gemacht?
+### Hast du gerade geworfen?
 
-* Wenn du gerade erst anfängst und die vollständige Methode lernen möchtest (6-stellige Notation, wandelnde Linien und wie man Fragen formuliert), mache meinen kostenlosen [I-Ging-Grundkurs]({{< relref "/articulos/curso-basico" >}}) oder lies die Kurzanleitung zum [Befragen mit Münzen]({{< relref "/articulos/como-consultar-el-iching-con-las-monedas" >}}).
-* Wenn du dir das manuelle Nachschlagen sparen möchtest, nutze meine [I-Ging-Befragungs-App]({{< relref "/consulta-iching" >}}): Du kannst ohne Münzen direkt am Bildschirm ziehen oder deine 6-stellige Zahlenfolge im manuellen Modus eingeben, um Richard Wilhelms Texte als kostenlosen PDF-Bericht zu erhalten (inklusive **10 kostenloser täglicher Kontingente** für die KI-Interpretation).
+* Wenn du gerade erst anfängst und die vollständige Methode lernen möchtest (6-stellige Zahlenfolge, Wandlungslinien und richtige Fragestellung), starte meinen kostenlosen [I-Ging-Grundkurs]({{< relref "/articulos/curso-basico" >}}) oder lies die Kurzanleitung zur [Befragung mit Münzen]({{< relref "/articulos/como-consultar-el-iching-con-las-monedas" >}}).
+* Wenn du dir das manuelle Nachschlagen sparen möchtest, nutze meine [I-Ging-Befragungs-App]({{< relref "/consulta-iching" >}}): Dort kannst du ohne Münzen direkt am Bildschirm werfen oder deine 6-stellige Zahlenfolge manuell eingeben und Richard Wilhelms Texte als kostenlosen PDF-Bericht herunterladen (inklusive **10 kostenloser KI-Deutungen pro Tag**).
 
 ---
 
