@@ -1,6 +1,21 @@
 <!-- SEO & Google Discover -->
 <meta name="robots" content="index, follow, max-image-preview:large">
 
+<!-- Habilitar y deshabilitar tracking de umami- solo para mi -->
+<script>
+  (function () {
+    if (location.hash === '#umami-off') {
+      localStorage.setItem('umami.disabled', '1');
+      history.replaceState(null, '', location.pathname + location.search);
+      alert('Umami deshabilitado en este navegador');
+    } else if (location.hash === '#umami-on') {
+      localStorage.removeItem('umami.disabled');
+      history.replaceState(null, '', location.pathname + location.search);
+      alert('Umami habilitado de nuevo en este navegador');
+    }
+  })();
+</script>
+
 <!-- Umami Web Analytics -->
 <script defer src="https://cloud.umami.is/script.js" data-website-id="518b6e3e-3d76-439c-9c94-bae9951ac552"></script>
 <!-- End Umami Analytics -->
