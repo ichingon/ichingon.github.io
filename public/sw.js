@@ -1,4 +1,4 @@
-const CACHE_NAME = 'elichingon-v17';
+const CACHE_NAME = 'elichingon-v18';
 
 const CORE_ASSETS = [
   '/',
@@ -33,7 +33,7 @@ const CORE_ASSETS = [
   // Tabla 2 (Secuencia Rey Wen / Correspondencias) en los 3 idiomas
   '/hexagramas/tabla-avanzada-correspondencias-i-ching/',
   '/en/hexagrams/advanced-i-ching-correspondence-table/',
-  '/de/hexagramme/erweitere-korrespondenztabelle-des-i-ging/',
+  '/de/hexagramme/erweiterte-korrespondenztabelle-des-i-ging/',
 
   // Módulos offline, librerías PDF locales y tutoriales
   '/app/entropia-iching.html',

@@ -6,81 +6,83 @@ showAuthor: true
 showAuthorBottom: true
 showFooterAuthor: true
 tags: ["Grundlagen des I Ging"]
-description: "Lerne Schritt für Schritt, das I Ging mit drei Münzen zu befragen. Entdecke, wie du die 6 Linien des resultierenden und abgeleiteten Hexagramms erhältst und sie dann identifizierst."
-summary: "Ein praktischer Leitfaden zur Befragung des I Ging mit drei Münzen. Er erklärt die Zahlenwerte jedes Wurfs, den Aufbau der 6 Hexagrammlinien, den Unterschied zwischen festen und beweglichen Linien sowie die Identifizierung des resultierenden und abgeleiteten Hexagramms."
+description: "Lerne Schritt für Schritt, das I Ging mit drei Münzen zu befragen: Zahlenwerte jedes Wurfs, feste und bewegliche Linien sowie die Suche in der Tabelle."
+summary: "Ein praktischer Leitfaden zur Befragung des I Ging mit drei Münzen. Er erklärt die Zahlenwerte jedes Wurfs, den Aufbau der 6 Hexagrammlinien, den Unterschied zwischen festen und beweglichen Linien sowie das Nachschlagen des Ergebnishexagramms und des abgeleiteten Hexagramms."
 slug: "wie-man-das-i-ging-mit-der-munzenmethode-befragt"
 math: false
 ---
 
 ## Schafgarbenstängel und Münzen – zwei traditionelle Methoden zur Befragung des I Ging
 
-Der Prozess der Befragung des I Ging und jedes anderen Orakels beinhaltet den [Zufall]({{< relref "azar-ciencia-i-ching.md">}}) – etwas, das nicht von unserer bewussten Absicht abhängt. Es gibt zwei Methoden des Zufalls für die I-Ging-Befragung: eine mit den Schafgarbenstängeln und die andere mit dem Wurf von drei Münzen.
+Das I Ging – wie jedes andere Orakel auch – arbeitet mit dem [Zufall]({{< relref "/articulos/azar-ciencia-i-ching" >}}), also mit etwas, das nicht von unserer bewussten Absicht abhängt. Traditionell gibt es zwei Zufallsmethoden für eine I-Ging-Befragung: die Schafgarbenstängel und den Wurf von drei Münzen.
 
-Die Schafgarbe (Achillea millefolium) wurde im I-Ging-Orakel hauptsächlich wegen ihrer Verfügbarkeit, Widerstandsfähigkeit und rituellen Symbolik verwendet, obwohl sie in der Antike nicht die einzige botanische Option war. Sie war eine recht häufige Pflanze, die in der Nähe heiliger Stätten leicht zu finden war. Ihre Stängel waren nach dem Trocknen stabil, sodass die für das Ritual benötigten 50 Stäbchen über lange Zeiträume aufbewahrt werden konnten. Darüber hinaus galt sie nach der traditionellen chinesischen Kosmogonie als heilige Pflanze, die das Qi (Lebenskraft) der Natur in sich trug; man glaubte, dass die Verwendung lokal gesammelter Stängel den Wahrsager mit den spezifischen Energien seiner Umgebung verband.
+Die Schafgarbe (*Achillea millefolium*) wurde im I-Ging-Orakel vor allem deshalb verwendet, weil sie leicht verfügbar und haltbar war und eine rituelle Symbolik trug – auch wenn sie in der Antike nicht die einzige genutzte Pflanze war. Sie wuchs häufig in der Nähe heiliger Stätten. Nach dem Trocknen waren ihre Stängel so stabil, dass sich ein Bündel von 50 Stück über lange Zeiträume aufbewahren ließ. Zudem galt sie in der traditionellen chinesischen Kosmogonie als heilige Pflanze, die das *Qi* (die Lebenskraft) der Natur in sich trug; man glaubte, dass lokal gesammelte Stängel den Fragenden mit den besonderen Energien seiner Umgebung verbanden.
 
 {{< figure src="achillea-millefolium.webp" alt="Achillea millefolium" caption="**Achillea millefolium**, Digitalfoto von Pablo Alberto Salguero Quiles, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=54073" >}}
 
-Der Befragungsprozess mit Schafgarbenstängeln ist komplex, langsam und mühsam und kann bis zu 20 oder 30 Minuten dauern – was an sich nicht schlecht ist, denn die Langsamkeit des rituellen Prozesses fördert einen meditativen und empfänglichen Geisteszustand, der notwendig ist, um die Antwort des Orakels zu deuten. Ab der Han-Dynastie, und mit zunehmender Beliebtheit während der Südlichen Song-Dynastie (1127–1279 n. Chr.), begann man, die Drei-Münzen-Methode zur Befragung des I Ging zu verwenden, was die Befragung des Buches der Wandlungen zugänglicher und einfacher machte.
+Eine Befragung mit Schafgarbenstängeln ist komplex, langsam und aufwendig und kann 20 bis 30 Minuten dauern – was durchaus von Vorteil ist: Die Ruhe des Rituals fördert eine meditative und aufnahmebereite Grundhaltung, die hilft, die Antwort des Orakels zu deuten. Ab der Han-Dynastie begann man, das I Ging mit drei Münzen zu befragen; in der Südlichen Song-Dynastie (1127–1279 n. Chr.) setzte sich diese Methode zunehmend durch und machte den Umgang mit dem Buch der Wandlungen einfacher und zugänglicher.
 
-Die Verbreitung des I Ging im Westen, dank Übersetzungen wie der von Richard Wilhelm, führte zur Standardisierung der Münzenmethode. Noch heute ist es üblich, dass beim Kauf eines I-Ging-Exemplars drei chinesische Münzen mit einem quadratischen Loch in der Mitte beiliegen. In diesem Artikel werden wir die Befragungsmethode mit drei Münzen besprechen.
+Mit der Verbreitung des I Ging im Westen – nicht zuletzt dank Übersetzungen wie der von Richard Wilhelm – wurde die Münzenmethode zum Standard. Noch heute liegen vielen Ausgaben des I Ging drei chinesische Münzen mit quadratischem Loch in der Mitte bei. In diesem Artikel gehen wir diese Drei-Münzen-Methode Schritt für Schritt durch.
 
 ---
 
 ## Voraussetzungen für die Befragung des I Ging
 
-Um das I Ging mit dieser Methode zu befragen, benötigt man drei identische Münzen. Es müssen nicht die oben erwähnten traditionellen chinesischen Münzen sein. Sie müssen keiner besonderen Art angehören; wichtig ist nur, dass sie gleich sind. Diese drei Münzen werden gereinigt und an einem sicheren Ort aufbewahrt. Sie sollten nur von Ihnen selbst zur I-Ging-Befragung verwendet werden.
+Für diese Methode brauchst du drei identische Münzen. Es müssen weder die eben erwähnten traditionellen chinesischen Münzen noch sonst eine besondere Art sein – entscheidend ist nur, dass alle drei gleich sind. Reinige sie und bewahre sie an einem sicheren Ort auf. Für deine Befragungen solltest nur du selbst sie in die Hand nehmen.
 
-Bevor Sie die Münzen werfen, ist es wichtig, gut über die Frage zu meditieren und eine Leere oder {{< tooltip term="wújí" def="Dies ist der ursprüngliche, unbegrenzte und undifferenzierte Zustand des Universums in der chinesischen Philosophie. Er repräsentiert die ursprüngliche Leere oder die Abwesenheit von Polarität, die vor dem Erscheinen von Bewegung, Dualität (Yin und Yang) und der Manifestation aller Dinge existiert. Er wird als Zustand absoluter Ruhe, Stille und unendlichen Potenzials beschrieben, oft symbolisiert durch einen leeren Kreis." >}}wújí{{< /tooltip >}} zu schaffen, wenn man so will, um dem Orakel zu ermöglichen, zu uns zu sprechen. Die Ruhe während des gesamten Orakelrituals und die konzentrierte Aufmerksamkeit auf Ihre Frage zu bewahren, ist das Wesentliche.
+Bevor du die Münzen wirfst, nimm dir einen Moment, um deine Frage in Ruhe zu durchdenken und eine innere Leere – {{< tooltip term="wújí" def="Dies ist der ursprüngliche, unbegrenzte und undifferenzierte Zustand des Universums in der chinesischen Philosophie. Er repräsentiert die ursprüngliche Leere oder die Abwesenheit von Polarität, die vor dem Erscheinen von Bewegung, Dualität (Yin und Yang) und der Manifestation aller Dinge existiert. Er wird als Zustand absoluter Ruhe, Stille und unendlichen Potenzials beschrieben, oft symbolisiert durch einen leeren Kreis." >}}wújí{{< /tooltip >}}, wenn du so willst – zu schaffen, damit das Orakel wirken kann. Ruhe während des gesamten Rituals und volle Aufmerksamkeit für deine Frage sind das Wichtigste.
 
 ![Haltung bei der Befragung des I Ging](actitud.webp "Geistige Vorbereitung vor der Befragung des I Ging")
 
-Die Befragung des I Ging erfordert eine besondere Haltung und geistige Disposition. Sie erfordert auch das Meditieren über die Frage, um sie präziser zu formulieren. Darüber sprechen wir in einem anderen Artikel.
+Das I Ging zu befragen erfordert eine besondere Haltung und innere Bereitschaft – und eine präzise formulierte Frage. Beide Themen vertiefen wir in [Welche Art von Fragen können wir dem I Ging stellen?]({{< relref "/articulos/que-podemos-preguntar" >}}) und in [Der Berg und die unschuldige Hand: über die richtige Haltung zum I Ging]({{< relref "/articulos/actitud-correcta-iching" >}}).
+
+*(Wenn du gerade keine drei Münzen zur Hand hast, lies nach, [wie du das I Ging ohne Münzen oder Schafgarbenstängel befragst]({{< relref "/articulos/como-consultar-con-app" >}}).)*
 
 ---
 
-## Wie erhält man die sechs Linien des Hexagramms?{#vier-bilder}
+## Wie erhältst du die 6 Linien des Hexagramms?{#vier-bilder}
 
-Lassen Sie uns nun darüber sprechen, wie wir die sechs Linien eines Hexagramms aus sechs Würfen von drei Münzen erhalten. Beginnen wir damit, dass wir der Kopfseite einer Münze Ⓚ den Wert 3 und der Zahlseite Ⓩ den Zahlenwert 2 zuweisen. In der Numerologie des Yi Jing sind ungerade Zahlen Yang und gerade Zahlen Yin.
+Schauen wir uns nun an, wie wir aus sechs Würfen mit drei Münzen die sechs Linien eines Hexagramms erhalten. Zuerst legen wir die Werte fest: Die Kopfseite Ⓚ zählt 3, die Zahlseite Ⓩ zählt 2. *(Bei traditionellen chinesischen Münzen zählt die ältere Huozhulin-Konvention die beschriftete Seite als 2 und die unbeschriftete als 3, manche neueren Bücher tauschen das um – die Wahrscheinlichkeiten sind identisch, entscheidend ist nur, dass du bei einer Zuordnung bleibst.)* In der Numerologie des I Ging sind ungerade Zahlen Yang und gerade Zahlen Yin. Sind diese Grundlagen neu für dich, schau am besten zuerst in [Das ABC des I Ging]({{< relref "/articulos/el-abc-del-i-ching" >}}).
 
-Wenn man drei Münzen wirft und die drei Zahlenwerte addiert, gibt es vier mögliche Ergebnisse: 6, 7, 8 oder 9.
+Wenn du drei Münzen wirfst und ihre Werte addierst, gibt es vier mögliche Ergebnisse: 6, 7, 8 oder 9.
 
-Wenn man drei Zahlseiten erhält, ergibt die Summe ihrer Zahlenwerte 6. Sechs ist eine gerade Zahl, also ist es eine Yin-Linie, die zu Yang mutiert, und wird wie folgt dargestellt:
+Bei drei Zahlseiten beträgt die Summe 6. Sechs ist eine gerade Zahl – es entsteht eine Yin-Linie, die sich zu Yang wandelt. Sie wird so dargestellt:
 
 <p style="text-align:center">6 ━━━x━━━</p>
 
-Wenn man zwei Zahlseiten und eine Kopfseite erhält, ergibt die Summe 7, eine ungerade Zahl. Es handelt sich also um eine Yang-Linie, die als durchgehender Strich geschrieben wird:
+Bei zwei Zahlseiten und einer Kopfseite beträgt die Summe 7 (ungerade). Das ergibt eine feste Yang-Linie, geschrieben als durchgehender Strich:
 
 <p style="text-align:center">7 ━━━━━━━</p>
 
-Wenn man eine Zahlseite und zwei Kopfseiten erhält, ergibt die Summe 8 – eine gerade Zahl – und somit eine Yin-Linie, die als unterbrochener Strich geschrieben wird:
+Bei einer Zahlseite und zwei Kopfseiten beträgt die Summe 8 (gerade). Das ergibt eine feste Yin-Linie, geschrieben als unterbrochener Strich:
 
 <p style="text-align:center">8 ━━╸ ╺━━</p>
 
-Wenn schließlich alle drei Münzen Kopf zeigen, beträgt die Summe 9. 9 ist ungerade, und wir haben eine Yang-Linie, die zu Yin mutiert und wie folgt geschrieben wird:
+Bei drei Kopfseiten beträgt die Summe 9 (ungerade). Das ist eine Yang-Linie, die sich zu Yin wandelt. Sie wird so geschrieben:
 
 <p style="text-align:center">9 ━━━o━━━</p>
 
 ---
 
-Lassen Sie uns nun den Befragungsprozess erklären. Sie brauchen einen Raum mit einem Tisch, an dem Sie ruhig sitzen und die Münzen werfen können, ohne gestört zu werden. Sie brauchen außerdem Papier und einen Bleistift. Und natürlich die drei Münzen.
+Gehen wir nun den Ablauf durch. Du brauchst einen Tisch, an dem du in Ruhe sitzen und die Münzen ungestört werfen kannst, dazu Papier, einen Bleistift und natürlich die drei Münzen.
 
-Angenommen, Sie haben Ihre Frage an das I Ging bereits formuliert, schreiben Sie sie auf das Papier. Das Aufschreiben der Frage hilft Ihnen, Ihre Gedanken zu klären, und so sind Sie besser darauf vorbereitet, die Antwort des Orakels zu empfangen. Es ist keine schlechte Idee, eine Art I-Ging-Tagebuch zu führen, in dem Sie alle Ihre Befragungen mit den Fragen und den Antworten des Orakels notieren.
+Hast du deine Frage an das I Ging formuliert, schreibe sie auf das Papier. Das hilft dir, deine Gedanken zu ordnen, und bereitet dich besser auf die Antwort vor. Es ist außerdem eine gute Gewohnheit, ein kleines I-Ging-Tagebuch zu führen, in dem du deine Fragen und die jeweiligen Antworten festhältst.
 
-Der Befragungsprozess besteht darin, die drei Münzen sechsmal zu werfen, was uns den Zahlenwert für jede der sechs Linien des Hexagramms liefert, wie wir gerade gesehen haben. Auf dem Papier listen wir sechs Zeilen für die sechs Linien auf, beginnend mit Linie 1 unten und endend mit Linie 6 oben.
+Bei der Befragung wirfst du die drei Münzen sechsmal und notierst jedes Mal den Zahlenwert einer Linie. Zeichne dazu sechs Zeilen untereinander auf das Papier – beginnend mit Linie 1 unten bis hinauf zu Linie 6 oben.
 
-![Vorbereitung auf die Befragung – wir schreiben die sechs Linien auf, beginnend mit Linie 1 unten bis Linie 6 oben](lineas-en-papel.webp "Vorbereitung auf die Befragung – wir schreiben die sechs Linien auf, beginnend mit Linie 1 unten bis Linie 6 oben")
+![Vorbereitung auf die Befragung – wir notieren die sechs Zeilen für die Linien, beginnend mit Linie 1 unten bis Linie 6 oben](lineas-en-papel.webp "Vorbereitung auf die Befragung – wir notieren die sechs Zeilen für die Linien, beginnend mit Linie 1 unten bis Linie 6 oben")
 
 ---
 
-## Simulierter Münzwurf zur Erlangung eines Ergebnishexagramms
+## Beispiel einer Befragung mit drei Münzen
 
-Im Folgenden führen wir eine simulierte Befragung als Beispiel durch. Wir beginnen mit dem Wurf der drei Münzen, um Linie 1 (die unterste Linie) zu erhalten, und wiederholen diesen Vorgang fünfmal, um die anderen Linien zu erhalten.
+Im Folgenden spielen wir eine Befragung als Beispiel durch. Wir beginnen mit dem ersten Wurf für Linie 1 (die unterste Linie) und wiederholen den Vorgang fünfmal für die übrigen Linien.
 
-Der erste Wurf der drei Münzen ergibt Linie 1. Hier haben wir zwei Zahlseiten und eine Kopfseite erhalten, also ist ihr Wert 7 – eine Yang-Linie. Wir notieren den Wert 7 und seine grafische Darstellung neben Linie 1.
+Der erste Wurf liefert Linie 1: zwei Zahlseiten und eine Kopfseite ergeben zusammen 7 – eine feste Yang-Linie. Wir schreiben den Wert 7 und sein Symbol neben Linie 1.
 
-Der zweite Wurf ergibt Linie 2. Hier haben wir drei Kopfseiten erhalten. Das ergibt einen Wert von 9, was einer Yang-Linie entspricht, die zu Yin mutiert. Wir notieren dies neben Linie 2.
+Der zweite Wurf liefert Linie 2: drei Kopfseiten ergeben 9 – eine Yang-Linie, die sich zu Yin wandelt. Wir notieren das neben Linie 2.
 
-Auf diese Weise werfen wir die drei Münzen nacheinander, um Linie 3, Linie 4, Linie 5 und schließlich Linie 6 zu erhalten. Die folgende Tabelle fasst das gesamte Ergebnis zusammen:
+So werfen wir die drei Münzen nacheinander für die Linien 3, 4, 5 und schließlich 6. Die folgende Tabelle fasst das Gesamtergebnis zusammen:
 
 | Linie | Münzwurf-<br>ergebnis | Ergebnis-<br>linie |
 |:-----:|:---------------------:|:------------------:|
@@ -91,13 +93,13 @@ Auf diese Weise werfen wir die drei Münzen nacheinander, um Linie 3, Linie 4, L
 | 2     | Ⓚ+Ⓚ+Ⓚ                | 9 ━━━o━━━          |
 | 1     | Ⓩ+Ⓩ+Ⓚ                | 7 ━━━━━━━          |
 
-Dies ist das Ergebnis unserer Befragung, aber es ist für uns noch nicht verständlich. Was sollen wir mit den Werten der sechs Linien anfangen?
+Auf den ersten Blick ergibt diese Liste noch kein klares Hexagramm. Was machen wir mit den sechs Zahlenwerten?
 
-Das Erste, was wir tun müssen, ist, das **Ergebnishexagramm** (dritte Spalte) zu extrahieren. Das **Ergebnishexagramm** beschreibt die manifeste Situation, die sich uns in Bezug auf die gestellte Frage präsentiert. Für das Ergebnishexagramm sind 7 und 9 Yang und 8 und 6 Yin; wir ersetzen einfach eine 7 oder eine 9 durch einen durchgehenden Strich: ━━━━━━━, und eine 8 oder eine 6 durch eine Yin-Linie: ━━╸ ╺━━.
+Zuerst leiten wir das **Ergebnishexagramm** (dritte Spalte) ab. Es beschreibt die gegenwärtige, sichtbare Situation in Bezug auf deine Frage. Für das Ergebnishexagramm gelten 7 und 9 als Yang, 8 und 6 als Yin. Wir ersetzen also jede 7 und jede 9 durch einen durchgehenden Strich (━━━━━━━) und jede 8 oder 6 durch eine Yin-Linie (━━╸ ╺━━).
 
-Wenn es sich verändernde Linien (6 oder 9) gibt, erhalten wir ein zweites Hexagramm, das **abgeleitete Hexagramm** genannt wird und zeigt, wie sich die Situation in der Zukunft entwickeln könnte. Wenn es keine beweglichen Linien gibt, spricht man von einem **statischen Hexagramm**, und in diesem Fall verändert sich die Situation nicht, und der allgemeine Urteilsspruch des I Ging über das erhaltene Hexagramm bietet ausreichende Klärung.
+Gibt es bewegliche Linien (6 oder 9), entsteht ein zweites Hexagramm, das **abgeleitete Hexagramm**. Es zeigt, wohin sich die Situation weiterentwickeln kann. Ohne bewegliche Linien spricht man von einem **statischen Hexagramm**: Die Lage ist im Augenblick nicht im Umbruch, und das allgemeine Urteil des Hexagramms gibt bereits ausreichend Orientierung.
 
-Aber in unserem Beispiel sind die Linien 2 und 4 Neunen – diese beiden beweglichen Linien ergeben ein abgeleitetes Hexagramm. Wir ersetzen die 6 ━━━x━━━ durch Yang (━━━━━━━) und die 9 ━━━o━━━ durch Yin (━━╸ ╺━━). Insgesamt erhalten wir das Ergebnis wie in der folgenden Tabelle:
+In unserem Beispiel sind die Linien 2 und 4 Neunen – diese beiden beweglichen Linien führen zu einem abgeleiteten Hexagramm. Dafür wandeln wir jede 6 (━━━x━━━) in Yang (━━━━━━━) und jede 9 (━━━o━━━) in Yin (━━╸ ╺━━) um. Zusammengefasst sieht das Ergebnis so aus:
 
 | Linie | Ergebnis-<br>linie | Ergebnis-<br>hexagramm | Abgeleitetes<br>Hexagramm |
 |:-----:|:------------------:|:----------------------:|:-------------------------:|
@@ -110,46 +112,49 @@ Aber in unserem Beispiel sind die Linien 2 und 4 Neunen – diese beiden bewegli
 
 ---
 
-## Lokalisierung des Ergebnis- und des abgeleiteten Hexagramms in einer Tabelle
+## Ergebnishexagramm und abgeleitetes Hexagramm in der Tabelle nachschlagen
 
-Für jedes Hexagramm betrachten wir sein **unteres Trigramm** (Linien 1–3) und sein **oberes Trigramm** (Linien 4–6). Das Ergebnishexagramm hat ☰ Himmel als unteres Trigramm und ☲ Feuer als oberes Trigramm. Mithilfe [unserer Referenztabelle](/hexagramas/tabla-hexagramas) finden wir, dass das Ergebnishexagramm Nr. 14 ist – Großer Besitz / Dà Yǒu / 大有.
+Für jedes Hexagramm betrachten wir das **untere Trigramm** (Linien 1–3) und das **obere Trigramm** (Linien 4–6). Das Ergebnishexagramm hat ☰ Himmel als unteres Trigramm und ☲ Feuer als oberes Trigramm. Mithilfe [unserer Nachschlagetabelle]({{< relref "/hexagramas/tabla-hexagramas" >}}) sehen wir, dass es sich um Nr. 14 handelt – Der Besitz von Großem / Dà Yǒu / 大有.
 
-Analog dazu hat das abgeleitete Hexagramm ☲ Feuer als unteres Trigramm und ☶ Berg als oberes Trigramm. Gemäß derselben Hexagramm-Lokalisierungstabelle ist das abgeleitete Hexagramm Nr. 22 – Die Anmut / Bì / 贲.
+Auf die gleiche Weise hat das abgeleitete Hexagramm ☲ Feuer unten und ☶ Berg oben. Laut derselben Tabelle ist das Nr. 22 – Die Anmut / Bì / 賁.
 
 ---
 
 ## Was kommt als Nächstes?
 
-Der Zweck dieses Artikels ist es, den Leser mit dem mechanischen Prozess der Befragung vertraut zu machen: wie man die Münzen wirft, um die sechs Linien zu erhalten, die uns die Antwort des Orakels auf unsere Frage geben. Diese Antwort besteht aus einem Ergebnishexagramm, und wenn es bewegliche Linien gibt, haben wir auch ein abgeleitetes Hexagramm. Wir haben auch gesehen, wie man diese Hexagramme in einer Hexagramm-Lokalisierungstabelle findet (identifiziert).
+Dieser Artikel soll dich mit der mechanischen Seite der Befragung vertraut machen: wie du die Münzen wirfst, die sechs Linien bildest und daraus das Ergebnishexagramm sowie – bei beweglichen Linien – das abgeleitete Hexagramm ableitest und nachschlägst.
 
-Dies ist der mechanische Teil des Befragungsprozesses. Es gibt andere Aspekte, die wir in einem anderen Artikel besprechen werden:
+Alle weiteren wichtigen Aspekte findest du ausführlicher in diesen Leitfäden:
 
-* Wie sollte die Frage formuliert werden?
-* Gibt es ein spezielles Ritual, das bei der Befragung des I Ging befolgt werden muss? Wie sollte unsere Haltung während des Befragungsprozesses sein?
-* Wie interpretieren wir die Ergebnis- und die abgeleiteten Hexagramme?
+* Wie formuliere ich meine Frage? → [Welche Art von Fragen können wir dem I Ging stellen?]({{< relref "/articulos/que-podemos-preguntar" >}})
+* Gibt es ein besonderes Ritual und welche innere Haltung ist sinnvoll? → [Der Berg und die unschuldige Hand: über die richtige Haltung zum I Ging]({{< relref "/articulos/actitud-correcta-iching" >}})
+* Möchtest du alles strukturiert mit 6-stelliger Zahlennotation und Übungsfragen durchgehen? → [Praktischer I-Ging-Grundkurs]({{< relref "/articulos/curso-basico" >}})
+* *(Optional, für Fortgeschrittene)* Was lässt sich mit demselben Wurf noch anfangen? Schau dir die [Erweiterte Korrespondenztabelle des I Ging]({{< relref "/hexagramas/tabla-hexagramas2" >}}) oder [Eine Einführung in Liu Yao]({{< relref "/articulos/introduccion-liu-yao" >}}) an.
 
-Die Interpretation der Hexagramme ist eine Kunst, die sich mit der Erfahrung verfeinert. Daher werden wir in dem anderen Artikel auch keine erschöpfende Antwort auf die letzte Frage geben. Als letzten Teil dieses Artikels werden wir jedoch einige Konzepte und Prinzipien zur Interpretation skizzieren.
+Das Deuten von Hexagrammen ist eine Kunst, die mit der Erfahrung wächst – ein starres Rezept gibt es auch in diesen Artikeln nicht. Zum Abschluss dieses Beitrags skizzieren wir deshalb nur die Grundbegriffe für den Einstieg in die Deutung.
 
-Für jedes Hexagramm im I-Ging-Text finden wir zwei Komponenten – den "Urteilsspruch" oder "Entscheid" und das "Bild". Beide Komponenten sind komplementär und bieten unterschiedliche Perspektiven auf die Bedeutung eines Hexagramms.
+Im klassischen Text von Richard Wilhelm findest du bei jedem Hexagramm zwei zentrale Abschnitte: das „Urteil“ und das „Bild“. Beide ergänzen einander und beleuchten die Bedeutung eines Zeichens aus unterschiedlichen Blickwinkeln.
 
-Während der Urteilsspruch eine direkte und konzeptionelle Interpretation der Situation bietet, liefert das Bild eine symbolische und poetische Darstellung, die das Verständnis bereichert und hilft, den Rat in konkreten Kontexten anzuwenden.
+Während das Urteil die Situation direkt und begrifflich einordnet, bietet das Bild eine symbolische, poetische Perspektive, die das Verständnis vertieft und hilft, den Rat auf konkrete Alltagssituationen zu übertragen.
 
-Es gibt eine weitere Komponente, die Informationen für die Interpretation der Hexagramme liefert – die beweglichen Linien. Wenn wir für eine Linie den Wert 6 oder 9 erhalten, haben wir sogenannte bewegliche Linien – Yin-Linien, die zu Yang werden, oder Yang-Linien, die zu Yin werden. Im I-Ging-Text für jedes Hexagramm geben die beweglichen Linien spezifische Ratschläge für unsere Frage.
+Hinzu kommt ein drittes wichtiges Element: die beweglichen Linien. Fällt bei einem Wurf eine 6 oder eine 9, entsteht eine solche bewegliche Linie (Yin zu Yang oder Yang zu Yin). Im Text des jeweiligen Hexagramms liefern diese Linien gezielte Hinweise zu deiner Frage.
 
-Wenn es bewegliche Linien gibt, haben wir ein zweites Hexagramm, das zeigt, wie sich die Situation in der Zukunft entwickeln könnte. Wir nennen dieses zweite Hexagramm das Zukunftshexagramm. Es wird aus den Linienwerten entsprechend den Münzwürfen abgeleitet, wobei Sechser in Yang (Sieben) und Neuner in Yin (Acht) umgewandelt werden. Wiederum identifizieren wir dieses neue Hexagramm in der Tabelle und lesen seinen Urteilsspruch und sein Bild.
+Gibt es bewegliche Linien, entsteht außerdem das zweite Hexagramm, das wir **abgeleitetes Hexagramm** (oder Zukunftshexagramm) nennen. Es zeigt mögliche Entwicklungslinien und ergibt sich, indem jede 6 zu Yang (7) und jede 9 zu Yin (8) wird. Auch dieses Zeichen schlägst du in der Tabelle nach und liest sein Urteil und sein Bild.
 
-Die Texte mit dem Urteilsspruch, dem Bild und den beweglichen Linien für jedes Hexagramm können auf unserer Website über die Links in einer der Hexagramm-Referenztabellen gefunden werden.
-
----
-
-## Schlussfolgerung und Einladung zum Experimentieren
-
-Dies war erst der erste Schritt in der weitläufigen Kunst der Befragung und Interpretation des I Ging. Jedes Hexagramm birgt mehrere Bedeutungsebenen und zu entdeckende Zusammenhänge. Das wahre Lernen beginnt mit Ihrer eigenen Erfahrung. Deshalb lade ich Sie ein, zu experimentieren und Ihren persönlichen Dialog mit der Weisheit des I Ging zu beginnen.
+Die vollständigen Texte mit dem Urteil, dem Bild und den beweglichen Linien jedes Hexagramms findest du direkt über die Links in unseren Nachschlagetabellen.
 
 ---
 
-## Ergänzen Sie die Lektüre mit dem Video:
+## Fazit und Einladung zum Ausprobieren
 
-Wenn Sie diese Konzepte lieber visuell vertiefen und eine detaillierte Analyse hören möchten, lade ich Sie ein, die vollständige Lektion auf meinem Kanal anzusehen. Das Video ist auf Spanisch, es stehen jedoch manuell erstellte deutsche Untertitel zur Verfügung:
+Das war erst der erste Schritt in der vielschichtigen Kunst, das I Ging zu befragen und zu deuten. Jedes Hexagramm birgt mehrere Bedeutungsebenen und Zusammenhänge, die sich erst nach und nach erschließen. Wirklich lernen kannst du es nur durch eigene Erfahrung – probiere es also aus und beginne deinen persönlichen Dialog mit dem I Ging.
+
+Wenn du bereits echte Münzen geworfen hast oder den Wurf direkt am Bildschirm durchführen möchtest, kannst du die [Befragungs-App]({{< relref "/consulta-iching" >}}) nutzen: Dort gibst du deine sechs Linien ein (oder erzeugst sie) und lädst deinen klassischen PDF-Bericht herunter – ganz ohne Anmeldung.
+
+---
+
+## Video zur Vertiefung
+
+Wenn du dir den Ablauf lieber visuell erklären lassen möchtest, schau dir die vollständige Lektion auf meinem Kanal an. Das Video ist auf Spanisch, es stehen jedoch manuell erstellte deutsche Untertitel zur Verfügung:
 
 {{< youtube "XKtszTrWK3U" >}}
