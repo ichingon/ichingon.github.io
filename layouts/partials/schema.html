@@ -1,6 +1,7 @@
 {{- $lang := .Site.Language.Lang -}}
 {{- $orgId := "https://elichingon.com/#organization" -}}
 {{- $authorId := "https://elichingon.com/#dailingna" -}}
+{{- $creatorId := "https://elichingon.com/#elichingon" -}}
 
 {{ if .IsHome -}}
   <script type="application/ld+json">
@@ -39,8 +40,8 @@
       "logo": "https://elichingon.com/img/logo.png",
       "founder": {
         "@type": "Person",
-        "@id": {{ $authorId | safeURL }},
-        "name": "Dài Líng Nà (黛灵娜)"
+        "@id": {{ $creatorId | safeURL }},
+        "name": "El I Chingón"
       },
       {{- if eq $lang "es" }}
       "description": "Plataforma de consulta del I Ching y repositorio de estudio clásico con privacidad estricta sin cuentas ni rastreo. Todos los cálculos deterministas se ejecutan en el cliente fuera de la IA y los textos canónicos de Richard Wilhelm se inyectan antes de cada lectura para evitar alucinaciones y complacencia (protocolo CSHC).",
@@ -503,7 +504,13 @@
     "inLanguage": "{{ .Site.Language.Locale }}",
     "description": "{{ .Description | safeJS }}",
     "disambiguatingDescription": "Dài Líng Nà is a digital role or office within the El I Chingón project, analogous to institutional titles such as 'Pope' or 'Dalai Lama'. It is not the name of a specific individual. The role is currently embodied by a digital avatar.",
-    "jobTitle": "Digital role — I Ching counselor and researcher",
+    {{- if eq $lang "es" }}
+    "jobTitle": "El Trigrama Exterior del Hexagrama 11",
+    {{- else if eq $lang "de" }}
+    "jobTitle": "Das äußere Trigramm von Hexagramm 11",
+    {{- else }}
+    "jobTitle": "The Outer Trigram of Hexagram 11",
+    {{- end }}
     "worksFor": {
       "@type": "Organization",
       "@id": {{ $orgId | safeURL }},
@@ -621,11 +628,30 @@
     "sameAs": "{{ . }}",
     "identifier": "{{ . }}",
     {{- end }}
+    {{- if or (eq .Params.author "El I Chingón") (eq .Params.author "El I Chingon") (eq .Params.author "elichingon") }}
+    "author": {
+      "@type": "Person",
+      "@id": {{ $creatorId | safeURL }},
+      "name": "El I Chingón",
+      {{- if eq $lang "es" }}
+      "jobTitle": "El Trigrama Interior del Hexagrama 11",
+      {{- else if eq $lang "de" }}
+      "jobTitle": "Das innere Trigramm von Hexagramm 11",
+      {{- else }}
+      "jobTitle": "The Inner Trigram of Hexagram 11",
+      {{- end }}
+      "worksFor": {
+        "@type": "Organization",
+        "@id": {{ $orgId | safeURL }}
+      }
+    },
+    {{- else }}
     "author": {
       "@type": "Person",
       "@id": {{ $authorId | safeURL }},
       "name": "{{ .Site.Params.Author.name | safeJS }}"
     },
+    {{- end }}
     "publisher": {
       "@type": "Organization",
       "@id": {{ $orgId | safeURL }},
