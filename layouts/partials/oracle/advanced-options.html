@@ -1,0 +1,98 @@
+{{- $lang := .lang | default "es" -}}
+{{- $toggleFn := .toggleFn | default "toggleEntrada" -}}
+{{- $dateValue := .dateValue | default "" -}}
+{{- $showDateError := .showDateError | default false -}}
+{{- $dateValue := .dateValue | default (now.Format "2006-01-02") -}}
+
+<details style="background:#111;border:1px solid #333;border-radius:4px;padding:10px;cursor:pointer;margin-bottom:16px;">
+  <summary style="font-size:0.85rem;color:#aaa;font-weight:500;outline:none;">
+    ⚙️ {{ if eq $lang "de" }}Erweiterte Optionen
+    {{ else if eq $lang "en" }}Advanced options
+    {{ else }}Opciones avanzadas{{ end }}
+  </summary>
+  <div style="margin-top:15px;padding-top:15px;border-top:1px solid #222;cursor:default;">
+
+    <div class="form-group">
+      <label class="form-label">
+        {{ if eq $lang "de" }}Art der Konsultation
+        {{ else if eq $lang "en" }}Consultation type
+        {{ else }}Tipo de consulta{{ end }}
+      </label>
+      <div class="method-options">
+        <label class="method-label">
+          <input type="radio" name="entryType" value="interactive" checked onchange="window['{{ $toggleFn }}']()">
+          {{ if eq $lang "de" }}Interaktive Simulation
+          {{ else if eq $lang "en" }}Interactive Simulation
+          {{ else }}Simulación interactiva{{ end }}
+        </label>
+        <label class="method-label">
+          <input type="radio" name="entryType" value="manual" onchange="window['{{ $toggleFn }}']()">
+          {{ if eq $lang "de" }}Manuelle Eingabe
+          {{ else if eq $lang "en" }}Manual Input
+          {{ else }}Entrada manual{{ end }}
+        </label>
+      </div>
+    </div>
+
+    <div class="form-group" id="dateGroup" style="display:none;">
+      <label class="form-label" for="consultationDate">
+        {{ if eq $lang "de" }}Datum der Konsultation (JJJJ-MM-TT)
+        {{ else if eq $lang "en" }}Consultation date (YYYY-MM-DD)
+        {{ else }}Fecha de la consulta (AAAA-MM-DD){{ end }}
+      </label>
+      <input type="text" id="consultationDate" class="form-input" maxlength="10"
+        value="{{ $dateValue }}" placeholder="YYYY-MM-DD" readonly
+        style="background:#1a1a1a;cursor:not-allowed;">
+      {{- if $showDateError }}
+      <div id="dateErrorMsg" style="display: none; color: #ff6b6b; font-size: 0.78rem; margin-top: 4px;"></div>
+      {{- end }}
+    </div>
+
+    <div id="interactiveOptions">
+      <div class="form-group">
+        <label class="form-label">
+          {{ if eq $lang "de" }}Methode
+          {{ else if eq $lang "en" }}Method
+          {{ else }}Método{{ end }}
+        </label>
+        <div class="method-options">
+          <label class="method-label">
+            <input type="radio" name="method" value="coins" checked>
+            {{ if eq $lang "de" }}3 Münzen
+            {{ else if eq $lang "en" }}3 Coins
+            {{ else }}3 Monedas{{ end }}
+          </label>
+          <label class="method-label">
+            <input type="radio" name="method" value="yarrow">
+            {{ if eq $lang "de" }}50 Schafgarbenstängel
+            {{ else if eq $lang "en" }}50 Yarrow Stalks
+            {{ else }}50 Varillas de Aquilea{{ end }}
+          </label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">
+          {{ if eq $lang "de" }}Enthüllung
+          {{ else if eq $lang "en" }}Revelation
+          {{ else }}Modo de revelación{{ end }}
+        </label>
+        <div class="method-options">
+          <label class="method-label">
+            <input type="radio" name="mode" value="progressive" checked>
+            {{ if eq $lang "de" }}Fortlaufend
+            {{ else if eq $lang "en" }}Progressive
+            {{ else }}Progresivo{{ end }}
+          </label>
+          <label class="method-label">
+            <input type="radio" name="mode" value="final">
+            {{ if eq $lang "de" }}Am Ende
+            {{ else if eq $lang "en" }}At the end
+            {{ else }}Al final{{ end }}
+          </label>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</details>

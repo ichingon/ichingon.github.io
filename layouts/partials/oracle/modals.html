@@ -1,0 +1,18 @@
+{{- $lang := .lang | default "es" -}}
+{{- $aiContainerId := .aiContainerId | default "modalContenedorIA" -}}
+{{- $aiFrameId := .aiFrameId | default "iaModalFrame" -}}
+{{- $aiModalSrc := .aiModalSrc | default "/app/ia-modal.html" -}}
+{{- $tutContainerId := .tutContainerId | default "tutorialContenedor" -}}
+{{- $tutFrameId := .tutFrameId | default "tutorialFrame" -}}
+
+<!-- Contenedor del modal IA -->
+<div id="{{ $aiContainerId }}" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);z-index:9999;justify-content:center;align-items:center;padding:20px;box-sizing:border-box;">
+  <iframe id="{{ $aiFrameId }}" src="{{ $aiModalSrc }}?lang={{ $lang }}"
+    style="width:100%;max-width:520px;height:85vh;max-height:680px;border:none;background:transparent;border-radius:4px;"></iframe>
+</div>
+
+<!-- Contenedor del Tutorial -->
+<div id="{{ $tutContainerId }}" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 10000; background: rgba(0, 0, 0, 0.85); justify-content: center; align-items: center; padding: 16px; box-sizing: border-box;">
+  <iframe id="{{ $tutFrameId }}" src="" allowtransparency="true"
+    style="width: 100%; max-width: 400px; height: 90vh; border: none; background: transparent;"></iframe>
+</div>

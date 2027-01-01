@@ -525,8 +525,29 @@
     />
   </url>
   <url>
+    <loc>http://localhost:1313/de/artikel/2027-jahr-des-simurgh/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="http://localhost:1313/articulos/2027-simurg-hexagrama-61/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="http://localhost:1313/en/articles/2027-year-of-the-simurgh/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="http://localhost:1313/de/artikel/2027-jahr-des-simurgh/"
+    />
+  </url>
+  <url>
     <loc>http://localhost:1313/de/artikel/</loc>
-    <lastmod>2026-12-22T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -543,6 +564,27 @@
       rel="alternate"
       hreflang="de"
       href="http://localhost:1313/de/artikel/"
+    />
+  </url>
+  <url>
+    <loc>http://localhost:1313/de/</loc>
+    <lastmod>2026-12-29T00:00:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="http://localhost:1313/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="http://localhost:1313/en/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="http://localhost:1313/de/"
     />
   </url>
   <url>
@@ -564,27 +606,6 @@
       rel="alternate"
       hreflang="de"
       href="http://localhost:1313/de/artikel/eine-hand-leihen/"
-    />
-  </url>
-  <url>
-    <loc>http://localhost:1313/de/</loc>
-    <lastmod>2026-12-22T00:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-      rel="alternate"
-      hreflang="es"
-      href="http://localhost:1313/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="en"
-      href="http://localhost:1313/en/"
-    />
-    <xhtml:link
-      rel="alternate"
-      hreflang="de"
-      href="http://localhost:1313/de/"
     />
   </url>
   <url>

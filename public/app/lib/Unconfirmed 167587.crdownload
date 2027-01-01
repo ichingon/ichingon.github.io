@@ -1,0 +1,13 @@
+/**
+   * Envía un evento anónimo a Umami si está disponible y hay conexión.
+   * @param {string} eventName
+   * @param {Object} [props]
+   */
+  function trackEvent(eventName, props) {
+    if (!navigator.onLine || !eventName) return;
+    if (global.umami && typeof global.umami.track === 'function') {
+      try {
+        global.umami.track(eventName, props || {});
+      } catch (e) {}
+    }
+  }

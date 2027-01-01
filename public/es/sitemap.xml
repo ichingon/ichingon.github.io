@@ -529,6 +529,21 @@
     <lastmod>2026-12-29T00:00:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+    <xhtml:link
+      rel="alternate"
+      hreflang="en"
+      href="http://localhost:1313/en/articles/2027-year-of-the-simurgh/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="de"
+      href="http://localhost:1313/de/artikel/2027-jahr-des-simurgh/"
+    />
+    <xhtml:link
+      rel="alternate"
+      hreflang="es"
+      href="http://localhost:1313/articulos/2027-simurg-hexagrama-61/"
+    />
   </url>
   <url>
     <loc>http://localhost:1313/articulos/</loc>

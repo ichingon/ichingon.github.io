@@ -1,0 +1,25 @@
+{{- $lang := .lang | default "es" -}}
+{{- $sectionId := .sectionId | default "importPdfSection" -}}
+{{- $inputId := .inputId | default "pdfImportInput" -}}
+{{- $btnId := .btnId | default "btnImportPdf" -}}
+{{- $noticeId := .noticeId | default "offlineImportNotice" -}}
+{{- $onChangeFn := .onChangeFn | default "manejarImportacionPdf" -}}
+
+<div id="{{ $sectionId }}" style="margin-top: 18px; padding-top: 14px; border-top: 1px dashed #333; text-align: center;">
+  <p style="font-size: 0.78rem; color: #999; margin: 0 0 8px 0;">
+    {{ if eq $lang "de" }}Hast du bereits einen kostenlosen Offline-PDF-Bericht erstellt? Importiere ihn hier für die KI-Deutung:
+    {{ else if eq $lang "en" }}Already generated a free offline PDF report? Import it here for AI interpretation:
+    {{ else }}¿Ya generaste un informe PDF gratuito sin conexión? Impórtalo aquí para interpretarlo con IA:{{ end }}
+  </p>
+  <input type="file" id="{{ $inputId }}" accept="application/pdf,.pdf" style="display: none;" onchange="window['{{ $onChangeFn }}'](event)">
+  <button type="button" id="{{ $btnId }}" class="btn-action" style="background: #18181b; border-color: #444; color: #ddd; font-size: 0.82rem; padding: 9px 12px; margin-top: 0;" onclick="document.getElementById('{{ $inputId }}').click()">
+    📂 {{ if eq $lang "de" }}PDF-Bericht für KI importieren
+    {{ else if eq $lang "en" }}Import PDF Report for AI
+    {{ else }}Importar Informe PDF para IA{{ end }}
+  </button>
+  <div id="{{ $noticeId }}" style="display: none; margin-top: 6px; font-size: 0.75rem; color: #f59e0b;">
+    ⚠️ {{ if eq $lang "de" }}Offline-Modus: Der PDF-Import für die KI erfordert eine Internetverbindung.
+    {{ else if eq $lang "en" }}Offline mode: Importing a PDF for AI requires an internet connection.
+    {{ else }}Modo sin conexión: importar un PDF para IA requiere conexión a internet.{{ end }}
+  </div>
+</div>

@@ -438,11 +438,29 @@
   // Lógica para abrir el Tutorial
   window.abrirTutorial = function() {
     const frame = document.getElementById('tutorialFrame');
-    const tiempo = new Date().getTime(); 
+    const tiempo = new Date().getTime();
     frame.src = '/app/tutorial-iching-modal.html?lang=' + encodeURIComponent(currentLang) + '&slide=4&t=' + tiempo;
     document.getElementById('tutorialContenedor').style.display = 'block';
-  };
 
+    try {
+      if (
+        window.parent &&
+        window.parent !== window &&
+        window.parent.ElIChingonUtils &&
+        typeof window.parent.ElIChingonUtils.trackEvent === 'function'
+      ) {
+        const oracleName =
+          urlParams.get('oracle') ||
+          (window.parent.objetosState ? 'liuyao-objetos' : 'iching');
+
+        window.parent.ElIChingonUtils.trackEvent('tutorial_opened', {
+          oracle: oracleName,
+          slide: 4,
+          lang: currentLang
+        });
+      }
+    } catch (_) {}
+  };
   // Escuchar cuando el tutorial se cierra
   window.addEventListener('message', function(e) {
     if (e.data && e.data.type === 'CLOSE_TUTORIAL') {
